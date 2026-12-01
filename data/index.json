@@ -1,5 +1,25 @@
 [
  {
+  "date": "2026-12-01",
+  "question": "If AI can give us answers faster than we can think, how do we keep our own judgement strong?",
+  "one_line": "AI is now strong enough to break systems and solve hard problems, so the real question is how people keep control and keep learning.",
+  "titles": [
+   "AI is fuelling a wave of cyber attacks and rushed fixes",
+   "Thinking before asking AI leads to better decisions",
+   "Inside the labs, worry grows about unreleased models",
+   "NVIDIA's chief returns as chip rules tighten",
+   "AI pushes into hard maths and lab science"
+  ],
+  "newsletters": [
+   "AlphaSignal",
+   "Forward Future",
+   "Import AI",
+   "One Useful Thing",
+   "SemiAnalysis",
+   "The Neuron"
+  ]
+ },
+ {
   "date": "2026-11-24",
   "question": "If AI starts to improve itself quickly, who should decide when it must slow down?",
   "one_line": "AI labs are starting to talk openly about shared limits on progress, just as AI shows real signs of doing original science.",

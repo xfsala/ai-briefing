@@ -1616,11 +1616,12 @@
     {
      "name": "Chip export controls",
      "kind": "concept",
-     "summary": "Rules deciding which countries and companies can access advanced AI chips.",
+     "summary": "US rules and politics decide who can buy and run top AI chips.",
      "audience": [
       "decision"
      ],
      "days": [
+      "2026-12-01",
       "2026-11-19",
       "2026-11-17",
       "2026-11-16",
@@ -2011,13 +2012,14 @@
     {
      "name": "AI for cybersecurity",
      "kind": "concept",
-     "summary": "Models that find and fix software flaws, usable by defenders and attackers alike.",
+     "summary": "AI finds and exploits software flaws faster, and rushed fixes add their own risk.",
      "audience": [
       "builder",
       "decision",
       "lay"
      ],
      "days": [
+      "2026-12-01",
       "2026-11-06",
       "2026-10-22",
       "2026-10-20",
@@ -2044,6 +2046,14 @@
        "kind": "entity"
       },
       {
+       "name": "Dragos",
+       "kind": "entity"
+      },
+      {
+       "name": "Google DeepMind",
+       "kind": "entity"
+      },
+      {
        "name": "Microsoft",
        "kind": "entity"
       },
@@ -2064,12 +2074,13 @@
     {
      "name": "AI influence on human judgment",
      "kind": "concept",
-     "summary": "AI assistants can shift people's decisions in ways they do not notice or credit.",
+     "summary": "Thinking before seeing AI advice, and hint-style tutors, protect decisions and learning.",
      "audience": [
       "decision",
       "lay"
      ],
      "days": [
+      "2026-12-01",
       "2026-11-02",
       "2026-09-02",
       "2026-08-21"
@@ -2511,13 +2522,14 @@
     {
      "name": "Recursive self-improvement risk",
      "kind": "concept",
-     "summary": "Concern that AI speeding up AI research could outpace safety work.",
+     "summary": "Signs that AI is speeding up AI research inside labs, and doubts about releasing new models.",
      "audience": [
       "builder",
       "decision",
       "lay"
      ],
      "days": [
+      "2026-12-01",
       "2026-11-03",
       "2026-09-10",
       "2026-08-31",
@@ -2529,7 +2541,15 @@
        "kind": "entity"
       },
       {
+       "name": "Google DeepMind",
+       "kind": "entity"
+      },
+      {
        "name": "Jürgen Schmidhuber",
+       "kind": "entity"
+      },
+      {
+       "name": "METR",
        "kind": "entity"
       },
       {
@@ -2641,13 +2661,14 @@
     {
      "name": "AI-generated science",
      "kind": "concept",
-     "summary": "AI contributing original results, from a claimed maths proof to self-run experiments.",
+     "summary": "AI claiming new maths results and lab-tested protein designs, still awaiting review.",
      "audience": [
       "builder",
       "decision",
       "lay"
      ],
      "days": [
+      "2026-12-01",
       "2026-11-24",
       "2026-10-28",
       "2026-10-19",
@@ -2675,6 +2696,10 @@
       },
       {
        "name": "Lawrence Livermore National Laboratory",
+       "kind": "entity"
+      },
+      {
+       "name": "Left to Solve",
        "kind": "entity"
       },
       {

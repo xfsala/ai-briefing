@@ -205,6 +205,15 @@
   ]
  },
  {
+  "id": "automation-bias",
+  "term": "Automation bias",
+  "definition": "The habit of trusting a machine's suggestion too much, even when your own judgement or other evidence says otherwise.",
+  "audience": "decision",
+  "days": [
+   "2026-12-01"
+  ]
+ },
+ {
   "id": "autoregressive-model",
   "term": "Autoregressive model",
   "definition": "A model that produces output one step at a time, each step based on what came before.",
@@ -408,6 +417,15 @@
   "days": [
    "2026-10-27",
    "2026-11-11"
+  ]
+ },
+ {
+  "id": "cve",
+  "term": "CVE",
+  "definition": "A public ID number given to a known security flaw in software, so everyone can refer to the same problem.",
+  "audience": "lay",
+  "days": [
+   "2026-12-01"
   ]
  },
  {
@@ -1483,6 +1501,15 @@
   "days": [
    "2026-09-16",
    "2026-10-28"
+  ]
+ },
+ {
+  "id": "zero-data-retention",
+  "term": "Zero data retention",
+  "definition": "A promise that an AI provider will not store your prompts or answers after it replies.",
+  "audience": "decision",
+  "days": [
+   "2026-12-01"
   ]
  },
  {

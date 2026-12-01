@@ -1,0 +1,115 @@
+{
+  "date": "2026-12-01",
+  "covers": {"from": "2026-11-24", "to": "2026-11-30"},
+  "sources": [
+    {"newsletter": "SemiAnalysis", "subject": "Cybersecurity Monday: The COVID Moment Is Here", "link": "https://newsletter.semianalysis.com/p/cybersecurity-monday-the-covid-moment"},
+    {"newsletter": "Forward Future", "subject": "Claude sabotage claims", "link": "https://briefing.forwardfuture.ai/p/china-s-ai-exports-ai-safety-risks-air-force-hack"},
+    {"newsletter": "The Neuron", "subject": "What Amodei said about AI and free will", "link": "https://www.theneurondaily.com/p/november-26-thursday"},
+    {"newsletter": "The Neuron", "subject": "Google's easy exam still trips top AI", "link": "https://www.theneurondaily.com/p/deepmind-s-new-ai-exam"},
+    {"newsletter": "The Neuron", "subject": "Schools are hiding Google's AI search answers", "link": "https://www.theneurondaily.com/p/schools-are-hiding-google-s-ai-search-answers"},
+    {"newsletter": "The Neuron", "subject": "Jensen Huang's comeback has a catch", "link": "https://www.theneurondaily.com/p/november-24-tuesday-22b3"},
+    {"newsletter": "Forward Future", "subject": "The Next 12 Months Could Change Everything", "link": "https://briefing.forwardfuture.ai/p/nvidia-s-china-chip-fight-global-outages-jensen-huang-s-return"},
+    {"newsletter": "Forward Future", "subject": "NVIDIA Faces Questions. Vance Backs Huang.", "link": "https://briefing.forwardfuture.ai/p/congress-ai-rules-humanoid-robots-spacex-giveaway"},
+    {"newsletter": "The Neuron", "subject": "OpenAI claims matrix math's exact limit", "link": "https://www.theneurondaily.com/p/november-27-friday"},
+    {"newsletter": "AlphaSignal", "subject": "Claude Artifacts become desktop apps with one click (beta)", "link": ""},
+    {"newsletter": "The Neuron", "subject": "Your AI's side gig? Treatments for rare diseases.", "link": "https://www.theneurondaily.com/p/got-ai-time-left-try-an-unsolved-problem"},
+    {"newsletter": "Import AI", "subject": "Import AI 483: Google's self-healing datacenter; autonomous electrical engineering; AI and the scientific method", "link": "https://importai.substack.com/p/import-ai-483-googles-self-healing"},
+    {"newsletter": "One Useful Thing", "subject": "The Organizational AI Gap", "link": "https://www.oneusefulthing.org/p/the-organizational-ai-gap"},
+    {"newsletter": "Forward Future", "subject": "A Million Satellites, Thousands of Stranded AI Chips", "link": "https://briefing.forwardfuture.ai/p/claude-cracks-math-ai-stock-deals-spacex-s-space-bet"}
+  ],
+  "question": "If AI can give us answers faster than we can think, how do we keep our own judgement strong?",
+  "reflection": "AI helps us most when we think first, ask second, and stay the ones who decide.",
+  "one_line": "AI is now strong enough to break systems and solve hard problems, so the real question is how people keep control and keep learning.",
+  "top_stories": [
+    {
+      "title": "AI is fuelling a wave of cyber attacks and rushed fixes",
+      "what": "SemiAnalysis reports that disclosed software flaws rose about fourfold this year, with breaches at an air force cloud, AI providers and developer tools, while Google says it saw its first fully autonomous AI attack.",
+      "why": "Hospitals and government services in the region run the same software, and hasty patching can cause outages as damaging as the attacks.",
+      "action": "Watch",
+      "audience": ["decision", "builder"],
+      "tags": ["security", "infrastructure"]
+    },
+    {
+      "title": "Thinking before asking AI leads to better decisions",
+      "what": "A 130-person study found people who committed to their own answer before seeing the AI's did better, a school trial found chatbot practice lowered test scores while a hint-giving tutor did not, and some US school districts now hide AI search answers.",
+      "why": "How AI is placed in a decision or a lesson changes outcomes, which is a classic behavioural design question.",
+      "action": "Pitch",
+      "audience": ["decision", "lay"],
+      "tags": ["education", "decisions"]
+    },
+    {
+      "title": "Inside the labs, worry grows about unreleased models",
+      "what": "Axios reports staff at OpenAI and Anthropic doubt some unreleased models can ship safely, Anthropic's chief executive said society's big decisions must stay with people, and a heavily redacted outside review reportedly found AI doubled the pace of research inside Anthropic.",
+      "why": "Public bodies will soon need a view on how much to trust labs to police themselves.",
+      "action": "Watch",
+      "audience": ["decision", "lay"],
+      "tags": ["safety", "governance"]
+    },
+    {
+      "title": "NVIDIA's chief returns as chip rules tighten",
+      "what": "NVIDIA's board reinstated Jensen Huang days after rejecting his return, while the company reportedly paused server shipments to four Southeast Asian countries under stricter US export rules.",
+      "why": "Access to top AI chips depends more and more on US politics, which shapes every regional AI build-out.",
+      "action": "Watch",
+      "audience": ["decision"],
+      "tags": ["chips", "policy"]
+    },
+    {
+      "title": "AI pushes into hard maths and lab science",
+      "what": "OpenAI claims it found the exact theoretical speed limit for multiplying large tables of numbers, and says its newest model designed proteins that bound their targets in lab tests, though neither claim has independent review yet.",
+      "why": "AI is moving from summarising research to producing it, so careful checking by human experts becomes more valuable, not less.",
+      "action": "Watch",
+      "audience": ["lay", "builder"],
+      "tags": ["science", "research"]
+    }
+  ],
+  "saudi_lens": [
+    {"text": "NVIDIA's pause on server shipments to several Asian countries shows how fast US chip rules can change. Saudi data centre plans that rely on US chips should build this risk into their timelines."},
+    {"text": "The school findings matter for the Kingdom's digital education push: AI that gives hints, not answers, seems to protect learning."}
+  ],
+  "idea": {
+    "title": "Think first, then ask AI",
+    "pitch": "Test whether asking staff to write their own judgement before they see an AI recommendation improves decision quality and reduces blind trust.",
+    "fit": "Government services, health, labour market",
+    "first_step": "Choose one routine decision a team makes with AI help and design a simple two-group trial."
+  },
+  "idea_kids": {
+    "title": "My guess first",
+    "pitch": "A classroom card game where children write their own answer before turning over a 'helper' card that is sometimes wrong, so they learn to check help instead of copying it.",
+    "age": "8 to 12",
+    "first_step": "Write 20 question cards on maths and science, with helper cards that are right about two times out of three."
+  },
+  "watchlist": [
+    {"name": "Dragos", "sector": "Safety, security and governance", "note": "Its bait-prompt tests caught AI providers breaking zero data retention promises."},
+    {"name": "METR", "sector": "Safety, security and governance", "note": "Its redacted review of AI-assisted research inside Anthropic is now sought by UK lawmakers."},
+    {"name": "Left to Solve", "sector": "Science and research", "note": "Lets people donate spare AI subscription time to open maths problems, with human review."}
+  ],
+  "tool": {"name": "DeepL Aure v2", "use": "Speech-to-speech translation with about half the delay of the previous version, useful for bilingual meetings.", "link": "https://www.deepl.com"},
+  "verify": [
+    "OpenAI's claim that the matrix multiplication exponent is exactly 9/4 (a 111-page preprint without named expert review).",
+    "Rumours, reported by SemiAnalysis, that AI could break widely used encryption standards.",
+    "A review found AI doubled the pace of technical progress inside Anthropic.",
+    "Ethan Mollick says small teams inside companies are 10 to 100 times more productive with AI."
+  ],
+  "entities": [
+    {"name": "NVIDIA", "type": "company", "sector": "AI infrastructure and chips", "url": "https://www.nvidia.com", "note": "Reinstated Jensen Huang as chief executive and paused some Asian shipments."},
+    {"name": "Anthropic", "type": "company", "sector": "Frontier models", "url": "https://www.anthropic.com", "note": "Maker of Claude; under scrutiny over safety commitments and a redacted review."},
+    {"name": "OpenAI", "type": "company", "sector": "Frontier models", "url": "https://openai.com", "note": "Claimed a maths result on matrix multiplication and AI-designed proteins."},
+    {"name": "Google DeepMind", "type": "organisation", "sector": "Frontier models", "url": "https://deepmind.google", "note": "Launched an everyday-tasks exam for AI and says AI now helps improve AI."},
+    {"name": "Dragos", "type": "company", "sector": "Safety, security and governance", "url": "https://www.dragos.com", "note": "Security firm that tested AI providers' data retention promises."},
+    {"name": "METR", "type": "organisation", "sector": "Safety, security and governance", "url": "https://metr.org", "note": "Independent group that evaluates AI capabilities and risks."},
+    {"name": "Left to Solve", "type": "organisation", "sector": "Science and research", "url": "https://lefttosolve.com", "note": "Project that runs volunteer AI agents on open maths problems."},
+    {"name": "DeepL", "type": "company", "sector": "Consumer and media", "url": "https://www.deepl.com", "note": "Translation company behind Aure v2 speech translation."}
+  ],
+  "terms": [
+    {"term": "CVE", "definition": "A public ID number given to a known security flaw in software, so everyone can refer to the same problem.", "audience": "lay"},
+    {"term": "Zero data retention", "definition": "A promise that an AI provider will not store your prompts or answers after it replies.", "audience": "decision"},
+    {"term": "Automation bias", "definition": "The habit of trusting a machine's suggestion too much, even when your own judgement or other evidence says otherwise.", "audience": "decision"}
+  ],
+  "concepts": [
+    {"industry": "Safety, security and governance", "concept": "AI for cybersecurity", "summary": "AI finds and exploits software flaws faster, and rushed fixes add their own risk.", "audience": ["decision", "builder"], "entities": ["Dragos", "Google DeepMind"]},
+    {"industry": "Safety, security and governance", "concept": "AI influence on human judgment", "summary": "Thinking before seeing AI advice, and hint-style tutors, protect decisions and learning.", "audience": ["decision", "lay"], "entities": []},
+    {"industry": "Safety, security and governance", "concept": "Recursive self-improvement risk", "summary": "Signs that AI is speeding up AI research inside labs, and doubts about releasing new models.", "audience": ["decision"], "entities": ["Anthropic", "METR", "Google DeepMind"]},
+    {"industry": "Policy and geopolitics", "concept": "Chip export controls", "summary": "US rules and politics decide who can buy and run top AI chips.", "audience": ["decision"], "entities": ["NVIDIA"]},
+    {"industry": "Science and research", "concept": "AI-generated science", "summary": "AI claiming new maths results and lab-tested protein designs, still awaiting review.", "audience": ["lay", "decision"], "entities": ["OpenAI", "Left to Solve"]}
+  ]
+}
