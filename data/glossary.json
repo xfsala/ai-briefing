@@ -269,6 +269,15 @@
   ]
  },
  {
+  "id": "cell-line",
+  "term": "Cell line",
+  "definition": "A group of cells grown in a lab dish and used for experiments; results in cell lines often do not carry over to people.",
+  "audience": "lay",
+  "days": [
+   "2026-12-03"
+  ]
+ },
+ {
   "id": "change-management",
   "term": "Change management",
   "definition": "The planned work of helping people and teams adopt a new way of working.",
@@ -398,6 +407,15 @@
   "audience": "lay",
   "days": [
    "2026-10-12"
+  ]
+ },
+ {
+  "id": "crypto-agility",
+  "term": "Crypto agility",
+  "definition": "Designing a system so its encryption method can be swapped quickly if a weakness is found.",
+  "audience": "builder",
+  "days": [
+   "2026-12-03"
   ]
  },
  {
@@ -951,7 +969,8 @@
   "definition": "Methods of protecting data designed to stay secure even against future quantum computers.",
   "audience": "lay",
   "days": [
-   "2026-07-29"
+   "2026-07-29",
+   "2026-12-03"
   ]
  },
  {
@@ -990,6 +1009,15 @@
   "days": [
    "2026-09-02",
    "2026-09-29"
+  ]
+ },
+ {
+  "id": "pretraining",
+  "term": "Pretraining",
+  "definition": "The first and largest stage of building an AI model, when it learns patterns from huge amounts of text or other data.",
+  "audience": "lay",
+  "days": [
+   "2026-12-03"
   ]
  },
  {

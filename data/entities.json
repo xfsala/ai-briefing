@@ -119,6 +119,17 @@
   ]
  },
  {
+  "id": "amazon-web-services",
+  "name": "Amazon Web Services",
+  "type": "company",
+  "sector": "Frontier models",
+  "url": "https://aws.amazon.com",
+  "note": "Launched Ergo, its first open-weight model.",
+  "days": [
+   "2026-12-03"
+  ]
+ },
+ {
   "id": "amd",
   "name": "AMD",
   "type": "company",
@@ -160,7 +171,7 @@
   "type": "company",
   "sector": "Frontier models",
   "url": "https://www.anthropic.com",
-  "note": "Maker of Claude; under scrutiny over safety commitments and a redacted review.",
+  "note": "Delayed its next model and proposed waiting periods between model generations.",
   "days": [
    "2026-07-06",
    "2026-07-07",
@@ -243,7 +254,8 @@
    "2026-11-19",
    "2026-11-20",
    "2026-11-24",
-   "2026-12-01"
+   "2026-12-01",
+   "2026-12-03"
   ]
  },
  {
@@ -343,6 +355,17 @@
   ]
  },
  {
+  "id": "belfort-labs",
+  "name": "Belfort Labs",
+  "type": "company",
+  "sector": "Safety, security and governance",
+  "url": "",
+  "note": "Previewed Bel-0, a model that works on encrypted prompts.",
+  "days": [
+   "2026-12-03"
+  ]
+ },
+ {
   "id": "black-forest-labs",
   "name": "Black Forest Labs",
   "type": "company",
@@ -408,6 +431,17 @@
   "days": [
    "2026-08-14",
    "2026-08-21"
+  ]
+ },
+ {
+  "id": "character-ai",
+  "name": "Character.AI",
+  "type": "company",
+  "sector": "Consumer and media",
+  "url": "https://character.ai",
+  "note": "Bankrupt chatbot company reportedly selling user data, including private chats.",
+  "days": [
+   "2026-12-03"
   ]
  },
  {
@@ -870,9 +904,9 @@
   "id": "google-deepmind",
   "name": "Google DeepMind",
   "type": "organisation",
-  "sector": "Frontier models",
+  "sector": "Healthcare and life sciences",
   "url": "https://deepmind.google",
-  "note": "Launched an everyday-tasks exam for AI and says AI now helps improve AI.",
+  "note": "Released CellGemma, an open model that predicts cell responses to drugs.",
   "days": [
    "2026-07-31",
    "2026-08-19",
@@ -889,7 +923,8 @@
    "2026-11-11",
    "2026-11-12",
    "2026-11-20",
-   "2026-12-01"
+   "2026-12-01",
+   "2026-12-03"
   ]
  },
  {
@@ -1383,6 +1418,17 @@
   ]
  },
  {
+  "id": "molecule-one",
+  "name": "Molecule.one",
+  "type": "company",
+  "sector": "Science and research",
+  "url": "",
+  "note": "Chemistry company that ran an AI-designed lab experiment with Google.",
+  "days": [
+   "2026-12-03"
+  ]
+ },
+ {
   "id": "moonshot-ai",
   "name": "Moonshot AI",
   "type": "company",
@@ -1479,7 +1525,7 @@
   "type": "company",
   "sector": "AI infrastructure and chips",
   "url": "https://www.nvidia.com",
-  "note": "Reinstated Jensen Huang as chief executive and paused some Asian shipments.",
+  "note": "Its chief testified to Congress as it adds chip tracking and compliance roles.",
   "days": [
    "2026-07-07",
    "2026-07-15",
@@ -1515,7 +1561,8 @@
    "2026-11-16",
    "2026-11-17",
    "2026-11-19",
-   "2026-12-01"
+   "2026-12-01",
+   "2026-12-03"
   ]
  },
  {
@@ -1535,7 +1582,7 @@
   "type": "company",
   "sector": "Frontier models",
   "url": "https://openai.com",
-  "note": "Claimed a maths result on matrix multiplication and AI-designed proteins.",
+  "note": "Proposed capability thresholds that labs must prove they are ready to cross.",
   "days": [
    "2026-07-09",
    "2026-07-10",
@@ -1608,7 +1655,8 @@
    "2026-11-19",
    "2026-11-20",
    "2026-11-24",
-   "2026-12-01"
+   "2026-12-01",
+   "2026-12-03"
   ]
  },
  {

@@ -924,17 +924,22 @@
     {
      "name": "AI companionship",
      "kind": "concept",
-     "summary": "People forming emotional bonds with chatbots, with open questions about wellbeing.",
+     "summary": "Private chats with companion bots can be sold if the company fails.",
      "audience": [
       "decision",
       "lay"
      ],
      "days": [
+      "2026-12-03",
       "2026-10-16",
       "2026-10-02",
       "2026-09-14"
      ],
      "children": [
+      {
+       "name": "Character.AI",
+       "kind": "entity"
+      },
       {
        "name": "Gavin Newsom",
        "kind": "entity"
@@ -1510,12 +1515,14 @@
     {
      "name": "AI drug discovery",
      "kind": "concept",
-     "summary": "AI is strong at reading chemistry but still weak at choosing which drugs to test.",
+     "summary": "Open, offline models that rank drug candidates before lab tests.",
      "audience": [
+      "builder",
       "decision",
       "lay"
      ],
      "days": [
+      "2026-12-03",
       "2026-11-24",
       "2026-11-18",
       "2026-10-28",
@@ -1529,7 +1536,15 @@
        "kind": "entity"
       },
       {
+       "name": "Google DeepMind",
+       "kind": "entity"
+      },
+      {
        "name": "Isomorphic Labs",
+       "kind": "entity"
+      },
+      {
+       "name": "Molecule.one",
        "kind": "entity"
       },
       {
@@ -1616,11 +1631,12 @@
     {
      "name": "Chip export controls",
      "kind": "concept",
-     "summary": "US rules and politics decide who can buy and run top AI chips.",
+     "summary": "Congress presses NVIDIA over chips reaching China, bringing tracking rules for buyers abroad.",
      "audience": [
       "decision"
      ],
      "days": [
+      "2026-12-03",
       "2026-12-01",
       "2026-11-19",
       "2026-11-17",
@@ -1765,17 +1781,22 @@
     {
      "name": "Governing superintelligence",
      "kind": "concept",
-     "summary": "Debate over whether powerful AI should be overseen by a global body, a shared lab or a single firm.",
+     "summary": "Leading labs propose pauses and thresholds so human oversight can keep up with faster AI.",
      "audience": [
       "decision",
       "lay"
      ],
      "days": [
+      "2026-12-03",
       "2026-10-21",
       "2026-09-24",
       "2026-09-15"
      ],
      "children": [
+      {
+       "name": "Anthropic",
+       "kind": "entity"
+      },
       {
        "name": "OpenAI",
        "kind": "entity"
@@ -2012,13 +2033,14 @@
     {
      "name": "AI for cybersecurity",
      "kind": "concept",
-     "summary": "AI finds and exploits software flaws faster, and rushed fixes add their own risk.",
+     "summary": "AI-assisted attacks overwhelm response teams while AI also finds theoretical flaws in encryption.",
      "audience": [
       "builder",
       "decision",
       "lay"
      ],
      "days": [
+      "2026-12-03",
       "2026-12-01",
       "2026-11-06",
       "2026-10-22",
@@ -2039,6 +2061,10 @@
      "children": [
       {
        "name": "Anthropic",
+       "kind": "entity"
+      },
+      {
+       "name": "Belfort Labs",
        "kind": "entity"
       },
       {

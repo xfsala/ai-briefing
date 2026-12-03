@@ -1,5 +1,22 @@
 [
  {
+  "date": "2026-12-03",
+  "question": "When AI companies pause to check their work, what should we check before we trust AI?",
+  "one_line": "The biggest AI labs now say openly that development must slow down so people can keep watching it, while attacks, chip smuggling and data sales show why oversight matters.",
+  "titles": [
+   "Anthropic and OpenAI ask for limits on their own speed",
+   "Google DeepMind releases a free model that predicts how cells react to drugs",
+   "AI-assisted attacks swamp security teams",
+   "NVIDIA's chief questioned by Congress over chips reaching China",
+   "A bankrupt chatbot company may sell users' private chats"
+  ],
+  "newsletters": [
+   "AlphaSignal",
+   "Forward Future",
+   "The Neuron"
+  ]
+ },
+ {
   "date": "2026-12-01",
   "question": "If AI can give us answers faster than we can think, how do we keep our own judgement strong?",
   "one_line": "AI is now strong enough to break systems and solve hard problems, so the real question is how people keep control and keep learning.",

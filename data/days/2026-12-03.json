@@ -1,0 +1,108 @@
+{
+  "date": "2026-12-03",
+  "covers": {"from": "2026-12-01", "to": "2026-12-02"},
+  "sources": [
+    {"newsletter": "The Neuron", "subject": "Anthropic and OpenAI want AI speed limits", "link": "https://www.theneurondaily.com/p/anthropic-and-openai-want-ai-speed-limits"},
+    {"newsletter": "Forward Future", "subject": "Claude does our morning reading. Then it learns.", "link": "https://briefing.forwardfuture.ai/p/ai-chemistry-win-cyberattack-surge-anthropic-hits-pause"},
+    {"newsletter": "AlphaSignal", "subject": "Claude cracks post-quantum crypto math before humans do", "link": ""},
+    {"newsletter": "The Neuron", "subject": "How Google turned cells into sentences", "link": "https://www.theneurondaily.com/p/google-s-free-ai-predicts-cell-reactions"},
+    {"newsletter": "Forward Future", "subject": "Jensen Huang Is in the Hot Seat", "link": "https://briefing.forwardfuture.ai/p/nvidia-s-china-scandal-gpt-6-2-s-art-discovery-huang-s-testimony"},
+    {"newsletter": "AlphaSignal", "subject": "Google DeepMind CellGemma: 4B params, screens 15K drugs locally", "link": ""}
+  ],
+  "question": "When AI companies pause to check their work, what should we check before we trust AI?",
+  "reflection": "Slowing down to understand a powerful tool is not weakness, it is how people stay wise enough to use it well.",
+  "one_line": "The biggest AI labs now say openly that development must slow down so people can keep watching it, while attacks, chip smuggling and data sales show why oversight matters.",
+  "top_stories": [
+    {
+      "title": "Anthropic and OpenAI ask for limits on their own speed",
+      "what": "Anthropic says it delayed training its next major model by at least six weeks and moved staff to safety work, and proposes a legal waiting period before a new model helps build the next one, while OpenAI suggests capability thresholds labs must prove they are ready for, without saying who would enforce them.",
+      "why": "Governments will be asked to design and audit these pauses, and behavioural research on how people actually monitor AI is exactly what such rules need.",
+      "action": "Watch",
+      "audience": ["decision", "lay"],
+      "tags": ["safety", "governance"]
+    },
+    {
+      "title": "Google DeepMind releases a free model that predicts how cells react to drugs",
+      "what": "CellGemma is an open model small enough for one workstation that ranks drug candidates by predicting gene changes in cells, and in a lab study its picks helped resistant thyroid cancer cells respond to immune therapy, though only in dishes and in a preprint.",
+      "why": "Because it runs offline, hospitals and research centres can test it without sending patient data abroad.",
+      "action": "Try",
+      "audience": ["builder", "decision"],
+      "tags": ["health", "open models"]
+    },
+    {
+      "title": "AI-assisted attacks swamp security teams",
+      "what": "A Reuters survey found many security firms saw breaches rise by 30 to 100 percent in October, some turned victims away, and the UK said an AI-enabled attack forced its welfare department offline, while Anthropic's new encryption finding was judged by outside cryptographers to be theoretical only.",
+      "why": "Public services in the region should plan for response capacity, not only prevention, and should not panic over the encryption headlines.",
+      "action": "Watch",
+      "audience": ["decision", "builder"],
+      "tags": ["security", "public services"]
+    },
+    {
+      "title": "NVIDIA's chief questioned by Congress over chips reaching China",
+      "what": "Jensen Huang testified for hours behind closed doors after reports that NVIDIA kept selling to a Singapore firm it had flagged for diversion, and the company now plans new compliance roles and location tracking for its chips abroad.",
+      "why": "Any overseas buyer of NVIDIA hardware, including Gulf data centres, will face more checks on where its chips run.",
+      "action": "Watch",
+      "audience": ["decision"],
+      "tags": ["chips", "policy"]
+    },
+    {
+      "title": "A bankrupt chatbot company may sell users' private chats",
+      "what": "Character.AI is reportedly set to sell user data, including private conversations, for about 10 million dollars, and 42 US state attorneys general warn it covers over 21 million accounts, many belonging to children.",
+      "why": "It shows that what people tell a companion chatbot can outlive the company, a strong case for clear data rules in any AI service for citizens.",
+      "action": "Pitch",
+      "audience": ["lay", "decision"],
+      "tags": ["privacy", "consumer"]
+    }
+  ],
+  "saudi_lens": [
+    {"text": "NVIDIA says non-US cloud customers will need software that helps verify where its chips are running. Saudi data centre operators should expect these checks and prepare clear records of where their hardware sits."},
+    {"text": "CellGemma runs on local hardware, which fits Saudi rules that keep health data inside the Kingdom and gives local research hospitals an easy way to experiment."}
+  ],
+  "idea": {
+    "title": "Three questions before you upload",
+    "pitch": "Test whether a short prompt asking staff who holds the data, how long it is kept and whether it trains models changes what sensitive information they paste into AI tools.",
+    "fit": "Hospital, government digital services",
+    "first_step": "Pick one team that uses chatbots daily and count, with their consent, how often sensitive details appear in a week of prompts before and after the prompt."
+  },
+  "idea_kids": {
+    "title": "Guess, test, check",
+    "pitch": "A kitchen science kit where children first guess which seeds will sprout fastest in different conditions, then test it over a week and compare results with their guesses.",
+    "age": "7 to 11",
+    "first_step": "Prepare a one-page guess sheet and choose three easy seeds, such as cress, lentils and beans."
+  },
+  "watchlist": [
+    {"name": "Amazon Web Services", "sector": "Frontier models", "note": "Released Ergo, its first open-weight model, built for coding and long agent tasks."},
+    {"name": "Molecule.one", "sector": "Science and research", "note": "Ran an AI-designed chemistry experiment with Google in an automated lab, with humans fixing errors."},
+    {"name": "Belfort Labs", "sector": "Safety, security and governance", "note": "Testing a model that answers prompts while they stay encrypted, though the demo is not private yet."}
+  ],
+  "tool": {"name": "Mistral Multimodal Embed", "use": "Search photos and video clips by describing them in text, useful for organising image and video archives.", "link": "https://mistral.ai"},
+  "verify": [
+    "Anthropic delayed its next model by at least six weeks and moved more than 100 technical staff to safety work.",
+    "NVIDIA sold over 800 million dollars of chips to a firm it had flagged for diversion (New York Times report).",
+    "CellGemma beat the simple baseline on all 32 evaluations, a claim Google shares without numbers.",
+    "OpenAI's GPT-6.2 identified the artist of a 200-year-old anonymous sketchbook in 22 minutes."
+  ],
+  "entities": [
+    {"name": "Anthropic", "type": "company", "sector": "Frontier models", "url": "https://www.anthropic.com", "note": "Delayed its next model and proposed waiting periods between model generations."},
+    {"name": "OpenAI", "type": "company", "sector": "Frontier models", "url": "https://openai.com", "note": "Proposed capability thresholds that labs must prove they are ready to cross."},
+    {"name": "Google DeepMind", "type": "organisation", "sector": "Healthcare and life sciences", "url": "https://deepmind.google", "note": "Released CellGemma, an open model that predicts cell responses to drugs."},
+    {"name": "NVIDIA", "type": "company", "sector": "AI infrastructure and chips", "url": "https://www.nvidia.com", "note": "Its chief testified to Congress as it adds chip tracking and compliance roles."},
+    {"name": "Character.AI", "type": "company", "sector": "Consumer and media", "url": "https://character.ai", "note": "Bankrupt chatbot company reportedly selling user data, including private chats."},
+    {"name": "Amazon Web Services", "type": "company", "sector": "Frontier models", "url": "https://aws.amazon.com", "note": "Launched Ergo, its first open-weight model."},
+    {"name": "Molecule.one", "type": "company", "sector": "Science and research", "url": "", "note": "Chemistry company that ran an AI-designed lab experiment with Google."},
+    {"name": "Belfort Labs", "type": "company", "sector": "Safety, security and governance", "url": "", "note": "Previewed Bel-0, a model that works on encrypted prompts."}
+  ],
+  "terms": [
+    {"term": "Pretraining", "definition": "The first and largest stage of building an AI model, when it learns patterns from huge amounts of text or other data.", "audience": "lay"},
+    {"term": "Post-quantum cryptography", "definition": "Encryption methods designed to stay safe even against future quantum computers.", "audience": "decision"},
+    {"term": "Crypto agility", "definition": "Designing a system so its encryption method can be swapped quickly if a weakness is found.", "audience": "builder"},
+    {"term": "Cell line", "definition": "A group of cells grown in a lab dish and used for experiments; results in cell lines often do not carry over to people.", "audience": "lay"}
+  ],
+  "concepts": [
+    {"industry": "Policy and geopolitics", "concept": "Governing superintelligence", "summary": "Leading labs propose pauses and thresholds so human oversight can keep up with faster AI.", "audience": ["decision"], "entities": ["Anthropic", "OpenAI"]},
+    {"industry": "Healthcare and life sciences", "concept": "AI drug discovery", "summary": "Open, offline models that rank drug candidates before lab tests.", "audience": ["decision", "builder"], "entities": ["Google DeepMind", "Molecule.one"]},
+    {"industry": "Safety, security and governance", "concept": "AI for cybersecurity", "summary": "AI-assisted attacks overwhelm response teams while AI also finds theoretical flaws in encryption.", "audience": ["decision", "builder"], "entities": ["Anthropic", "Belfort Labs"]},
+    {"industry": "Policy and geopolitics", "concept": "Chip export controls", "summary": "Congress presses NVIDIA over chips reaching China, bringing tracking rules for buyers abroad.", "audience": ["decision"], "entities": ["NVIDIA"]},
+    {"industry": "Consumer and media", "concept": "AI companionship", "summary": "Private chats with companion bots can be sold if the company fails.", "audience": ["lay", "decision"], "entities": ["Character.AI"]}
+  ]
+}
