@@ -1,1 +1,20 @@
-[]
+[
+ {
+  "date": "2026-12-05",
+  "covers": {
+   "from": "2026-11-28",
+   "to": "2026-12-04"
+  },
+  "one_line": "Several studies this week show that AI changes what people choose and how they judge others' work, often without them noticing, so human review needs to be designed in on purpose.",
+  "titles": [
+   "Workers shift their views and pay more when AI chatbots pander to their values",
+   "AI-based virtual patient interactions improve professional language proficiency in international nurses",
+   "Deciding before AI advice: Greater perceived ownership, no later advantage in health-claim verification",
+   "When LLMs Speak for Groups: Demographic Misrepresentation in Synthetic Survey Responses",
+   "Not Worth the Effort: Generative AI and Effort Opacity in Collaborative Work",
+   "Resume optimization with large language models disrupts candidate rankings in recruitment",
+   "Same Question, Different Answers: Auditing Persona-Dependent Variation in Six LLMs on Smoking-Cessation Advice",
+   "When the Count Becomes the Goal: How Reading Challenges Shift Readers Toward Shorter Books"
+  ]
+ }
+]

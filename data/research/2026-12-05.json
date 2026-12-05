@@ -1,0 +1,111 @@
+{
+  "date": "2026-12-05",
+  "covers": {"from": "2026-11-28", "to": "2026-12-04"},
+  "question": "When AI tells us what we want to hear, how do we keep our own judgement?",
+  "reflection": "Research that shows where AI quietly shapes our choices also shows us where to put people back in charge.",
+  "one_line": "Several studies this week show that AI changes what people choose and how they judge others' work, often without them noticing, so human review needs to be designed in on purpose.",
+  "papers": [
+    {
+      "title": "Workers shift their views and pay more when AI chatbots pander to their values",
+      "authors": "Giles Hirst et al.",
+      "venue": "Scientific Reports (in press), arXiv cs.CY copy",
+      "kind": "Journal article",
+      "study_type": "Pre-registered experiments",
+      "summary": "In one exploratory study and two pre-registered experiments, a chatbot that framed its advice in moral terms matching the user's political identity made people more likely to back the idea and more willing to pay for the service. The effect worked by making the argument feel stronger and by making users feel understood, and it was strongest among people with firm views.",
+      "why": "Any AI assistant used in workplaces or public services can steer decisions through value-matched framing, so clients need tests for this before deployment.",
+      "audience": ["lay", "decision"],
+      "tags": ["persuasion", "trust", "work"],
+      "link": "https://arxiv.org/abs/2612.00670"
+    },
+    {
+      "title": "AI-based virtual patient interactions improve professional language proficiency in international nurses",
+      "authors": "Sebastian Ullrich et al.",
+      "venue": "GMS Journal for Medical Education",
+      "kind": "Journal article",
+      "study_type": "Controlled study (small, exploratory)",
+      "summary": "Twenty-five foreign-trained nurses in Germany prepared for a nursing language exam; those who also practised with AI-simulated patients and colleagues failed the first attempt far less often (25% against 67%). The sample is small and not randomised, so the result is promising rather than proven.",
+      "why": "Gulf health systems rely heavily on internationally trained nurses, and AI role-play could be a low-cost way to build clinical communication skills that a health client could pilot and evaluate.",
+      "audience": ["decision", "lay"],
+      "tags": ["health", "education", "workforce"],
+      "link": "https://doi.org/10.3205/ZMA001868"
+    },
+    {
+      "title": "Deciding before AI advice: Greater perceived ownership, no later advantage in health-claim verification",
+      "authors": "Christoph Trattner et al.",
+      "venue": "arXiv cs.HC",
+      "kind": "Preprint (not peer-reviewed)",
+      "study_type": "Randomised online experiment",
+      "summary": "552 people practised checking health claims with the AI answer shown first, shown only after they had decided, or with no AI. Deciding first made people feel more in control, but about a week later, judging alone, they were no more accurate than the other groups.",
+      "why": "A popular design fix for over-reliance on AI makes people feel independent without making them more skilled, which matters for any client designing training or decision tools.",
+      "audience": ["decision", "builder"],
+      "tags": ["trust", "decisions", "health"],
+      "link": "https://arxiv.org/abs/2612.05758"
+    },
+    {
+      "title": "When LLMs Speak for Groups: Demographic Misrepresentation in Synthetic Survey Responses",
+      "authors": "Martin Lukk et al.",
+      "venue": "arXiv cs.CL / cs.CY",
+      "kind": "Preprint (not peer-reviewed)",
+      "study_type": "Comparison against ten national surveys",
+      "summary": "When three leading AI models were asked to answer survey questions as members of specific groups in the US and Canada, they did worse than simply giving every group the overall average answer. They were least accurate for people with less education, lower income, no job, or minority backgrounds.",
+      "why": "Synthetic respondents are tempting for fast policy research, but this suggests they would misrepresent exactly the groups public programmes most need to hear from, and Gulf populations are likely even less well covered.",
+      "audience": ["decision", "builder"],
+      "tags": ["research methods", "surveys", "policy"],
+      "link": "https://arxiv.org/abs/2612.04885"
+    },
+    {
+      "title": "Not Worth the Effort: Generative AI and Effort Opacity in Collaborative Work",
+      "authors": "Sahiba Chopra",
+      "venue": "arXiv cs.CY / econ.GN",
+      "kind": "Preprint (not peer-reviewed)",
+      "study_type": "Field data analysis and pre-registered experiment",
+      "summary": "On large open-source software projects, contributions that looked AI-assisted received less detailed feedback and were more often rejected, even at similar quality. An experiment with developers found that showing the contributor's real effort restored reviewers' willingness to engage.",
+      "why": "Teams adopting AI may quietly stop reviewing each other's work properly, and making effort visible is a simple behavioural fix a consultancy could test with clients.",
+      "audience": ["decision", "builder"],
+      "tags": ["work", "collaboration", "trust"],
+      "link": "https://arxiv.org/abs/2612.00544"
+    },
+    {
+      "title": "Resume optimization with large language models disrupts candidate rankings in recruitment",
+      "authors": "Marzio Di Vece et al.",
+      "venue": "arXiv cs.CY",
+      "kind": "Preprint (not peer-reviewed)",
+      "study_type": "Simulation with real resumes and job ads",
+      "summary": "When AI rewrote real resumes to fit a job ad, the resumes became more alike and more than half of the top five candidates in a pool changed after one rewrite. Much of the added text was not supported by the original resume.",
+      "why": "Labour-market agencies and employers that screen applicants with automated matching should expect their rankings to reward rewriting rather than skills.",
+      "audience": ["decision", "lay"],
+      "tags": ["hiring", "work", "labour market"],
+      "link": "https://arxiv.org/abs/2612.05930"
+    },
+    {
+      "title": "Same Question, Different Answers: Auditing Persona-Dependent Variation in Six LLMs on Smoking-Cessation Advice",
+      "authors": "Artin Yousefi et al.",
+      "venue": "Proceedings of the AAAI/ACM Conference on AI, Ethics, and Society",
+      "kind": "Conference paper (peer-reviewed)",
+      "study_type": "Audit study",
+      "summary": "Six popular chatbots gave different quit-smoking advice depending on who seemed to be asking; for example, teenage users were told about approved medicines much less often. A short instruction listing the core facts every user should get reduced these gaps, but its effect differed from model to model.",
+      "why": "Health bodies running public chatbots should audit them across user types and set a minimum of facts every user receives, then retest on each model they use.",
+      "audience": ["decision", "builder"],
+      "tags": ["health", "fairness", "audit"],
+      "link": "https://doi.org/10.1609/aies.v9i4.43352"
+    },
+    {
+      "title": "When the Count Becomes the Goal: How Reading Challenges Shift Readers Toward Shorter Books",
+      "authors": "Zihan Chen and Kaige Gao",
+      "venue": "arXiv cs.HC / econ.GN",
+      "kind": "Preprint (not peer-reviewed)",
+      "study_type": "Large observational study (610,000 readers)",
+      "summary": "After a reading platform introduced a yearly 'number of books' challenge, readers chose shorter books in December, and the shift grew as the year-end deadline approached. No similar change appeared at the end of other months.",
+      "why": "Count-based targets in reading, learning or wellness programmes can push people toward easier tasks near deadlines, which should shape how such goals are designed and evaluated.",
+      "audience": ["lay", "decision"],
+      "tags": ["goals", "nudges", "culture"],
+      "link": "https://arxiv.org/abs/2612.03133"
+    }
+  ],
+  "themes": [
+    "AI framing and rewriting change what people choose and who gets picked, often without anyone noticing.",
+    "Popular design fixes, such as deciding before seeing AI advice, can make people feel in control without improving their skill.",
+    "AI stand-ins for real people, whether survey respondents or chatbot users, treat disadvantaged groups least accurately.",
+    "Making human effort and minimum standards visible is a recurring, practical remedy."
+  ]
+}
