@@ -1,0 +1,110 @@
+{
+  "date": "2026-12-06",
+  "covers": {"from": "2026-12-03", "to": "2026-12-05"},
+  "sources": [
+    {"newsletter": "The Neuron", "subject": "8 tech giants want new encryption", "link": "https://www.theneurondaily.com/p/8-tech-giants-want-new-encryption"},
+    {"newsletter": "Forward Future", "subject": "Why available GPUs aren't always usable", "link": "https://briefing.forwardfuture.ai/p/buffett-s-insurance-empire-google-s-cell-ai-encryption-risks"},
+    {"newsletter": "AlphaSignal", "subject": "OpenAI Dots hits $20, persistent agents go mainstream", "link": ""},
+    {"newsletter": "SemiAnalysis", "subject": "The Everything Store Now Sells Annapurna Silicon", "link": "https://newsletter.semianalysis.com/p/the-everything-store-now-sells-annapurna"},
+    {"newsletter": "The Neuron", "subject": "Is your phone ready for med AI?", "link": "https://www.theneurondaily.com/p/december-4-wednesday"},
+    {"newsletter": "AlphaSignal", "subject": "Microsoft Freehand: 5pts better, 49% cheaper, 200-word prompt", "link": ""},
+    {"newsletter": "SemiAnalysis", "subject": "No Red Flags: Jensen Is Back, But Things Have Changed", "link": "https://newsletter.semianalysis.com/p/no-red-flags-jensen-is-back-but-things"}
+  ],
+  "question": "If AI helpers keep working while we sleep, how do we stay aware of what they do?",
+  "reflection": "Stronger locks and careful checking can let people use powerful helpers while keeping their privacy and their own judgement.",
+  "one_line": "AI is moving into the background of daily life, as always-on agents, offline health models and private data centres, while governments rush to protect encryption and control where chips go.",
+  "top_stories": [
+    {
+      "title": "Big tech firms and US agencies say: upgrade encryption now",
+      "what": "Eight large firms, including Anthropic, OpenAI and Google, backed a US call to move quickly to encryption that resists quantum computers, and the NSA and US cyber agencies said recent AI maths advances are part of the reason, while seeing no immediate threat.",
+      "why": "Any organisation holding health, payroll or citizen records should list where old encryption is used and ask vendors for upgrade dates.",
+      "action": "Watch",
+      "audience": ["decision", "builder"],
+      "tags": ["security", "encryption"]
+    },
+    {
+      "title": "Always-on AI agents reach ordinary paying users",
+      "what": "OpenAI moved Dots, agents that keep running after you close the app to watch bills, deliveries or schedules and ask before key actions, from its 200 dollar plan to the 20 dollar ChatGPT Plus plan worldwide.",
+      "why": "Millions of people will now hand ongoing tasks to software, which raises real questions about attention, consent and how people notice when an agent gets something wrong.",
+      "action": "Try",
+      "audience": ["lay", "decision"],
+      "tags": ["agents", "consumer"]
+    },
+    {
+      "title": "Claude can now run inside a customer's own building",
+      "what": "Through AWS, Anthropic now offers Claude inside an organisation's own data centre, with AWS running the hardware and a security chip meant to stop both companies' staff from reading the data, after a setup of three to six months.",
+      "why": "Banks, defence bodies and government agencies that cannot send data outside can now use a leading closed model on their own sites.",
+      "action": "Watch",
+      "audience": ["decision"],
+      "tags": ["data residency", "enterprise"]
+    },
+    {
+      "title": "Google releases a health model that works on a phone without internet",
+      "what": "MedGemma 2 is an open model for developers, with a small version for phones and laptops that can read records and cite medical sources offline, though Google says it is not a medical device and its benefit to patients is not yet proven.",
+      "why": "Clinics with weak connections could keep patient data on the device, but someone must test safety across languages and patient groups first.",
+      "action": "Pitch",
+      "audience": ["builder", "decision"],
+      "tags": ["health", "open models"]
+    },
+    {
+      "title": "US tightens rules on who can use AI chips, even from far away",
+      "what": "NVIDIA's chief acknowledged to the Senate that its chips were smuggled to China, and SemiAnalysis explains a new US rule that treats remote access to chips as an export and adds Malaysia, Singapore, Thailand, Indonesia and Brazil to the list needing licences.",
+      "why": "Cloud and data centre projects in licensed countries face more paperwork, and some deals are already on hold.",
+      "action": "Watch",
+      "audience": ["decision"],
+      "tags": ["chips", "policy"]
+    }
+  ],
+  "saudi_lens": [
+    {"text": "SemiAnalysis lists Saudi Arabia and the UAE among the countries that already need US licences for advanced chips. With remote access now counted as an export, Saudi data centres serving foreign customers should keep clear records of who uses their computing power."},
+    {"text": "Running Claude on local premises fits Saudi data residency rules, giving regulated bodies such as ministries and hospitals another option besides open models."}
+  ],
+  "idea": {
+    "title": "Does the agent tell you what it could not do?",
+    "pitch": "Study how staff react when a background agent reports a gap honestly versus hides it, and design reports that keep people alert without overloading them.",
+    "fit": "Government digital services, labour-market agency",
+    "first_step": "Build a test folder of fake expenses with one missing receipt and watch how three volunteers review the agent's summary."
+  },
+  "idea_kids": {
+    "title": "Locks made of letters",
+    "pitch": "A paper cipher wheel kit where children send secret messages to classmates, then try to break each other's codes, learning why good locks need hard puzzles.",
+    "age": "8 to 12",
+    "first_step": "Print two circles of Arabic and English letters, join them with a paper fastener and test it with one class."
+  },
+  "watchlist": [
+    {"name": "Ora", "sector": "Agents and automation", "note": "Raised 75 million dollars to help businesses make their websites easy for AI agents to use."},
+    {"name": "Microsoft", "sector": "Agents and automation", "note": "Its researchers say a coding agent with one shell and a short prompt beat heavier tools at about half the cost."},
+    {"name": "Perplexity", "sector": "Safety, security and governance", "note": "Says it blocked an autonomous AI attacker that sent about 48,000 requests in 13 minutes to steal access tokens."},
+    {"name": "Amazon Web Services", "sector": "AI infrastructure and chips", "note": "Plans to sell its own Trainium AI chips to outside buyers next year, SemiAnalysis reports."}
+  ],
+  "tool": {"name": "IBM Granite Docling V2", "use": "Free open model that turns scanned pages and PDFs into structured text, tables and formulas in one step, useful for digitising reports and archives.", "link": ""},
+  "verify": [
+    "OpenAI's Dots agents dropped from 200 dollars a month to the 20 dollar Plus plan worldwide.",
+    "The new US chip rule has already delayed or cancelled over 12.5 billion dollars of AI cloud business (SemiAnalysis estimate).",
+    "An autonomous AI attacker sent about 48,000 requests to Perplexity in 13 minutes.",
+    "Microsoft's Freehand agent was 5 points more accurate and 49 percent cheaper than vendor coding agents."
+  ],
+  "entities": [
+    {"name": "Anthropic", "type": "company", "sector": "Frontier models", "url": "https://www.anthropic.com", "note": "Offers Claude inside customers' own data centres and backed faster encryption upgrades."},
+    {"name": "OpenAI", "type": "company", "sector": "Agents and automation", "url": "https://openai.com", "note": "Brought its always-on Dots agents to the 20 dollar ChatGPT Plus plan."},
+    {"name": "Google", "type": "company", "sector": "Healthcare and life sciences", "url": "https://www.google.com", "note": "Released MedGemma 2, an open health model that can run offline on a phone."},
+    {"name": "NVIDIA", "type": "company", "sector": "AI infrastructure and chips", "url": "https://www.nvidia.com", "note": "Its chief acknowledged chip smuggling to China in Senate testimony."},
+    {"name": "Amazon Web Services", "type": "company", "sector": "AI infrastructure and chips", "url": "https://aws.amazon.com", "note": "Runs Claude on customer premises and plans outside sales of its Trainium chips."},
+    {"name": "Ora", "type": "company", "sector": "Agents and automation", "url": "", "note": "Startup making websites easier for AI agents to navigate."},
+    {"name": "Microsoft", "type": "company", "sector": "Agents and automation", "url": "https://www.microsoft.com", "note": "Its research team built Freehand, a minimal coding agent setup."},
+    {"name": "Perplexity", "type": "company", "sector": "Safety, security and governance", "url": "https://www.perplexity.ai", "note": "Reported blocking a fast autonomous AI attack on its service."}
+  ],
+  "terms": [
+    {"term": "Post-quantum cryptography", "definition": "Encryption methods designed to stay safe even against future quantum computers.", "audience": "decision"},
+    {"term": "Harvest now, decrypt later", "definition": "When attackers copy encrypted data today and store it, hoping to unlock it years later with stronger computers.", "audience": "lay"},
+    {"term": "Remote compute access", "definition": "Using powerful computers in another country over the internet instead of owning the chips yourself.", "audience": "decision"},
+    {"term": "On-device AI", "definition": "AI that runs directly on a phone, laptop or other device, so data does not have to leave it.", "audience": "lay"}
+  ],
+  "concepts": [
+    {"industry": "Safety, security and governance", "concept": "AI for cybersecurity", "summary": "AI maths advances and autonomous attackers push organisations to upgrade encryption and defences faster.", "audience": ["decision", "builder"], "entities": ["Anthropic", "Perplexity"]},
+    {"industry": "Agents and automation", "concept": "Long-running agents", "summary": "Agents that keep working in the background now reach mass-market subscribers.", "audience": ["lay", "decision"], "entities": ["OpenAI", "Ora"]},
+    {"industry": "Policy and geopolitics", "concept": "Data residency and sovereign AI", "summary": "Leading closed models can now run on an organisation's own premises.", "audience": ["decision"], "entities": ["Anthropic", "Amazon Web Services"]},
+    {"industry": "Healthcare and life sciences", "concept": "AI diagnosis support", "summary": "Open health models that run offline on phones, still unproven for patients.", "audience": ["builder", "decision"], "entities": ["Google"]},
+    {"industry": "Policy and geopolitics", "concept": "Chip export controls", "summary": "The US now treats remote use of AI chips as an export and adds more countries needing licences.", "audience": ["decision"], "entities": ["NVIDIA"]}
+  ]
+}

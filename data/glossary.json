@@ -642,6 +642,15 @@
   ]
  },
  {
+  "id": "harvest-now-decrypt-later",
+  "term": "Harvest now, decrypt later",
+  "definition": "When attackers copy encrypted data today and store it, hoping to unlock it years later with stronger computers.",
+  "audience": "lay",
+  "days": [
+   "2026-12-06"
+  ]
+ },
+ {
   "id": "held-out-test-set",
   "term": "Held-out test set",
   "definition": "Examples kept aside and never used in building a system, so they give an honest measure of how well it works.",
@@ -885,7 +894,8 @@
   "definition": "AI that runs directly on a phone or laptop instead of on remote servers.",
   "audience": "lay",
   "days": [
-   "2026-08-05"
+   "2026-08-05",
+   "2026-12-06"
   ]
  },
  {
@@ -970,7 +980,8 @@
   "audience": "lay",
   "days": [
    "2026-07-29",
-   "2026-12-03"
+   "2026-12-03",
+   "2026-12-06"
   ]
  },
  {
@@ -1172,7 +1183,8 @@
   "definition": "Using powerful chips by renting them in a data centre elsewhere, instead of owning the hardware.",
   "audience": "decision",
   "days": [
-   "2026-11-17"
+   "2026-11-17",
+   "2026-12-06"
   ]
  },
  {

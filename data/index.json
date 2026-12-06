@@ -1,5 +1,23 @@
 [
  {
+  "date": "2026-12-06",
+  "question": "If AI helpers keep working while we sleep, how do we stay aware of what they do?",
+  "one_line": "AI is moving into the background of daily life, as always-on agents, offline health models and private data centres, while governments rush to protect encryption and control where chips go.",
+  "titles": [
+   "Big tech firms and US agencies say: upgrade encryption now",
+   "Always-on AI agents reach ordinary paying users",
+   "Claude can now run inside a customer's own building",
+   "Google releases a health model that works on a phone without internet",
+   "US tightens rules on who can use AI chips, even from far away"
+  ],
+  "newsletters": [
+   "AlphaSignal",
+   "Forward Future",
+   "SemiAnalysis",
+   "The Neuron"
+  ]
+ },
+ {
   "date": "2026-12-03",
   "question": "When AI companies pause to check their work, what should we check before we trust AI?",
   "one_line": "The biggest AI labs now say openly that development must slow down so people can keep watching it, while attacks, chip smuggling and data sales show why oversight matters.",

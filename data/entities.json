@@ -122,11 +122,12 @@
   "id": "amazon-web-services",
   "name": "Amazon Web Services",
   "type": "company",
-  "sector": "Frontier models",
+  "sector": "AI infrastructure and chips",
   "url": "https://aws.amazon.com",
-  "note": "Launched Ergo, its first open-weight model.",
+  "note": "Runs Claude on customer premises and plans outside sales of its Trainium chips.",
   "days": [
-   "2026-12-03"
+   "2026-12-03",
+   "2026-12-06"
   ]
  },
  {
@@ -171,7 +172,7 @@
   "type": "company",
   "sector": "Frontier models",
   "url": "https://www.anthropic.com",
-  "note": "Delayed its next model and proposed waiting periods between model generations.",
+  "note": "Offers Claude inside customers' own data centres and backed faster encryption upgrades.",
   "days": [
    "2026-07-06",
    "2026-07-07",
@@ -255,7 +256,8 @@
    "2026-11-20",
    "2026-11-24",
    "2026-12-01",
-   "2026-12-03"
+   "2026-12-03",
+   "2026-12-06"
   ]
  },
  {
@@ -859,9 +861,9 @@
   "id": "google",
   "name": "Google",
   "type": "company",
-  "sector": "AI chips",
+  "sector": "Healthcare and life sciences",
   "url": "https://about.google",
-  "note": "Designs its own TPU chips for AI work.",
+  "note": "Released MedGemma 2, an open health model that can run offline on a phone.",
   "days": [
    "2026-07-08",
    "2026-07-13",
@@ -886,7 +888,8 @@
    "2026-10-08",
    "2026-10-09",
    "2026-11-02",
-   "2026-11-10"
+   "2026-11-10",
+   "2026-12-06"
   ]
  },
  {
@@ -1339,9 +1342,9 @@
   "id": "microsoft",
   "name": "Microsoft",
   "type": "company",
-  "sector": "Frontier models",
+  "sector": "Agents and automation",
   "url": "https://www.microsoft.com",
-  "note": "Sells Copilot in Office and is a major Anthropic partner and investor.",
+  "note": "Its research team built Freehand, a minimal coding agent setup.",
   "days": [
    "2026-07-23",
    "2026-07-31",
@@ -1354,7 +1357,8 @@
    "2026-10-13",
    "2026-10-26",
    "2026-10-27",
-   "2026-11-17"
+   "2026-11-17",
+   "2026-12-06"
   ]
  },
  {
@@ -1525,7 +1529,7 @@
   "type": "company",
   "sector": "AI infrastructure and chips",
   "url": "https://www.nvidia.com",
-  "note": "Its chief testified to Congress as it adds chip tracking and compliance roles.",
+  "note": "Its chief acknowledged chip smuggling to China in Senate testimony.",
   "days": [
    "2026-07-07",
    "2026-07-15",
@@ -1562,7 +1566,8 @@
    "2026-11-17",
    "2026-11-19",
    "2026-12-01",
-   "2026-12-03"
+   "2026-12-03",
+   "2026-12-06"
   ]
  },
  {
@@ -1580,9 +1585,9 @@
   "id": "openai",
   "name": "OpenAI",
   "type": "company",
-  "sector": "Frontier models",
+  "sector": "Agents and automation",
   "url": "https://openai.com",
-  "note": "Proposed capability thresholds that labs must prove they are ready to cross.",
+  "note": "Brought its always-on Dots agents to the 20 dollar ChatGPT Plus plan.",
   "days": [
    "2026-07-09",
    "2026-07-10",
@@ -1656,7 +1661,8 @@
    "2026-11-20",
    "2026-11-24",
    "2026-12-01",
-   "2026-12-03"
+   "2026-12-03",
+   "2026-12-06"
   ]
  },
  {
@@ -1690,6 +1696,17 @@
   "note": "Web browser maker proposing on-device AI for websites.",
   "days": [
    "2026-10-28"
+  ]
+ },
+ {
+  "id": "ora",
+  "name": "Ora",
+  "type": "company",
+  "sector": "Agents and automation",
+  "url": "",
+  "note": "Startup making websites easier for AI agents to navigate.",
+  "days": [
+   "2026-12-06"
   ]
  },
  {
@@ -1740,12 +1757,13 @@
   "id": "perplexity",
   "name": "Perplexity",
   "type": "company",
-  "sector": "Agents and automation",
+  "sector": "Safety, security and governance",
   "url": "https://www.perplexity.ai",
-  "note": "Released a fully local agent.",
+  "note": "Reported blocking a fast autonomous AI attack on its service.",
   "days": [
    "2026-07-12",
-   "2026-08-26"
+   "2026-08-26",
+   "2026-12-06"
   ]
  },
  {
