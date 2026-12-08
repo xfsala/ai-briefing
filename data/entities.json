@@ -170,9 +170,9 @@
   "id": "anthropic",
   "name": "Anthropic",
   "type": "company",
-  "sector": "Frontier models",
+  "sector": "Agents and automation",
   "url": "https://www.anthropic.com",
-  "note": "Offers Claude inside customers' own data centres and backed faster encryption upgrades.",
+  "note": "Its Opus 5.5 model powered the agent that ran a model company for seven weeks.",
   "days": [
    "2026-07-06",
    "2026-07-07",
@@ -257,7 +257,8 @@
    "2026-11-24",
    "2026-12-01",
    "2026-12-03",
-   "2026-12-06"
+   "2026-12-06",
+   "2026-12-08"
   ]
  },
  {
@@ -387,6 +388,17 @@
   "note": "Open-sourced the Buzz workspace.",
   "days": [
    "2026-08-07"
+  ]
+ },
+ {
+  "id": "bosonai",
+  "name": "BosonAI",
+  "type": "company",
+  "sector": "Safety, security and governance",
+  "url": "",
+  "note": "Released a voice cloning benchmark covering 110 languages.",
+  "days": [
+   "2026-12-08"
   ]
  },
  {
@@ -863,7 +875,7 @@
   "type": "company",
   "sector": "Healthcare and life sciences",
   "url": "https://about.google",
-  "note": "Released MedGemma 2, an open health model that can run offline on a phone.",
+  "note": "Released CellGemma for virtual drug and gene screening.",
   "days": [
    "2026-07-08",
    "2026-07-13",
@@ -889,7 +901,8 @@
    "2026-10-09",
    "2026-11-02",
    "2026-11-10",
-   "2026-12-06"
+   "2026-12-06",
+   "2026-12-08"
   ]
  },
  {
@@ -907,9 +920,9 @@
   "id": "google-deepmind",
   "name": "Google DeepMind",
   "type": "organisation",
-  "sector": "Healthcare and life sciences",
+  "sector": "Science and research",
   "url": "https://deepmind.google",
-  "note": "Released CellGemma, an open model that predicts cell responses to drugs.",
+  "note": "Published Formal Papers, AI translations of research papers into checkable proofs.",
   "days": [
    "2026-07-31",
    "2026-08-19",
@@ -927,7 +940,8 @@
    "2026-11-12",
    "2026-11-20",
    "2026-12-01",
-   "2026-12-03"
+   "2026-12-03",
+   "2026-12-08"
   ]
  },
  {
@@ -1452,6 +1466,17 @@
   ]
  },
  {
+  "id": "moore-threads",
+  "name": "Moore Threads",
+  "type": "company",
+  "sector": "AI infrastructure and chips",
+  "url": "",
+  "note": "Chinese GPU maker reporting its largest single delivery.",
+  "days": [
+   "2026-12-08"
+  ]
+ },
+ {
   "id": "nadirclaw",
   "name": "NadirClaw",
   "type": "product",
@@ -1585,9 +1610,9 @@
   "id": "openai",
   "name": "OpenAI",
   "type": "company",
-  "sector": "Agents and automation",
+  "sector": "Science and research",
   "url": "https://openai.com",
-  "note": "Brought its always-on Dots agents to the 20 dollar ChatGPT Plus plan.",
+  "note": "Claims an unreleased model disproved a famous maths conjecture.",
   "days": [
    "2026-07-09",
    "2026-07-10",
@@ -1662,7 +1687,19 @@
    "2026-11-24",
    "2026-12-01",
    "2026-12-03",
-   "2026-12-06"
+   "2026-12-06",
+   "2026-12-08"
+  ]
+ },
+ {
+  "id": "openai-foundation",
+  "name": "OpenAI Foundation",
+  "type": "organisation",
+  "sector": "Work and workforce",
+  "url": "",
+  "note": "Committed 100 million dollars to fund AI engineers at nonprofits.",
+  "days": [
+   "2026-12-08"
   ]
  },
  {
@@ -2269,6 +2306,17 @@
   "note": "Performed AI-assisted brain tumour surgery.",
   "days": [
    "2026-08-28"
+  ]
+ },
+ {
+  "id": "university-of-cambridge",
+  "name": "University of Cambridge",
+  "type": "organisation",
+  "sector": "Healthcare and life sciences",
+  "url": "https://www.cam.ac.uk",
+  "note": "Researchers built RADAR, an AI that looks for kidney cancer on routine CT scans.",
+  "days": [
+   "2026-12-08"
   ]
  },
  {

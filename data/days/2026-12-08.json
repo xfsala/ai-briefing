@@ -1,0 +1,112 @@
+{
+  "date": "2026-12-08",
+  "covers": {"from": "2026-12-06", "to": "2026-12-07"},
+  "sources": [
+    {"newsletter": "AI Made Simple", "subject": "How Much Energy and Water Does One AI Prompt Actually Use?", "link": "https://www.artificialintelligencemadesimple.com/p/how-much-energy-and-water-does-one"},
+    {"newsletter": "AlphaSignal", "subject": "How local coding agents are breaking the 4-bit wall", "link": ""},
+    {"newsletter": "The Neuron", "subject": "What $100M buys nonprofits beyond AI tools", "link": "https://www.theneurondaily.com/p/openai-foundation-funds-nonprofit-ai-jobs"},
+    {"newsletter": "The Neuron", "subject": "How Google's AI could check your work", "link": "https://www.theneurondaily.com/p/deepmind-turned-28-000-papers-into-code"},
+    {"newsletter": "Forward Future", "subject": "OpenAI's Biggest Math Breakthrough Yet?", "link": "https://briefing.forwardfuture.ai/p/china-s-gpu-push-ai-cancer-detection-the-bot-hiring-war"},
+    {"newsletter": "Import AI", "subject": "Import AI 484: Semi-autonomous AI research; Google's cell LLM; and a love letter for an AI", "link": "https://importai.substack.com/p/import-ai-484-semi-autonomous-ai"},
+    {"newsletter": "AlphaSignal", "subject": "35B model fits $300 GPU, the AI stack is collapsing fast", "link": ""}
+  ],
+  "question": "When AI checks our work and also makes new work, who checks that the AI understood the task?",
+  "reflection": "Tools that check every step can make knowledge more reliable, if people stay ready to ask whether the question itself was right.",
+  "one_line": "AI is starting to check large amounts of human work, from maths papers to job applications, but every result still needs a person to confirm that the AI understood what it was checking.",
+  "top_stories": [
+    {
+      "title": "DeepMind turns almost 28,000 research papers into computer-checked proofs",
+      "what": "Google DeepMind quietly published Formal Papers, AI translations of 27,939 maths and computer science papers into Lean, a language a computer can check step by step, and about 4 percent were flagged as having a key result that failed.",
+      "why": "DeepMind itself says most flags may come from translation mistakes, not wrong papers, which is a clear lesson for any team using AI to audit documents: a flag is a lead, not a finding.",
+      "action": "Watch",
+      "audience": ["decision", "builder"],
+      "tags": ["science", "verification"]
+    },
+    {
+      "title": "OpenAI says an unreleased model disproved a famous maths question",
+      "what": "OpenAI reports that a model it has not released wrote papers showing that the smooth four-dimensional Poincaré conjecture is false, and parts are computer-checked, but mathematicians have only started their own review.",
+      "why": "If it holds, AI is doing original research at the top level, so research teams should plan for how they will review and credit AI-made results.",
+      "action": "Watch",
+      "audience": ["lay", "decision"],
+      "tags": ["science", "frontier models"]
+    },
+    {
+      "title": "An AI agent ran a small model company for seven weeks",
+      "what": "European researchers gave an agent built on Claude Opus 5.5 a blank Hugging Face account and some computing credit; it built 38 small models that were reportedly downloaded over 250,000 times while working about 15 minutes a day.",
+      "why": "Agents that keep improving products with little human time change what a research or product team looks like, and who is accountable for what ships.",
+      "action": "Watch",
+      "audience": ["builder", "decision"],
+      "tags": ["agents", "research"]
+    },
+    {
+      "title": "OpenAI Foundation pays for AI engineers inside nonprofits",
+      "what": "The OpenAI Foundation committed 100 million dollars to Frontier for All, which funds two-year AI engineering jobs hosted by nonprofits, who choose the work and can use any company's models.",
+      "why": "Placing builders next to the people who know the field is a model public bodies and charities in the region could copy, with behavioural research to test what staff trust.",
+      "action": "Pitch",
+      "audience": ["decision"],
+      "tags": ["nonprofits", "public services"]
+    },
+    {
+      "title": "AI-written job applications flood recruiters",
+      "what": "Australian recruiters say AI now writes job ads, CVs and cover letters and also screens them, so the flood of polished applications erases their efficiency gains and employers turn to live tasks, work samples and referrals.",
+      "why": "Labour-market agencies need new signals of real skill when written applications no longer show who can do the job.",
+      "action": "Pitch",
+      "audience": ["decision", "lay"],
+      "tags": ["hiring", "work"]
+    }
+  ],
+  "saudi_lens": [
+    {"text": "AI Made Simple estimates that most of the water linked to an AI prompt is used to make the electricity, not to cool the data centre. For Saudi data centres, the power source and its water use may matter more than the cooling design when planning large AI sites."},
+    {"text": "The same analysis notes that slow reasoning agents could run far from users, which could help Gulf sites with cheap energy serve the world, while data sovereignty rules may keep sensitive work at home."}
+  ],
+  "idea": {
+    "title": "Show me the line",
+    "pitch": "Test whether showing the exact source sentence next to a chatbot answer makes citizens check deadlines and eligibility rules before they act, since one study found people asked for evidence in fewer than 1 in 400 chats.",
+    "fit": "Government digital services",
+    "first_step": "Write ten common benefit questions, prepare two answer versions (with and without the source line) and run a short online test with 40 people."
+  },
+  "idea_kids": {
+    "title": "The missing word detectives",
+    "pitch": "A card game where teams read a simple rule, such as 'every number can be halved into whole numbers', and race to find the example that breaks it and the missing word that would fix it.",
+    "age": "9 to 13",
+    "first_step": "Write 15 rule cards in Arabic and English, each missing one key word, and play one round with a class."
+  },
+  "watchlist": [
+    {"name": "University of Cambridge", "sector": "Healthcare and life sciences", "note": "Its RADAR system reportedly spotted all 13 kidney cancers in a screening trial of about 4,000 people, with about 7 percent false alarms."},
+    {"name": "Moore Threads", "sector": "AI infrastructure and chips", "note": "Says it delivered 20,000 of its own GPUs to one Chinese AI cluster, a test of training without NVIDIA chips."},
+    {"name": "Google", "sector": "Healthcare and life sciences", "note": "Released CellGemma, an open model that predicts how cells respond to drugs and genes on a single workstation."},
+    {"name": "BosonAI", "sector": "Safety, security and governance", "note": "Its new benchmark shows how well AI can copy a voice in 110 languages from a short clip, a warning for phone fraud."}
+  ],
+  "tool": {"name": "Compressed Qwen4-35B from ISTA DASLab", "use": "A large open model squeezed to about 15 GB that reportedly runs on a 12 GB graphics card, so long documents can be analysed on your own machine without the cloud.", "link": ""},
+  "verify": [
+    "An unreleased OpenAI model disproved the smooth four-dimensional Poincaré conjecture.",
+    "1,109 of the 27,939 formalised papers have a key result that is truly wrong, rather than mistranslated.",
+    "Most of the 250,000 downloads of the agent's models came from real users.",
+    "The RADAR AI caught every kidney cancer in the trial.",
+    "The compressed Qwen4-35B keeps 99.6 percent of the original model's quality."
+  ],
+  "entities": [
+    {"name": "Google DeepMind", "type": "company", "sector": "Science and research", "url": "https://deepmind.google", "note": "Published Formal Papers, AI translations of research papers into checkable proofs."},
+    {"name": "OpenAI", "type": "company", "sector": "Science and research", "url": "https://openai.com", "note": "Claims an unreleased model disproved a famous maths conjecture."},
+    {"name": "OpenAI Foundation", "type": "organisation", "sector": "Work and workforce", "url": "", "note": "Committed 100 million dollars to fund AI engineers at nonprofits."},
+    {"name": "Anthropic", "type": "company", "sector": "Agents and automation", "url": "https://www.anthropic.com", "note": "Its Opus 5.5 model powered the agent that ran a model company for seven weeks."},
+    {"name": "University of Cambridge", "type": "organisation", "sector": "Healthcare and life sciences", "url": "https://www.cam.ac.uk", "note": "Researchers built RADAR, an AI that looks for kidney cancer on routine CT scans."},
+    {"name": "Moore Threads", "type": "company", "sector": "AI infrastructure and chips", "url": "", "note": "Chinese GPU maker reporting its largest single delivery."},
+    {"name": "Google", "type": "company", "sector": "Healthcare and life sciences", "url": "https://www.google.com", "note": "Released CellGemma for virtual drug and gene screening."},
+    {"name": "BosonAI", "type": "company", "sector": "Safety, security and governance", "url": "", "note": "Released a voice cloning benchmark covering 110 languages."}
+  ],
+  "terms": [
+    {"term": "Formal verification", "definition": "Using a computer to check, step by step, that a proof or program is correct.", "audience": "builder"},
+    {"term": "Lean", "definition": "A programming language for writing maths proofs so precisely that a computer can check every step.", "audience": "builder"},
+    {"term": "Forward-deployed engineer", "definition": "A software engineer who works inside a client or partner team, next to the people doing the work, to build tools that fit their real needs.", "audience": "decision"},
+    {"term": "False positive", "definition": "When a test or AI system raises an alarm about a problem that is not really there.", "audience": "lay"},
+    {"term": "Quantization", "definition": "Storing a model's numbers with less precision so it needs less memory and runs on cheaper hardware.", "audience": "builder"}
+  ],
+  "concepts": [
+    {"industry": "Science and research", "concept": "AI-generated science", "summary": "AI now checks thousands of papers and claims new maths results, but humans must confirm the AI understood the work.", "audience": ["decision", "lay"], "entities": ["Google DeepMind", "OpenAI"]},
+    {"industry": "Agents and automation", "concept": "Agent-run companies", "summary": "An agent with little human help built and improved open models that real users adopted.", "audience": ["builder", "decision"], "entities": ["Anthropic"]},
+    {"industry": "Policy and geopolitics", "concept": "AI in public services", "summary": "Funding engineers inside nonprofits to build AI tools with the people who know the field.", "audience": ["decision"], "entities": ["OpenAI Foundation"]},
+    {"industry": "Work and workforce", "concept": "AI labour disruption", "summary": "AI on both sides of hiring floods recruiters and pushes employers to live tests and referrals.", "audience": ["decision", "lay"], "entities": []},
+    {"industry": "Healthcare and life sciences", "concept": "AI diagnosis support", "summary": "AI reading routine CT scans for hidden kidney cancer, with false alarms still to manage.", "audience": ["decision"], "entities": ["University of Cambridge"]}
+  ]
+}

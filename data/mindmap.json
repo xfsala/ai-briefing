@@ -540,14 +540,20 @@
     {
      "name": "Agent-run companies",
      "kind": "concept",
-     "summary": "Firms where agents handle routine work and escalate judgement calls to people.",
+     "summary": "An agent with little human help built and improved open models that real users adopted.",
      "audience": [
+      "builder",
       "decision"
      ],
      "days": [
+      "2026-12-08",
       "2026-10-19"
      ],
      "children": [
+      {
+       "name": "Anthropic",
+       "kind": "entity"
+      },
       {
        "name": "Replit",
        "kind": "entity"
@@ -1501,13 +1507,14 @@
     {
      "name": "AI diagnosis support",
      "kind": "concept",
-     "summary": "Open health models that run offline on phones, still unproven for patients.",
+     "summary": "AI reading routine CT scans for hidden kidney cancer, with false alarms still to manage.",
      "audience": [
       "builder",
       "decision",
       "lay"
      ],
      "days": [
+      "2026-12-08",
       "2026-12-06",
       "2026-09-01",
       "2026-08-28"
@@ -1519,6 +1526,10 @@
       },
       {
        "name": "University College London Hospital",
+       "kind": "entity"
+      },
+      {
+       "name": "University of Cambridge",
        "kind": "entity"
       }
      ]
@@ -1618,12 +1629,13 @@
     {
      "name": "AI in public services",
      "kind": "concept",
-     "summary": "Governments use AI to cut paperwork and process feedback while keeping human accountability.",
+     "summary": "Funding engineers inside nonprofits to build AI tools with the people who know the field.",
      "audience": [
       "decision",
       "lay"
      ],
      "days": [
+      "2026-12-08",
       "2026-10-08",
       "2026-09-21",
       "2026-09-11"
@@ -1635,6 +1647,10 @@
       },
       {
        "name": "Federal Aviation Administration",
+       "kind": "entity"
+      },
+      {
+       "name": "OpenAI Foundation",
        "kind": "entity"
       }
      ]
@@ -2709,13 +2725,14 @@
     {
      "name": "AI-generated science",
      "kind": "concept",
-     "summary": "AI claiming new maths results and lab-tested protein designs, still awaiting review.",
+     "summary": "AI now checks thousands of papers and claims new maths results, but humans must confirm the AI understood the work.",
      "audience": [
       "builder",
       "decision",
       "lay"
      ],
      "days": [
+      "2026-12-08",
       "2026-12-01",
       "2026-11-24",
       "2026-10-28",
@@ -2740,6 +2757,10 @@
       },
       {
        "name": "Axiom Math",
+       "kind": "entity"
+      },
+      {
+       "name": "Google DeepMind",
        "kind": "entity"
       },
       {
@@ -2819,12 +2840,13 @@
     {
      "name": "AI labour disruption",
      "kind": "concept",
-     "summary": "AI changing which jobs exist and how fast, with entry-level roles hit first.",
+     "summary": "AI on both sides of hiring floods recruiters and pushes employers to live tests and referrals.",
      "audience": [
       "decision",
       "lay"
      ],
      "days": [
+      "2026-12-08",
       "2026-11-13",
       "2026-10-27",
       "2026-10-01",

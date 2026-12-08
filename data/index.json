@@ -1,5 +1,24 @@
 [
  {
+  "date": "2026-12-08",
+  "question": "When AI checks our work and also makes new work, who checks that the AI understood the task?",
+  "one_line": "AI is starting to check large amounts of human work, from maths papers to job applications, but every result still needs a person to confirm that the AI understood what it was checking.",
+  "titles": [
+   "DeepMind turns almost 28,000 research papers into computer-checked proofs",
+   "OpenAI says an unreleased model disproved a famous maths question",
+   "An AI agent ran a small model company for seven weeks",
+   "OpenAI Foundation pays for AI engineers inside nonprofits",
+   "AI-written job applications flood recruiters"
+  ],
+  "newsletters": [
+   "AI Made Simple",
+   "AlphaSignal",
+   "Forward Future",
+   "Import AI",
+   "The Neuron"
+  ]
+ },
+ {
   "date": "2026-12-06",
   "question": "If AI helpers keep working while we sleep, how do we stay aware of what they do?",
   "one_line": "AI is moving into the background of daily life, as always-on agents, offline health models and private data centres, while governments rush to protect encryption and control where chips go.",

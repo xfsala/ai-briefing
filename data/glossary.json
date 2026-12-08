@@ -581,6 +581,15 @@
   ]
  },
  {
+  "id": "false-positive",
+  "term": "False positive",
+  "definition": "When a test or AI system raises an alarm about a problem that is not really there.",
+  "audience": "lay",
+  "days": [
+   "2026-12-08"
+  ]
+ },
+ {
   "id": "fine-tuning",
   "term": "Fine-tuning",
   "definition": "Training an existing model a little more on your own examples so it fits a specific task.",
@@ -608,7 +617,17 @@
    "2026-10-07",
    "2026-10-09",
    "2026-10-28",
-   "2026-11-24"
+   "2026-11-24",
+   "2026-12-08"
+  ]
+ },
+ {
+  "id": "forward-deployed-engineer",
+  "term": "Forward-deployed engineer",
+  "definition": "A software engineer who works inside a client or partner team, next to the people doing the work, to build tools that fit their real needs.",
+  "audience": "decision",
+  "days": [
+   "2026-12-08"
   ]
  },
  {
@@ -740,6 +759,15 @@
   "audience": "decision",
   "days": [
    "2026-09-10"
+  ]
+ },
+ {
+  "id": "lean",
+  "term": "Lean",
+  "definition": "A programming language for writing maths proofs so precisely that a computer can check every step.",
+  "audience": "builder",
+  "days": [
+   "2026-12-08"
   ]
  },
  {
@@ -1111,7 +1139,8 @@
   "audience": "builder",
   "days": [
    "2026-07-16",
-   "2026-08-02"
+   "2026-08-02",
+   "2026-12-08"
   ]
  },
  {
