@@ -547,6 +547,15 @@
   ]
  },
  {
+  "id": "encryption",
+  "term": "Encryption",
+  "definition": "Scrambling data with maths so that only someone with the right key can read it, as with bank logins and private messages.",
+  "audience": "lay",
+  "days": [
+   "2026-12-10"
+  ]
+ },
+ {
   "id": "execution-trace",
   "term": "Execution trace",
   "definition": "A step-by-step record of what an AI agent did during a task, used to find where it went wrong.",
@@ -708,6 +717,15 @@
   ]
  },
  {
+  "id": "interoperability",
+  "term": "Interoperability",
+  "definition": "The ability of different systems or tools to work together and share data without extra conversion work.",
+  "audience": "decision",
+  "days": [
+   "2026-12-10"
+  ]
+ },
+ {
   "id": "interpretability",
   "term": "Interpretability",
   "definition": "Research that tries to understand what is happening inside an AI model, not only what it outputs.",
@@ -739,6 +757,15 @@
    "2026-09-21",
    "2026-10-29",
    "2026-11-10"
+  ]
+ },
+ {
+  "id": "know-your-customer-kyc",
+  "term": "Know your customer (KYC)",
+  "definition": "Checks a provider makes to confirm who a customer is before giving them access to a service.",
+  "audience": "decision",
+  "days": [
+   "2026-12-10"
   ]
  },
  {
@@ -777,6 +804,15 @@
   "audience": "decision",
   "days": [
    "2026-10-29"
+  ]
+ },
+ {
+  "id": "liability",
+  "term": "Liability",
+  "definition": "Legal responsibility for paying for a loss or harm.",
+  "audience": "lay",
+  "days": [
+   "2026-12-10"
   ]
  },
  {

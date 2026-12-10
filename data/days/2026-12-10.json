@@ -1,0 +1,108 @@
+{
+  "date": "2026-12-10",
+  "covers": {"from": "2026-12-08", "to": "2026-12-09"},
+  "sources": [
+    {"newsletter": "Forward Future", "subject": "Software you're supposed to throw away", "link": "https://briefing.forwardfuture.ai/p/build-the-everyday-software-tools-you-actually-want-with-ai"},
+    {"newsletter": "The Neuron", "subject": "OpenAI and Microsoft back portable AI", "link": "https://www.theneurondaily.com/p/current-november-19-2026-template-duplicate-dont-replace-1"},
+    {"newsletter": "Forward Future", "subject": "Trump's $104M NVIDIA Problem", "link": "https://briefing.forwardfuture.ai/p/cyber-reporting-push-legacy-transformation-nano-banana-3"},
+    {"newsletter": "The Neuron", "subject": "Claude gets a code-breaking ban", "link": "https://www.theneurondaily.com/p/microsoft-wants-ai-limits-in-law"}
+  ],
+  "question": "Who should decide what AI may do for us, and who pays when it gets something wrong?",
+  "reflection": "Clear rules about who is responsible can help people trust new tools enough to use them well, and keep the right to say no.",
+  "one_line": "The debate has moved from what AI can do to who sets its limits and who carries the cost when it fails.",
+  "top_stories": [
+    {
+      "title": "Anthropic bans code-breaking research, Microsoft asks for a law",
+      "what": "After reports that AI models found weak points in widely used encryption, Anthropic banned Claude from helping find new ways to break it, and Microsoft asked the US Congress to limit the riskiest AI abilities, test top models before release and make cloud firms check who uses them.",
+      "why": "Rules on who may use the strongest AI, and how, will shape what public bodies and their suppliers can buy and build.",
+      "action": "Watch",
+      "audience": ["decision", "builder"],
+      "tags": ["security", "regulation"]
+    },
+    {
+      "title": "A US senator calls for a pause on advanced AI",
+      "what": "Senator Elissa Slotkin proposed pausing frontier AI work, data-centre building and top chip sales to China while states set safeguards, plus a right to reach a human and to challenge AI decisions such as loan refusals; in California, a lawmaker wants to stop AI from replacing human judgement in writing laws.",
+      "why": "A right to a human and to appeal AI decisions is a service-design question that behavioural research can help answer before rules arrive.",
+      "action": "Watch",
+      "audience": ["decision", "lay"],
+      "tags": ["policy", "public services"]
+    },
+    {
+      "title": "Big firms promise your AI setup can move between tools",
+      "what": "OpenAI, Microsoft, NVIDIA and Notion signed a letter promising that shared knowledge, written instructions, skills and files could move between AI agents, though chat history and what an agent learns about you may stay behind, and no deadline was set.",
+      "why": "Organisations can lower the cost of switching tools by keeping their instructions and reference files in documents they own.",
+      "action": "Try",
+      "audience": ["builder", "decision"],
+      "tags": ["agents", "standards"]
+    },
+    {
+      "title": "US banks try to make customers pay for AI agent mistakes",
+      "what": "Wells Fargo and JPMorgan Chase changed account terms so customers carry some losses caused by AI tools they connect to their accounts, and California's consumer protection agency is asking whether that is legal.",
+      "why": "As agents start to move money, people will need clear, plain explanations of who is responsible, a classic behavioural-design problem.",
+      "action": "Pitch",
+      "audience": ["decision", "lay"],
+      "tags": ["finance", "liability"]
+    },
+    {
+      "title": "Americans grow more wary of AI with feelings",
+      "what": "A yearly Sentience Institute survey reportedly found that only 31 percent support legal rights for AI, over 82 percent think machines with feelings would harm humans, and 85 percent want such AI kept under human control.",
+      "why": "Public attitudes like these shape how people accept AI in services, and similar tracking surveys could be run in the region.",
+      "action": "Pitch",
+      "audience": ["lay", "decision"],
+      "tags": ["public opinion", "trust"]
+    }
+  ],
+  "saudi_lens": [
+    {"text": "Microsoft wants cloud firms to check who uses their most powerful AI, much like banks check customer identity. Saudi data centres that plan to serve foreign clients may need similar checks to keep access to top US models and chips."},
+    {"text": "As Saudi banks and payment firms open their systems to outside apps, the US fight over who pays for AI agent errors is an early warning to settle these rules before agents start moving money."}
+  ],
+  "idea": {
+    "title": "Who pays? A plain terms test",
+    "pitch": "Test whether a short, plain summary of who is responsible when an AI agent makes a payment mistake helps customers understand their risk and choose safer settings.",
+    "fit": "Financial services and consumer protection",
+    "first_step": "Write two versions of a one-paragraph liability notice, one legal and one plain, and test understanding with 40 people in a short online survey."
+  },
+  "idea_kids": {
+    "title": "Secret code club",
+    "pitch": "A paper kit where children make simple letter-swap codes, send coded notes to friends and learn why strong locks protect our messages and why passwords stay private.",
+    "age": "8 to 12",
+    "first_step": "Print a cardboard code wheel in Arabic and English letters and try it with one small group during a class break."
+  },
+  "watchlist": [
+    {"name": "Cisco", "sector": "Work and workforce", "note": "Its president says teams of eight are becoming teams of two supported by AI agents."},
+    {"name": "NVIDIA", "sector": "Policy and geopolitics", "note": "Its chief executive and top lawyer reportedly gave Congress different accounts of when he learned about a blocked customer."},
+    {"name": "Anthropic", "sector": "Science and research", "note": "One of its mathematicians says he has solved several famous number theory problems, but the proofs are not yet published."},
+    {"name": "JPMorgan Chase", "sector": "Business and markets", "note": "Reportedly in talks with AI firms to let agents pay with customers' cards."}
+  ],
+  "tool": {"name": "Cohere Transcribe 2", "use": "Downloadable speech-to-text models with a time stamp on every word, and a small version that runs on your own device, useful for interview transcripts that should not leave your machine. Check language support first.", "link": "https://cohere.com/blog/transcribe-2"},
+  "verify": [
+    "Anthropic and OpenAI models found real weaknesses in widely used encryption.",
+    "Attackers used AI tools in the DoorDash breach of more than 273 million email addresses.",
+    "Only 31 percent of Americans support legal rights for AI, per the Sentience Institute survey.",
+    "At Cisco, teams of eight are becoming teams of two with AI agents.",
+    "An Anthropic mathematician has proved the abc conjecture."
+  ],
+  "entities": [
+    {"name": "Anthropic", "type": "company", "sector": "Safety, security and governance", "url": "https://www.anthropic.com", "note": "Banned Claude from helping find new ways to break widely used encryption."},
+    {"name": "Microsoft", "type": "company", "sector": "Policy and geopolitics", "url": "https://www.microsoft.com", "note": "Asked Congress for a law limiting the riskiest AI abilities by mid 2027."},
+    {"name": "OpenAI", "type": "company", "sector": "Agents and automation", "url": "https://openai.com", "note": "Signed a letter promising that AI context can move between agents."},
+    {"name": "NVIDIA", "type": "company", "sector": "AI infrastructure and chips", "url": "https://www.nvidia.com", "note": "Signed the portability letter and faces questions over export-control oversight."},
+    {"name": "Notion", "type": "company", "sector": "Agents and automation", "url": "https://www.notion.com", "note": "Workspace software firm that signed the AI portability letter."},
+    {"name": "Sentience Institute", "type": "organisation", "sector": "Consumer and media", "url": "", "note": "Nonprofit that runs a yearly survey on attitudes to AI rights."},
+    {"name": "JPMorgan Chase", "type": "company", "sector": "Business and markets", "url": "https://www.jpmorganchase.com", "note": "Changed account terms on losses caused by connected AI tools."},
+    {"name": "Cisco", "type": "company", "sector": "Work and workforce", "url": "https://www.cisco.com", "note": "Building AI agents into its work to shrink team sizes."}
+  ],
+  "terms": [
+    {"term": "Encryption", "definition": "Scrambling data with maths so that only someone with the right key can read it, as with bank logins and private messages.", "audience": "lay"},
+    {"term": "Interoperability", "definition": "The ability of different systems or tools to work together and share data without extra conversion work.", "audience": "decision"},
+    {"term": "Liability", "definition": "Legal responsibility for paying for a loss or harm.", "audience": "lay"},
+    {"term": "Know your customer (KYC)", "definition": "Checks a provider makes to confirm who a customer is before giving them access to a service.", "audience": "decision"}
+  ],
+  "concepts": [
+    {"industry": "Safety, security and governance", "concept": "AI for cybersecurity", "summary": "Labs limit AI help with breaking encryption while firms rush to upgrade their digital locks.", "audience": ["decision", "builder"], "entities": ["Anthropic", "Microsoft"]},
+    {"industry": "Policy and geopolitics", "concept": "Precautionary AI regulation", "summary": "Proposals for pauses, pre-release testing and a right to a human decision gain ground in the US.", "audience": ["decision", "lay"], "entities": ["Microsoft"]},
+    {"industry": "Agents and automation", "concept": "Agent plugin standards", "summary": "Big firms promise that instructions, skills and files can move between different AI agents.", "audience": ["builder", "decision"], "entities": ["OpenAI", "Microsoft", "NVIDIA", "Notion"]},
+    {"industry": "Safety, security and governance", "concept": "Agent liability", "summary": "Banks and regulators argue over who pays when an AI agent moves money by mistake.", "audience": ["decision", "lay"], "entities": ["JPMorgan Chase"]},
+    {"industry": "Consumer and media", "concept": "Public trust in AI", "summary": "Surveys show people want AI kept under human control and resist giving it rights.", "audience": ["lay", "decision"], "entities": ["Sentience Institute"]}
+  ]
+}

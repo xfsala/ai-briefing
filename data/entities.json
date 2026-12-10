@@ -170,9 +170,9 @@
   "id": "anthropic",
   "name": "Anthropic",
   "type": "company",
-  "sector": "Agents and automation",
+  "sector": "Safety, security and governance",
   "url": "https://www.anthropic.com",
-  "note": "Its Opus 5.5 model powered the agent that ran a model company for seven weeks.",
+  "note": "Banned Claude from helping find new ways to break widely used encryption.",
   "days": [
    "2026-07-06",
    "2026-07-07",
@@ -258,7 +258,8 @@
    "2026-12-01",
    "2026-12-03",
    "2026-12-06",
-   "2026-12-08"
+   "2026-12-08",
+   "2026-12-10"
   ]
  },
  {
@@ -467,6 +468,17 @@
   "note": "Startup building AI agents for chip design.",
   "days": [
    "2026-10-15"
+  ]
+ },
+ {
+  "id": "cisco",
+  "name": "Cisco",
+  "type": "company",
+  "sector": "Work and workforce",
+  "url": "https://www.cisco.com",
+  "note": "Building AI agents into its work to shrink team sizes.",
+  "days": [
+   "2026-12-10"
   ]
  },
  {
@@ -1094,9 +1106,10 @@
   "type": "company",
   "sector": "Business and markets",
   "url": "https://www.jpmorganchase.com",
-  "note": "Blocks outside AI agents from acting in retail accounts.",
+  "note": "Changed account terms on losses caused by connected AI tools.",
   "days": [
-   "2026-10-15"
+   "2026-10-15",
+   "2026-12-10"
   ]
  },
  {
@@ -1356,9 +1369,9 @@
   "id": "microsoft",
   "name": "Microsoft",
   "type": "company",
-  "sector": "Agents and automation",
+  "sector": "Policy and geopolitics",
   "url": "https://www.microsoft.com",
-  "note": "Its research team built Freehand, a minimal coding agent setup.",
+  "note": "Asked Congress for a law limiting the riskiest AI abilities by mid 2027.",
   "days": [
    "2026-07-23",
    "2026-07-31",
@@ -1372,7 +1385,8 @@
    "2026-10-26",
    "2026-10-27",
    "2026-11-17",
-   "2026-12-06"
+   "2026-12-06",
+   "2026-12-10"
   ]
  },
  {
@@ -1521,6 +1535,17 @@
   ]
  },
  {
+  "id": "notion",
+  "name": "Notion",
+  "type": "company",
+  "sector": "Agents and automation",
+  "url": "https://www.notion.com",
+  "note": "Workspace software firm that signed the AI portability letter.",
+  "days": [
+   "2026-12-10"
+  ]
+ },
+ {
   "id": "nous-research",
   "name": "Nous Research",
   "type": "organisation",
@@ -1554,7 +1579,7 @@
   "type": "company",
   "sector": "AI infrastructure and chips",
   "url": "https://www.nvidia.com",
-  "note": "Its chief acknowledged chip smuggling to China in Senate testimony.",
+  "note": "Signed the portability letter and faces questions over export-control oversight.",
   "days": [
    "2026-07-07",
    "2026-07-15",
@@ -1592,7 +1617,8 @@
    "2026-11-19",
    "2026-12-01",
    "2026-12-03",
-   "2026-12-06"
+   "2026-12-06",
+   "2026-12-10"
   ]
  },
  {
@@ -1610,9 +1636,9 @@
   "id": "openai",
   "name": "OpenAI",
   "type": "company",
-  "sector": "Science and research",
+  "sector": "Agents and automation",
   "url": "https://openai.com",
-  "note": "Claims an unreleased model disproved a famous maths conjecture.",
+  "note": "Signed a letter promising that AI context can move between agents.",
   "days": [
    "2026-07-09",
    "2026-07-10",
@@ -1688,7 +1714,8 @@
    "2026-12-01",
    "2026-12-03",
    "2026-12-06",
-   "2026-12-08"
+   "2026-12-08",
+   "2026-12-10"
   ]
  },
  {
@@ -2006,6 +2033,17 @@
   "note": "Research firm that compared AI subscription value.",
   "days": [
    "2026-10-07"
+  ]
+ },
+ {
+  "id": "sentience-institute",
+  "name": "Sentience Institute",
+  "type": "organisation",
+  "sector": "Consumer and media",
+  "url": "",
+  "note": "Nonprofit that runs a yearly survey on attitudes to AI rights.",
+  "days": [
+   "2026-12-10"
   ]
  },
  {

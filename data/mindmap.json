@@ -412,12 +412,13 @@
     {
      "name": "Agent plugin standards",
      "kind": "concept",
-     "summary": "Shared formats that let one agent tool work across many assistants.",
+     "summary": "Big firms promise that instructions, skills and files can move between different AI agents.",
      "audience": [
       "builder",
       "decision"
      ],
      "days": [
+      "2026-12-10",
       "2026-08-07",
       "2026-07-29",
       "2026-07-17",
@@ -442,6 +443,14 @@
       },
       {
        "name": "Model Context Protocol",
+       "kind": "entity"
+      },
+      {
+       "name": "NVIDIA",
+       "kind": "entity"
+      },
+      {
+       "name": "Notion",
        "kind": "entity"
       },
       {
@@ -1183,12 +1192,13 @@
     {
      "name": "Public trust in AI",
      "kind": "concept",
-     "summary": "Many people use AI daily while remaining worried about it.",
+     "summary": "Surveys show people want AI kept under human control and resist giving it rights.",
      "audience": [
       "decision",
       "lay"
      ],
      "days": [
+      "2026-12-10",
       "2026-09-24",
       "2026-08-07",
       "2026-07-10"
@@ -1204,6 +1214,10 @@
       },
       {
        "name": "OpenAI",
+       "kind": "entity"
+      },
+      {
+       "name": "Sentience Institute",
        "kind": "entity"
       }
      ]
@@ -1904,14 +1918,20 @@
     {
      "name": "Precautionary AI regulation",
      "kind": "concept",
-     "summary": "International bodies urge safeguards before AI risks are fully understood.",
+     "summary": "Proposals for pauses, pre-release testing and a right to a human decision gain ground in the US.",
      "audience": [
-      "decision"
+      "decision",
+      "lay"
      ],
      "days": [
+      "2026-12-10",
       "2026-09-22"
      ],
      "children": [
+      {
+       "name": "Microsoft",
+       "kind": "entity"
+      },
       {
        "name": "United Nations",
        "kind": "entity"
@@ -2066,13 +2086,14 @@
     {
      "name": "AI for cybersecurity",
      "kind": "concept",
-     "summary": "AI maths advances and autonomous attackers push organisations to upgrade encryption and defences faster.",
+     "summary": "Labs limit AI help with breaking encryption while firms rush to upgrade their digital locks.",
      "audience": [
       "builder",
       "decision",
       "lay"
      ],
      "days": [
+      "2026-12-10",
       "2026-12-06",
       "2026-12-03",
       "2026-12-01",
@@ -2218,12 +2239,13 @@
     {
      "name": "Agent liability",
      "kind": "concept",
-     "summary": "Who pays when an AI agent acting for a person makes a mistake or is hacked.",
+     "summary": "Banks and regulators argue over who pays when an AI agent moves money by mistake.",
      "audience": [
       "decision",
       "lay"
      ],
      "days": [
+      "2026-12-10",
       "2026-11-19",
       "2026-10-29",
       "2026-10-12",
@@ -2237,6 +2259,10 @@
       },
       {
        "name": "Federal Trade Commission",
+       "kind": "entity"
+      },
+      {
+       "name": "JPMorgan Chase",
        "kind": "entity"
       },
       {

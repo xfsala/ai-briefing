@@ -1,5 +1,21 @@
 [
  {
+  "date": "2026-12-10",
+  "question": "Who should decide what AI may do for us, and who pays when it gets something wrong?",
+  "one_line": "The debate has moved from what AI can do to who sets its limits and who carries the cost when it fails.",
+  "titles": [
+   "Anthropic bans code-breaking research, Microsoft asks for a law",
+   "A US senator calls for a pause on advanced AI",
+   "Big firms promise your AI setup can move between tools",
+   "US banks try to make customers pay for AI agent mistakes",
+   "Americans grow more wary of AI with feelings"
+  ],
+  "newsletters": [
+   "Forward Future",
+   "The Neuron"
+  ]
+ },
+ {
   "date": "2026-12-08",
   "question": "When AI checks our work and also makes new work, who checks that the AI understood the task?",
   "one_line": "AI is starting to check large amounts of human work, from maths papers to job applications, but every result still needs a person to confirm that the AI understood what it was checking.",
