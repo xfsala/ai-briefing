@@ -1,5 +1,23 @@
 [
  {
+  "date": "2026-12-12",
+  "covers": {
+   "from": "2026-12-05",
+   "to": "2026-12-11"
+  },
+  "one_line": "This week's studies agree that people judge AI by how polished, human and convenient it feels, while labels and disclaimers do only part of the work, so safeguards must target the cues people really use.",
+  "titles": [
+   "\"This AI Can Make Mistakes\": How Disclaimer Wording Affects Reliance on a Biased AI",
+   "Generative AI search boosts perceived result quality regardless of the underlying information availability",
+   "Image Quality, Not Disclosure Labels, Shapes the Credibility of Artificial Intelligence-Generated Health Advertisements: Evidence From Webcam Eye Tracking",
+   "The Humanness Premium: How Anthropomorphism and Information Accuracy Shape Trust, Credibility and Visual Attention Towards an AI-Generated News Anchor",
+   "From Trust to Understanding: How AI Literacy Mediates Explainable AI effectiveness -- Experimental Evidence from HR Professionals",
+   "Chatbot Capture: How Curiosity and IT Mindfulness Draw Decision Makers into Conversational Decision Aids",
+   "LLM personas reverse where human political disagreement is greatest",
+   "Young Workers and Generative-AI-Exposed Occupations: Evidence from the Current Population Survey, 2015-2026"
+  ]
+ },
+ {
   "date": "2026-12-05",
   "covers": {
    "from": "2026-11-28",

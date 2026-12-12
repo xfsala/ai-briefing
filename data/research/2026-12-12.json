@@ -1,0 +1,111 @@
+{
+  "date": "2026-12-12",
+  "covers": {"from": "2026-12-05", "to": "2026-12-11"},
+  "question": "If AI answers look polished and sound human, what is left to tell us when they are wrong?",
+  "reflection": "Knowing which signals people actually use to judge AI lets us design warnings, labels and training that protect good judgement instead of just ticking a box.",
+  "one_line": "This week's studies agree that people judge AI by how polished, human and convenient it feels, while labels and disclaimers do only part of the work, so safeguards must target the cues people really use.",
+  "papers": [
+    {
+      "title": "\"This AI Can Make Mistakes\": How Disclaimer Wording Affects Reliance on a Biased AI",
+      "authors": "Katherine Zellner and Oded Nov",
+      "venue": "arXiv cs.HC",
+      "kind": "Preprint (not peer-reviewed)",
+      "study_type": "Randomised online experiment",
+      "summary": "266 people judged maintenance cases alone, then with a deliberately biased AI that carried one of several disclaimers, then alone again. A specific error rate (\"wrong 25% of the time\") cut agreement with bad advice more than a vague warning, and any warning beat none, yet overall accuracy did not improve and everyone's later solo judgements stayed shifted toward the AI's bias.",
+      "why": "Organisations rolling out AI tools often rely on a standard warning line, and this shows that wording matters but that a disclaimer alone will not stop bias from carrying over into people's own decisions.",
+      "audience": ["decision", "builder"],
+      "tags": ["trust", "decisions", "design"],
+      "link": "https://arxiv.org/abs/2612.07938"
+    },
+    {
+      "title": "Generative AI search boosts perceived result quality regardless of the underlying information availability",
+      "authors": "Marianne Aubin Le Quéré et al.",
+      "venue": "arXiv cs.CY",
+      "kind": "Preprint (not peer-reviewed)",
+      "study_type": "Large-scale audit plus pre-registered experiment",
+      "summary": "The team ran civic questions for every US county through Google's AI summaries and found the summaries appear even where local information is thin, leaning on aggregators rather than local news or government sources. In an experiment with nearly 2,000 people, the AI summaries were rated more relevant and credible than ordinary results, reduced clicks to sources, and made it harder to tell well-informed answers from poorly informed ones.",
+      "why": "Public bodies in the Gulf that publish service information online should expect AI summaries to stand between them and citizens, so making official sources clear and machine-readable becomes a priority.",
+      "audience": ["lay", "decision"],
+      "tags": ["information", "trust", "policy"],
+      "link": "https://arxiv.org/abs/2612.08402"
+    },
+    {
+      "title": "Image Quality, Not Disclosure Labels, Shapes the Credibility of Artificial Intelligence-Generated Health Advertisements: Evidence From Webcam Eye Tracking",
+      "authors": "Alkistis Kotsafti-Apergi et al.",
+      "venue": "arXiv cs.HC",
+      "kind": "Preprint (not peer-reviewed)",
+      "study_type": "Mixed-design experiment with eye tracking",
+      "summary": "155 adults rated vaccination adverts shown as real photos or as high- or low-quality AI images, with or without a label saying who made them. Only obviously poor AI images lost credibility; good AI images were trusted as much as photos, labels made no clear difference, and people looked at the label on only about a third of views.",
+      "why": "Health campaigns and regulators weighing mandatory AI labels should know that labels may go unseen, so quality standards and other checks may matter more for public trust.",
+      "audience": ["decision", "lay"],
+      "tags": ["health", "labels", "trust"],
+      "link": "https://arxiv.org/abs/2612.10063"
+    },
+    {
+      "title": "The Humanness Premium: How Anthropomorphism and Information Accuracy Shape Trust, Credibility and Visual Attention Towards an AI-Generated News Anchor",
+      "authors": "Aikaterini Salpa et al.",
+      "venue": "arXiv cs.HC",
+      "kind": "Preprint (not peer-reviewed)",
+      "study_type": "Within-subjects experiment with eye tracking",
+      "summary": "92 adults watched short clips of a synthetic news anchor that looked more or less human and made a health claim that was accurate, hedged or exaggerated. The more human the anchor looked, the more people trusted it, and an exaggerated claim from a very human anchor was rated above an accurate claim from a robotic one.",
+      "why": "Ministries and health agencies trying AI presenters for public messages need accuracy review that is at least as strong as the effort spent on making the presenter look real.",
+      "audience": ["lay", "decision"],
+      "tags": ["health", "trust", "media"],
+      "link": "https://arxiv.org/abs/2612.10045"
+    },
+    {
+      "title": "From Trust to Understanding: How AI Literacy Mediates Explainable AI effectiveness -- Experimental Evidence from HR Professionals",
+      "authors": "Yannick Kalff and Katharina Simbeck",
+      "venue": "arXiv cs.CY",
+      "kind": "Preprint (not peer-reviewed)",
+      "study_type": "Randomised controlled experiment",
+      "summary": "410 HR managers in Germany reviewed dashboards of AI hiring tools with different kinds of explanation. Simple lists of which factors mattered helped understanding most, while some explanations confused people with low AI literacy, and those with high literacy started overconfident before improving most.",
+      "why": "Labour-market and HR clients adopting AI screening tools should pair them with literacy training and explanations tailored to the user, not one generic dashboard.",
+      "audience": ["decision", "builder"],
+      "tags": ["work", "explainability", "literacy"],
+      "link": "https://arxiv.org/abs/2612.06582"
+    },
+    {
+      "title": "Chatbot Capture: How Curiosity and IT Mindfulness Draw Decision Makers into Conversational Decision Aids",
+      "authors": "Sahar Babaei et al.",
+      "venue": "arXiv cs.HC",
+      "kind": "Preprint (not peer-reviewed)",
+      "study_type": "Online experiment",
+      "summary": "272 people chose a flight from three travel sites, one of which had a chatbot. Prompting curiosity nearly doubled chatbot use, and those who used it searched the other sites less and gathered less information overall.",
+      "why": "Government portals and service platforms adding chatbots should check whether the chatbot quietly narrows people's search and comparison, a classic choice-architecture effect.",
+      "audience": ["decision", "builder"],
+      "tags": ["decisions", "chatbots", "behaviour"],
+      "link": "https://arxiv.org/abs/2612.08477"
+    },
+    {
+      "title": "LLM personas reverse where human political disagreement is greatest",
+      "authors": "Guoer Liu et al.",
+      "venue": "arXiv cs.AI / cs.CY",
+      "kind": "Preprint (not peer-reviewed)",
+      "study_type": "Comparison of LLM outputs with a human survey",
+      "summary": "Ten AI models given political personas were compared with about 1,800 US adults across ordinary and sensitive issues. Humans disagreed most on sensitive topics, but every AI persona showed the opposite pattern and gave far more uniform answers than real people.",
+      "why": "For a research consultancy tempted by synthetic respondents, this is a warning that AI panels can flip conclusions exactly on the sensitive topics clients care about most.",
+      "audience": ["builder", "decision"],
+      "tags": ["survey methods", "synthetic data", "bias"],
+      "link": "https://arxiv.org/abs/2612.10342"
+    },
+    {
+      "title": "Young Workers and Generative-AI-Exposed Occupations: Evidence from the Current Population Survey, 2015-2026",
+      "authors": "Manu Bhardwaj",
+      "venue": "arXiv econ.GN / cs.CY",
+      "kind": "Preprint (not peer-reviewed)",
+      "study_type": "Survey data analysis (pre-specified)",
+      "summary": "Using more than a decade of US household survey data, the author finds that jobs for 22 to 25 year olds in the occupations most exposed to generative AI fell by around 9% relative to older workers, mostly during the past year. The effect is smaller than earlier payroll estimates and comes with several caveats the author lists openly.",
+      "why": "With a young, fast-growing workforce, Saudi labour-market planners have reason to track entry-level hiring in AI-exposed roles now rather than wait for clear signals.",
+      "audience": ["decision", "lay"],
+      "tags": ["work", "youth", "labour market"],
+      "link": "https://arxiv.org/abs/2612.08082"
+    }
+  ],
+  "themes": [
+    "People judge AI by surface cues such as polish, human likeness and convenience more than by accuracy.",
+    "Labels and disclaimers help a little but are often unseen or leave bias in place.",
+    "Chat-style and summary interfaces shrink how far people search and compare.",
+    "AI stand-ins for survey respondents fail most on sensitive topics, the ones that matter most."
+  ]
+}
