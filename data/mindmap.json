@@ -1551,13 +1551,14 @@
     {
      "name": "AI drug discovery",
      "kind": "concept",
-     "summary": "Open, offline models that rank drug candidates before lab tests.",
+     "summary": "AI models narrow the search for cell signals, seizures and patient groups, while labs confirm the results.",
      "audience": [
       "builder",
       "decision",
       "lay"
      ],
      "days": [
+      "2026-12-13",
       "2026-12-03",
       "2026-11-24",
       "2026-11-18",
@@ -1572,11 +1573,19 @@
        "kind": "entity"
       },
       {
+       "name": "Dana-Farber Cancer Institute",
+       "kind": "entity"
+      },
+      {
        "name": "Google DeepMind",
        "kind": "entity"
       },
       {
        "name": "Isomorphic Labs",
+       "kind": "entity"
+      },
+      {
+       "name": "Meta",
        "kind": "entity"
       },
       {
@@ -1596,18 +1605,23 @@
     {
      "name": "AI in hospital operations",
      "kind": "concept",
-     "summary": "AI layers that connect patient records, billing and guidelines for staff.",
+     "summary": "Logging how hospital AI tools behave in real use reveals problems that tests before launch missed.",
      "audience": [
       "builder",
       "decision"
      ],
      "days": [
+      "2026-12-13",
       "2026-11-11",
       "2026-07-06"
      ],
      "children": [
       {
        "name": "Google Cloud",
+       "kind": "entity"
+      },
+      {
+       "name": "Harvard Medical School",
        "kind": "entity"
       },
       {
@@ -1798,12 +1812,13 @@
     {
      "name": "Data-centre backlash",
      "kind": "concept",
-     "summary": "Local and political resistance to AI data centres over power, water and costs.",
+     "summary": "Financing gaps, proposed pauses and a shortage of local electricians slow the AI build-out.",
      "audience": [
       "decision",
       "lay"
      ],
      "days": [
+      "2026-12-13",
       "2026-11-09",
       "2026-09-23",
       "2026-09-08",
@@ -1813,6 +1828,14 @@
      "children": [
       {
        "name": "Data Center Watch",
+       "kind": "entity"
+      },
+      {
+       "name": "NVIDIA",
+       "kind": "entity"
+      },
+      {
+       "name": "Nscale",
        "kind": "entity"
       },
       {
@@ -2345,17 +2368,23 @@
     {
      "name": "Content safety filters",
      "kind": "concept",
-     "summary": "Small models that screen inputs and outputs for unsafe content.",
+     "summary": "Chatbots move from simple refusals to graded steps such as warnings, ended chats and short account pauses.",
      "audience": [
       "builder",
-      "decision"
+      "decision",
+      "lay"
      ],
      "days": [
+      "2026-12-13",
       "2026-08-05"
      ],
      "children": [
       {
        "name": "Mistral AI",
+       "kind": "entity"
+      },
+      {
+       "name": "OpenAI",
        "kind": "entity"
       }
      ]
@@ -2977,16 +3006,22 @@
     {
      "name": "Workplace AI monitoring",
      "kind": "concept",
-     "summary": "Employers gaining tools to see how staff use AI assistants at work.",
+     "summary": "Unions want human review of AI decisions on hiring, schedules and firing.",
      "audience": [
-      "decision"
+      "decision",
+      "lay"
      ],
      "days": [
+      "2026-12-13",
       "2026-11-02"
      ],
      "children": [
       {
        "name": "Anthropic",
+       "kind": "entity"
+      },
+      {
+       "name": "International Trade Union Confederation",
        "kind": "entity"
       }
      ]

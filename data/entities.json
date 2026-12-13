@@ -582,6 +582,17 @@
   ]
  },
  {
+  "id": "dana-farber-cancer-institute",
+  "name": "Dana-Farber Cancer Institute",
+  "type": "organisation",
+  "sector": "Healthcare and life sciences",
+  "url": "https://www.dana-farber.org",
+  "note": "Grouped cancer patients by tumour genetics to compare treatment responses.",
+  "days": [
+   "2026-12-13"
+  ]
+ },
+ {
   "id": "danaher",
   "name": "Danaher",
   "type": "company",
@@ -934,7 +945,7 @@
   "type": "organisation",
   "sector": "Science and research",
   "url": "https://deepmind.google",
-  "note": "Published Formal Papers, AI translations of research papers into checkable proofs.",
+  "note": "Released AlphaFold Kinome predictions on how cells switch proteins on and off.",
   "days": [
    "2026-07-31",
    "2026-08-19",
@@ -953,7 +964,8 @@
    "2026-11-20",
    "2026-12-01",
    "2026-12-03",
-   "2026-12-08"
+   "2026-12-08",
+   "2026-12-13"
   ]
  },
  {
@@ -998,6 +1010,17 @@
   "note": "Toolkit that searches for better agent setups automatically.",
   "days": [
    "2026-07-05"
+  ]
+ },
+ {
+  "id": "harvard-medical-school",
+  "name": "Harvard Medical School",
+  "type": "organisation",
+  "sector": "Healthcare and life sciences",
+  "url": "https://hms.harvard.edu",
+  "note": "Built MedLog to record how medical AI tools behave after launch.",
+  "days": [
+   "2026-12-13"
   ]
  },
  {
@@ -1064,6 +1087,17 @@
   "note": "Its team built TabICL.",
   "days": [
    "2026-07-26"
+  ]
+ },
+ {
+  "id": "international-trade-union-confederation",
+  "name": "International Trade Union Confederation",
+  "type": "organisation",
+  "sector": "Work and workforce",
+  "url": "https://www.ituc-csi.org",
+  "note": "Global union body calling for human review of workplace AI decisions.",
+  "days": [
+   "2026-12-13"
   ]
  },
  {
@@ -1312,9 +1346,9 @@
   "id": "meta",
   "name": "Meta",
   "type": "company",
-  "sector": "Data and analytics",
+  "sector": "Healthcare and life sciences",
   "url": "https://about.meta.com",
-  "note": "Released e-means, a faster way to group documents for search.",
+  "note": "Shared a research model that reads several types of brain recording.",
   "days": [
    "2026-08-06",
    "2026-08-10",
@@ -1334,7 +1368,8 @@
    "2026-10-21",
    "2026-11-09",
    "2026-11-12",
-   "2026-11-24"
+   "2026-11-24",
+   "2026-12-13"
   ]
  },
  {
@@ -1563,6 +1598,17 @@
   ]
  },
  {
+  "id": "nscale",
+  "name": "Nscale",
+  "type": "company",
+  "sector": "AI infrastructure and chips",
+  "url": "https://www.nscale.com",
+  "note": "Paused a West Virginia data centre meant for Anthropic over financing.",
+  "days": [
+   "2026-12-13"
+  ]
+ },
+ {
   "id": "ntt-data",
   "name": "NTT Data",
   "type": "company",
@@ -1579,7 +1625,7 @@
   "type": "company",
   "sector": "AI infrastructure and chips",
   "url": "https://www.nvidia.com",
-  "note": "Signed the portability letter and faces questions over export-control oversight.",
+  "note": "Considering leasing supercomputers abroad to curb chip smuggling.",
   "days": [
    "2026-07-07",
    "2026-07-15",
@@ -1618,7 +1664,8 @@
    "2026-12-01",
    "2026-12-03",
    "2026-12-06",
-   "2026-12-10"
+   "2026-12-10",
+   "2026-12-13"
   ]
  },
  {
@@ -1636,9 +1683,9 @@
   "id": "openai",
   "name": "OpenAI",
   "type": "company",
-  "sector": "Agents and automation",
+  "sector": "Safety, security and governance",
   "url": "https://openai.com",
-  "note": "Signed a letter promising that AI context can move between agents.",
+  "note": "Added warnings, ended chats and short account pauses for violent conversations.",
   "days": [
    "2026-07-09",
    "2026-07-10",
@@ -1715,7 +1762,8 @@
    "2026-12-03",
    "2026-12-06",
    "2026-12-08",
-   "2026-12-10"
+   "2026-12-10",
+   "2026-12-13"
   ]
  },
  {

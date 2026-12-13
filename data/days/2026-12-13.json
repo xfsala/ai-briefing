@@ -1,0 +1,109 @@
+{
+  "date": "2026-12-13",
+  "covers": {"from": "2026-12-10", "to": "2026-12-12"},
+  "sources": [
+    {"newsletter": "The Neuron", "subject": "OpenAI added a 24-hour ChatGPT timeout", "link": "https://www.theneurondaily.com/p/openai-added-a-24-hour-chatgpt-timeout"},
+    {"newsletter": "Forward Future", "subject": "The hidden risks lurking inside medical AI", "link": "https://briefing.forwardfuture.ai/p/hospitals-measure-ai-risks-workplace-surveillance-cia-intelligence-sharing"},
+    {"newsletter": "The Neuron", "subject": "Three AI medical wins you missed", "link": "https://www.theneurondaily.com/p/google-meta-aim-ai-at-disease"},
+    {"newsletter": "Forward Future", "subject": "NVIDIA's plan to curb chip smuggling", "link": "https://briefing.forwardfuture.ai/p/ai-maps-cell-signals-model-espionage-risks-unemployment-cyberattacks"},
+    {"newsletter": "SemiAnalysis", "subject": "Is the US Running Out of People to Build Datacenters?", "link": "https://newsletter.semianalysis.com/p/is-the-us-running-out-of-people-to"}
+  ],
+  "question": "If AI does the first check on patients and workers, who checks the AI after it starts work?",
+  "reflection": "When we keep watching AI after it starts work, its mistakes become lessons, and people stay in charge of what matters most.",
+  "one_line": "The focus is moving from building AI tools to watching how they behave once real people depend on them.",
+  "top_stories": [
+    {
+      "title": "A flight recorder for hospital AI",
+      "what": "Harvard Medical School researchers built MedLog, a log of how medical AI tools behave after launch, and in four health systems it caught problems earlier checks missed, such as a warning tool that sent so many alerts that staff began to ignore them.",
+      "why": "Hospitals need ongoing checks on how staff actually respond to AI alerts, which is human behaviour research, not only technical testing.",
+      "action": "Pitch",
+      "audience": ["decision", "builder"],
+      "tags": ["health", "monitoring"]
+    },
+    {
+      "title": "ChatGPT can now end chats about violence",
+      "what": "OpenAI added steps between a refusal and a ban: a warning, then an ended chat with a pointer to help, then a 24-hour account pause, and it says risky messages fell 43 percent where the steps were active.",
+      "why": "Graded warnings are a behavioural design choice, and their real effect still needs independent testing.",
+      "action": "Watch",
+      "audience": ["lay", "decision"],
+      "tags": ["safety", "design"]
+    },
+    {
+      "title": "AI shortens the list, people still confirm",
+      "what": "In two days, Google DeepMind released over 150 million predictions on how cells switch proteins on and off, Meta shared a model that reads brain recordings and spotted most seizures in past data, and Dana-Farber grouped cancer patients by tumour genes instead of organ.",
+      "why": "Each tool narrows the search, but labs, trials and clinicians still have to prove the results.",
+      "action": "Watch",
+      "audience": ["lay", "decision"],
+      "tags": ["health", "science"]
+    },
+    {
+      "title": "Workers ask for a say in workplace AI",
+      "what": "The International Trade Union Confederation called for human review of automated decisions and a ban on firing by algorithm, while a Pew survey reportedly found 72 percent of US adults think AI is moving too fast, up from 63 percent in February.",
+      "why": "Employers that explain and share control over AI decisions may avoid the trust loss these numbers point to.",
+      "action": "Pitch",
+      "audience": ["decision", "lay"],
+      "tags": ["work", "trust"]
+    },
+    {
+      "title": "Data centres meet money, politics and labour limits",
+      "what": "Nscale paused a US site meant for Anthropic over financing, Senator Josh Hawley proposed a one-year pause on new AI data centres unless operators cover power costs and hold local hearings, and SemiAnalysis says electricians exist but not near the sites, so pay is soaring.",
+      "why": "The AI build-out depends on people and local consent as much as on chips.",
+      "action": "Watch",
+      "audience": ["decision"],
+      "tags": ["infrastructure", "labour"]
+    }
+  ],
+  "saudi_lens": [
+    {"text": "SemiAnalysis argues that US data centre builders are short of skilled electricians near each site, not short of money. Saudi Arabia's large data centre plans face the same question, so local trade training and factory-built modules may matter as much as chips."},
+    {"text": "NVIDIA reportedly plans to lease assembled supercomputers through overseas partners instead of selling chips outright, to keep control of where they end up. Gulf buyers may find themselves renting top AI systems under closer checks rather than owning them."}
+  ],
+  "idea": {
+    "title": "Alert fatigue check for hospital AI",
+    "pitch": "Study how nurses and doctors respond to AI warnings over time, and test simple changes, such as fewer or ranked alerts, that keep important warnings from being ignored.",
+    "fit": "Hospital",
+    "first_step": "Ask one ward for a month of anonymised alert logs and count how often alerts were opened, dismissed or acted on."
+  },
+  "idea_kids": {
+    "title": "Rule makers and loophole finders",
+    "pitch": "A table game where one team writes rules for a simple robot made of cards, and the other team looks for ways the robot could follow the rules but miss the real goal, then both teams fix the rules together.",
+    "age": "9 to 13",
+    "first_step": "Draw ten robot action cards in Arabic and English and play one round with a small group after school."
+  },
+  "watchlist": [
+    {"name": "NVIDIA", "sector": "Policy and geopolitics", "note": "Its chief executive told lawmakers it may lease supercomputers instead of selling chips abroad, to stop smuggling."},
+    {"name": "Meta", "sector": "Agents and automation", "note": "The UK competition regulator is investigating whether it blocked rival AI assistants on WhatsApp."},
+    {"name": "OpenAI", "sector": "Safety, security and governance", "note": "Its first Community Safety Report is due in early 2027 and should show whether the new chat limits work."}
+  ],
+  "tool": {"name": "Descript", "use": "Transcribes recordings and lets you edit audio and video by editing the text, useful for cutting interview and focus group clips. Check data handling before uploading sensitive recordings.", "link": "https://www.descript.com"},
+  "verify": [
+    "Accounts with OpenAI's new safeguards sent 43 percent fewer messages signalling risk to others.",
+    "72 percent of US adults say AI is moving too fast, per Pew.",
+    "Meta's brain model caught 75 percent of seizures at one false alarm per hour in recorded data.",
+    "US data centre electricians are already paid about 142 percent above their state's median wage, per SemiAnalysis.",
+    "An AI-assisted cyberattack forced some US states to take unemployment websites offline.",
+    "The CIA is sharing classified economic intelligence with leading US AI companies."
+  ],
+  "entities": [
+    {"name": "Harvard Medical School", "type": "organisation", "sector": "Healthcare and life sciences", "url": "https://hms.harvard.edu", "note": "Built MedLog to record how medical AI tools behave after launch."},
+    {"name": "OpenAI", "type": "company", "sector": "Safety, security and governance", "url": "https://openai.com", "note": "Added warnings, ended chats and short account pauses for violent conversations."},
+    {"name": "Google DeepMind", "type": "organisation", "sector": "Science and research", "url": "https://deepmind.google", "note": "Released AlphaFold Kinome predictions on how cells switch proteins on and off."},
+    {"name": "Meta", "type": "company", "sector": "Healthcare and life sciences", "url": "https://www.meta.com", "note": "Shared a research model that reads several types of brain recording."},
+    {"name": "Dana-Farber Cancer Institute", "type": "organisation", "sector": "Healthcare and life sciences", "url": "https://www.dana-farber.org", "note": "Grouped cancer patients by tumour genetics to compare treatment responses."},
+    {"name": "International Trade Union Confederation", "type": "organisation", "sector": "Work and workforce", "url": "https://www.ituc-csi.org", "note": "Global union body calling for human review of workplace AI decisions."},
+    {"name": "Nscale", "type": "company", "sector": "AI infrastructure and chips", "url": "https://www.nscale.com", "note": "Paused a West Virginia data centre meant for Anthropic over financing."},
+    {"name": "NVIDIA", "type": "company", "sector": "AI infrastructure and chips", "url": "https://www.nvidia.com", "note": "Considering leasing supercomputers abroad to curb chip smuggling."}
+  ],
+  "terms": [
+    {"term": "Alert fatigue", "definition": "When people get so many warnings that they start to ignore them, including the important ones.", "audience": "lay"},
+    {"term": "Post-deployment monitoring", "definition": "Checking how an AI tool behaves after it is in real use, not only before launch.", "audience": "decision"},
+    {"term": "Kinase", "definition": "An enzyme that adds a small chemical tag to a protein, which works like an on or off switch inside a cell.", "audience": "lay"},
+    {"term": "Moratorium", "definition": "A temporary, official pause on an activity, such as new building, while rules are agreed.", "audience": "lay"}
+  ],
+  "concepts": [
+    {"industry": "Healthcare and life sciences", "concept": "AI in hospital operations", "summary": "Logging how hospital AI tools behave in real use reveals problems that tests before launch missed.", "audience": ["decision", "builder"], "entities": ["Harvard Medical School"]},
+    {"industry": "Healthcare and life sciences", "concept": "AI drug discovery", "summary": "AI models narrow the search for cell signals, seizures and patient groups, while labs confirm the results.", "audience": ["lay", "decision"], "entities": ["Google DeepMind", "Meta", "Dana-Farber Cancer Institute"]},
+    {"industry": "Safety, security and governance", "concept": "Content safety filters", "summary": "Chatbots move from simple refusals to graded steps such as warnings, ended chats and short account pauses.", "audience": ["lay", "decision"], "entities": ["OpenAI"]},
+    {"industry": "Work and workforce", "concept": "Workplace AI monitoring", "summary": "Unions want human review of AI decisions on hiring, schedules and firing.", "audience": ["decision", "lay"], "entities": ["International Trade Union Confederation"]},
+    {"industry": "Policy and geopolitics", "concept": "Data-centre backlash", "summary": "Financing gaps, proposed pauses and a shortage of local electricians slow the AI build-out.", "audience": ["decision"], "entities": ["Nscale", "NVIDIA"]}
+  ]
+}

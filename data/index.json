@@ -1,5 +1,22 @@
 [
  {
+  "date": "2026-12-13",
+  "question": "If AI does the first check on patients and workers, who checks the AI after it starts work?",
+  "one_line": "The focus is moving from building AI tools to watching how they behave once real people depend on them.",
+  "titles": [
+   "A flight recorder for hospital AI",
+   "ChatGPT can now end chats about violence",
+   "AI shortens the list, people still confirm",
+   "Workers ask for a say in workplace AI",
+   "Data centres meet money, politics and labour limits"
+  ],
+  "newsletters": [
+   "Forward Future",
+   "SemiAnalysis",
+   "The Neuron"
+  ]
+ },
+ {
   "date": "2026-12-10",
   "question": "Who should decide what AI may do for us, and who pays when it gets something wrong?",
   "one_line": "The debate has moved from what AI can do to who sets its limits and who carries the cost when it fails.",

@@ -121,6 +121,15 @@
   ]
  },
  {
+  "id": "alert-fatigue",
+  "term": "Alert fatigue",
+  "definition": "When people get so many warnings that they start to ignore them, including the important ones.",
+  "audience": "lay",
+  "days": [
+   "2026-12-13"
+  ]
+ },
+ {
   "id": "ambient-ai",
   "term": "Ambient AI",
   "definition": "AI built into devices around you that senses context and acts in the background, without you opening an app.",
@@ -760,6 +769,15 @@
   ]
  },
  {
+  "id": "kinase",
+  "term": "Kinase",
+  "definition": "An enzyme that adds a small chemical tag to a protein, which works like an on or off switch inside a cell.",
+  "audience": "lay",
+  "days": [
+   "2026-12-13"
+  ]
+ },
+ {
   "id": "know-your-customer-kyc",
   "term": "Know your customer (KYC)",
   "definition": "Checks a provider makes to confirm who a customer is before giving them access to a service.",
@@ -913,6 +931,15 @@
   ]
  },
  {
+  "id": "moratorium",
+  "term": "Moratorium",
+  "definition": "A temporary, official pause on an activity, such as new building, while rules are agreed.",
+  "audience": "lay",
+  "days": [
+   "2026-12-13"
+  ]
+ },
+ {
   "id": "multi-agent-simulation",
   "term": "Multi-agent simulation",
   "definition": "Using many AI agents to imitate how groups of people might behave.",
@@ -1035,6 +1062,15 @@
   "days": [
    "2026-07-15",
    "2026-07-20"
+  ]
+ },
+ {
+  "id": "post-deployment-monitoring",
+  "term": "Post-deployment monitoring",
+  "definition": "Checking how an AI tool behaves after it is in real use, not only before launch.",
+  "audience": "decision",
+  "days": [
+   "2026-12-13"
   ]
  },
  {
