@@ -915,7 +915,8 @@
    "2026-07-19",
    "2026-07-21",
    "2026-07-23",
-   "2026-10-11"
+   "2026-10-11",
+   "2026-12-15"
   ]
  },
  {
@@ -1005,7 +1006,8 @@
    "2026-10-07",
    "2026-10-16",
    "2026-11-05",
-   "2026-11-09"
+   "2026-11-09",
+   "2026-12-15"
   ]
  },
  {
@@ -1129,6 +1131,15 @@
   "audience": "lay",
   "days": [
    "2026-12-03"
+  ]
+ },
+ {
+  "id": "price-elasticity",
+  "term": "Price elasticity",
+  "definition": "How much people change what they buy when the price changes; low elasticity means cheaper prices bring little extra use.",
+  "audience": "decision",
+  "days": [
+   "2026-12-15"
   ]
  },
  {
@@ -1383,6 +1394,15 @@
    "2026-09-04",
    "2026-11-13",
    "2026-11-20"
+  ]
+ },
+ {
+  "id": "self-selection-bias",
+  "term": "Self-selection bias",
+  "definition": "When the people who choose to answer a survey differ from the wider public, so the results may not apply to everyone.",
+  "audience": "lay",
+  "days": [
+   "2026-12-15"
   ]
  },
  {

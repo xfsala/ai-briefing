@@ -223,12 +223,13 @@
     {
      "name": "Open model ecosystems",
      "kind": "concept",
-     "summary": "Freely available models backed by chipmakers and labs, which smaller teams rely on.",
+     "summary": "Open-weight models now carry most of the text on one major AI service at a fraction of the spending.",
      "audience": [
       "builder",
       "decision"
      ],
      "days": [
+      "2026-12-15",
       "2026-11-13",
       "2026-10-30",
       "2026-10-16",
@@ -246,6 +247,10 @@
      "children": [
       {
        "name": "AT&T",
+       "kind": "entity"
+      },
+      {
+       "name": "Airbnb",
        "kind": "entity"
       },
       {
@@ -313,6 +318,10 @@
        "kind": "entity"
       },
       {
+       "name": "Vercel",
+       "kind": "entity"
+      },
+      {
        "name": "Z.ai",
        "kind": "entity"
       }
@@ -327,13 +336,14 @@
     {
      "name": "Agent adoption gap",
      "kind": "concept",
-     "summary": "Consumers rarely use AI agents for tasks that existing apps already make quick.",
+     "summary": "A small share of businesses drive most AI spending while the typical firm spends very little.",
      "audience": [
       "builder",
       "decision",
       "lay"
      ],
      "days": [
+      "2026-12-15",
       "2026-11-05",
       "2026-10-20",
       "2026-10-14",
@@ -351,6 +361,10 @@
       },
       {
        "name": "Pew Research Center",
+       "kind": "entity"
+      },
+      {
+       "name": "Ramp",
        "kind": "entity"
       },
       {
@@ -1192,12 +1206,13 @@
     {
      "name": "Public trust in AI",
      "kind": "concept",
-     "summary": "Surveys show people want AI kept under human control and resist giving it rights.",
+     "summary": "A large user study finds safety matters most in rich regions and access matters most in poorer ones.",
      "audience": [
       "decision",
       "lay"
      ],
      "days": [
+      "2026-12-15",
       "2026-12-10",
       "2026-09-24",
       "2026-08-07",
@@ -2109,13 +2124,14 @@
     {
      "name": "AI for cybersecurity",
      "kind": "concept",
-     "summary": "Labs limit AI help with breaking encryption while firms rush to upgrade their digital locks.",
+     "summary": "A free downloadable model reportedly matched a top closed model in simulated hacking tests.",
      "audience": [
       "builder",
       "decision",
       "lay"
      ],
      "days": [
+      "2026-12-15",
       "2026-12-10",
       "2026-12-06",
       "2026-12-03",
@@ -2162,6 +2178,10 @@
        "kind": "entity"
       },
       {
+       "name": "Moonshot AI",
+       "kind": "entity"
+      },
+      {
        "name": "OpenAI",
        "kind": "entity"
       },
@@ -2171,6 +2191,10 @@
       },
       {
        "name": "T3MP3ST",
+       "kind": "entity"
+      },
+      {
+       "name": "UK AI Security Institute",
        "kind": "entity"
       },
       {
@@ -2641,13 +2665,14 @@
     {
      "name": "Recursive self-improvement risk",
      "kind": "concept",
-     "summary": "Signs that AI is speeding up AI research inside labs, and doubts about releasing new models.",
+     "summary": "A leading lab now calls the risk of AI helping build its successors uncertain, and its chief executive asks for a government brake.",
      "audience": [
       "builder",
       "decision",
       "lay"
      ],
      "days": [
+      "2026-12-15",
       "2026-12-01",
       "2026-11-03",
       "2026-09-10",

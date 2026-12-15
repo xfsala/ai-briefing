@@ -22,6 +22,17 @@
   ]
  },
  {
+  "id": "airbnb",
+  "name": "Airbnb",
+  "type": "company",
+  "sector": "Consumer and media",
+  "url": "https://www.airbnb.com",
+  "note": "Trained a small open model to check pricing and payment rules cheaply.",
+  "days": [
+   "2026-12-15"
+  ]
+ },
+ {
   "id": "akamai",
   "name": "Akamai",
   "type": "company",
@@ -170,9 +181,9 @@
   "id": "anthropic",
   "name": "Anthropic",
   "type": "company",
-  "sector": "Safety, security and governance",
+  "sector": "Frontier AI",
   "url": "https://www.anthropic.com",
-  "note": "Banned Claude from helping find new ways to break widely used encryption.",
+  "note": "Interviewed about 490,000 users and raised its estimate of the risk of AI building its successors.",
   "days": [
    "2026-07-06",
    "2026-07-07",
@@ -259,7 +270,8 @@
    "2026-12-03",
    "2026-12-06",
    "2026-12-08",
-   "2026-12-10"
+   "2026-12-10",
+   "2026-12-15"
   ]
  },
  {
@@ -1501,7 +1513,7 @@
   "type": "company",
   "sector": "Frontier models",
   "url": "https://www.moonshot.ai",
-  "note": "Chinese lab behind the Kimi assistant.",
+  "note": "Chinese lab behind the downloadable Kimi models.",
   "days": [
    "2026-07-06",
    "2026-07-17",
@@ -1511,7 +1523,8 @@
    "2026-10-26",
    "2026-10-30",
    "2026-11-05",
-   "2026-11-06"
+   "2026-11-06",
+   "2026-12-15"
   ]
  },
  {
@@ -1683,9 +1696,9 @@
   "id": "openai",
   "name": "OpenAI",
   "type": "company",
-  "sector": "Safety, security and governance",
+  "sector": "Frontier models",
   "url": "https://openai.com",
-  "note": "Added warnings, ended chats and short account pauses for violent conversations.",
+  "note": "Released GPT-6.3 Astra, which reads sound and motion directly.",
   "days": [
    "2026-07-09",
    "2026-07-10",
@@ -1763,7 +1776,8 @@
    "2026-12-06",
    "2026-12-08",
    "2026-12-10",
-   "2026-12-13"
+   "2026-12-13",
+   "2026-12-15"
   ]
  },
  {
@@ -1954,11 +1968,12 @@
   "id": "ramp",
   "name": "Ramp",
   "type": "company",
-  "sector": "Fintech",
+  "sector": "Business and markets",
   "url": "https://ramp.com",
-  "note": "Corporate card company that publishes business spending trends.",
+  "note": "Payments company whose card data tracks how much businesses spend on AI.",
   "days": [
-   "2026-11-09"
+   "2026-11-09",
+   "2026-12-15"
   ]
  },
  {
@@ -2344,9 +2359,10 @@
   "type": "organisation",
   "sector": "Safety, security and governance",
   "url": "https://www.aisi.gov.uk",
-  "note": "Backed a study on rising AI deception reports.",
+  "note": "Government body that tested open models in simulated hacking ranges.",
   "days": [
-   "2026-09-02"
+   "2026-09-02",
+   "2026-12-15"
   ]
  },
  {
@@ -2478,11 +2494,12 @@
   "id": "vercel",
   "name": "Vercel",
   "type": "company",
-  "sector": "Developer tools",
+  "sector": "AI infrastructure and chips",
   "url": "https://vercel.com",
-  "note": "Web platform company whose lab released agent-desktop.",
+  "note": "Cloud platform whose year-end report tracked the rise of open-weight models.",
   "days": [
-   "2026-11-02"
+   "2026-11-02",
+   "2026-12-15"
   ]
  },
  {

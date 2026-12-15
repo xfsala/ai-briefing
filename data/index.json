@@ -1,5 +1,22 @@
 [
  {
+  "date": "2026-12-15",
+  "question": "When people ask for safer AI and cheaper AI at the same time, whose needs should come first?",
+  "one_line": "Users ask for safer AI while cheaper open models take over everyday work, and the gap between heavy and light AI users keeps growing.",
+  "titles": [
+   "Claude users put safety first, but not everywhere",
+   "AI labs and leaders sound new warnings",
+   "Cheaper open models now do most of the work",
+   "Most businesses spend very little on AI",
+   "OpenAI's new model takes more initiative, for better and worse"
+  ],
+  "newsletters": [
+   "AI Made Simple",
+   "Forward Future",
+   "The Neuron"
+  ]
+ },
+ {
   "date": "2026-12-13",
   "question": "If AI does the first check on patients and workers, who checks the AI after it starts work?",
   "one_line": "The focus is moving from building AI tools to watching how they behave once real people depend on them.",

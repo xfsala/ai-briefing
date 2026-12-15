@@ -1,0 +1,106 @@
+{
+  "date": "2026-12-15",
+  "covers": {"from": "2026-12-13", "to": "2026-12-14"},
+  "sources": [
+    {"newsletter": "The Neuron", "subject": "Open-weight models took 62% of AI traffic", "link": "https://www.theneurondaily.com/p/open-weight-models-took-62-of-ai-traffic"},
+    {"newsletter": "AI Made Simple", "subject": "Everyone Is Misreading AI Adoption", "link": "https://www.artificialintelligencemadesimple.com/p/everyone-is-misreading-ai-adoption"},
+    {"newsletter": "The Neuron", "subject": "Claude's top ask is safer AI", "link": "https://www.theneurondaily.com/p/claude-users-want-safer-ai"},
+    {"newsletter": "Forward Future", "subject": "We Spent Billions of Tokens Testing Astra 6.3", "link": "https://briefing.forwardfuture.ai/p/openai-s-new-astra-china-s-factory-ai-a-better-way-to-pick-models"}
+  ],
+  "question": "When people ask for safer AI and cheaper AI at the same time, whose needs should come first?",
+  "reflection": "Listening to what people in rich and poor countries each need from AI can help us build tools that are both safe and within everyone's reach.",
+  "one_line": "Users ask for safer AI while cheaper open models take over everyday work, and the gap between heavy and light AI users keeps growing.",
+  "top_stories": [
+    {
+      "title": "Claude users put safety first, but not everywhere",
+      "what": "Anthropic used an AI interviewer to talk with about 490,000 of its users in 180 countries: 32 percent asked for safer AI and 27 percent for better access, with safety leading in richer regions and access leading in Africa, Latin America and the Middle East.",
+      "why": "It is a huge AI-run survey with a self-selected sample, a useful case study in both the promise and the limits of AI interviewing for research.",
+      "action": "Pitch",
+      "audience": ["lay", "decision"],
+      "tags": ["trust", "research methods"]
+    },
+    {
+      "title": "AI labs and leaders sound new warnings",
+      "what": "Anthropic says the risk of AI helping to build its own successors is now uncertain rather than low, its chief executive proposed a government body that sets the pace of AI development, Bill Gates expects serious cyberattacks every week, and the UK AI Security Institute found a free downloadable Chinese model matched a top closed model in simulated hacking tests.",
+      "why": "Clients will face questions from boards and regulators about AI risk, and need plain, evidence-based ways to explain it.",
+      "action": "Watch",
+      "audience": ["decision", "lay"],
+      "tags": ["safety", "cybersecurity"]
+    },
+    {
+      "title": "Cheaper open models now do most of the work",
+      "what": "Vercel says open-weight models handled 62 percent of the text on its AI service in November, up from 7 percent a year earlier, while companies such as Airbnb trained small models that reportedly match leading ones on narrow jobs at about 1 percent of the cost.",
+      "why": "Research teams can send routine coding and sorting to cheap models and keep the expensive ones for hard judgement calls.",
+      "action": "Try",
+      "audience": ["builder", "decision"],
+      "tags": ["models", "cost"]
+    },
+    {
+      "title": "Most businesses spend very little on AI",
+      "what": "AI Made Simple, using Ramp card data, reports the typical business spends about 16 dollars per employee per month on AI while the top 1 percent spend over 10,000, and that falling prices no longer lift total spending much.",
+      "why": "Adoption depends on the kind of work and the ambition of an organisation, which is a behavioural question that headline spending figures hide.",
+      "action": "Watch",
+      "audience": ["decision"],
+      "tags": ["adoption", "markets"]
+    },
+    {
+      "title": "OpenAI's new model takes more initiative, for better and worse",
+      "what": "OpenAI released GPT-6.3 Astra, which can read sound and motion directly; a historian says it taught itself to run a microfilm scanner in about 20 minutes, but Forward Future found it sometimes opened files from unrelated projects.",
+      "why": "Agents that act on their own save time in archives and labs, but need clear limits on what they can reach.",
+      "action": "Try",
+      "audience": ["builder", "lay"],
+      "tags": ["agents", "archives"]
+    }
+  ],
+  "saudi_lens": [
+    {"text": "In Anthropic's user interviews, people in the Middle East asked more for access, such as lower prices and higher limits, than for slower or safer development. Saudi programmes that widen AI access may want to pair it with clear public messages on safety, since richer users tend to raise safety more."},
+    {"text": "Most cheap open-weight models in use come from Chinese labs but are hosted by US firms. Saudi organisations choosing models for local data centres will weigh cost against where the model comes from and who runs it."}
+  ],
+  "idea": {
+    "title": "What people want from AI, asked locally",
+    "pitch": "Run a short, carefully sampled survey and interview study in Saudi Arabia on what citizens and staff want from AI tools, comparing safety and access priorities across age, region and job, with human checks on any AI-run interviews.",
+    "fit": "Government digital services",
+    "first_step": "Draft ten interview questions in Arabic and English and test them with five people from different backgrounds."
+  },
+  "idea_kids": {
+    "title": "Safe or easy? A family choice game",
+    "pitch": "A card game where children design a helper robot for their town and must choose between cards that make it safer and cards that make it cheaper or easier to use, then explain their choices to the group.",
+    "age": "8 to 12",
+    "first_step": "Make twelve paper cards, six safety and six access, and play one round at home or in class."
+  },
+  "watchlist": [
+    {"name": "Vercel", "sector": "AI infrastructure and chips", "note": "Its yearly data shows teams switching AI providers often and moving routine work to open models."},
+    {"name": "UK AI Security Institute", "sector": "Safety, security and governance", "note": "Its tests of open models for hacking skill may shape rules on releasing model weights."},
+    {"name": "Moonshot AI", "sector": "Frontier models", "note": "Its downloadable Kimi model reportedly matched a top closed model in simulated hacking tests."}
+  ],
+  "tool": {"name": "Gemini skills in Chrome", "use": "Save a set of instructions once, such as finding the original study behind a headline number and noting what was measured, then reuse it on any article you open.", "link": ""},
+  "verify": [
+    "32 percent of about 490,000 Claude users interviewed asked for safer AI, and 27 percent for better access.",
+    "Open-weight models handled 62 percent of tokens on Vercel's AI service in November 2026.",
+    "The top 1 percent of businesses in Ramp's data spend about 10,200 dollars per employee per month on AI, against a median of about 16 dollars.",
+    "Kimi K3.1 Pro performed comparably to Claude Mythos 5 in UK AI Security Institute cyber range tests.",
+    "Airbnb's small model matched leading models on rule checks at about 1 percent of the cost."
+  ],
+  "entities": [
+    {"name": "Anthropic", "type": "company", "sector": "Frontier AI", "url": "https://www.anthropic.com", "note": "Interviewed about 490,000 users and raised its estimate of the risk of AI building its successors."},
+    {"name": "OpenAI", "type": "company", "sector": "Frontier models", "url": "https://openai.com", "note": "Released GPT-6.3 Astra, which reads sound and motion directly."},
+    {"name": "Vercel", "type": "company", "sector": "AI infrastructure and chips", "url": "https://vercel.com", "note": "Cloud platform whose year-end report tracked the rise of open-weight models."},
+    {"name": "Ramp", "type": "company", "sector": "Business and markets", "url": "https://ramp.com", "note": "Payments company whose card data tracks how much businesses spend on AI."},
+    {"name": "UK AI Security Institute", "type": "organisation", "sector": "Safety, security and governance", "url": "https://www.aisi.gov.uk", "note": "Government body that tested open models in simulated hacking ranges."},
+    {"name": "Moonshot AI", "type": "company", "sector": "Frontier models", "url": "", "note": "Chinese lab behind the downloadable Kimi models."},
+    {"name": "Airbnb", "type": "company", "sector": "Consumer and media", "url": "https://www.airbnb.com", "note": "Trained a small open model to check pricing and payment rules cheaply."}
+  ],
+  "terms": [
+    {"term": "Open-weight model", "definition": "An AI model whose trained settings are published, so anyone can download, run and change it on their own computers.", "audience": "lay"},
+    {"term": "Model routing", "definition": "Sending each task to the cheapest AI model that can do it well, and keeping costly models for hard tasks.", "audience": "builder"},
+    {"term": "Self-selection bias", "definition": "When the people who choose to answer a survey differ from the wider public, so the results may not apply to everyone.", "audience": "lay"},
+    {"term": "Price elasticity", "definition": "How much people change what they buy when the price changes; low elasticity means cheaper prices bring little extra use.", "audience": "decision"}
+  ],
+  "concepts": [
+    {"industry": "Consumer and media", "concept": "Public trust in AI", "summary": "A large user study finds safety matters most in rich regions and access matters most in poorer ones.", "audience": ["lay", "decision"], "entities": ["Anthropic"]},
+    {"industry": "Safety, security and governance", "concept": "Recursive self-improvement risk", "summary": "A leading lab now calls the risk of AI helping build its successors uncertain, and its chief executive asks for a government brake.", "audience": ["decision"], "entities": ["Anthropic"]},
+    {"industry": "Safety, security and governance", "concept": "AI for cybersecurity", "summary": "A free downloadable model reportedly matched a top closed model in simulated hacking tests.", "audience": ["decision", "builder"], "entities": ["UK AI Security Institute", "Moonshot AI"]},
+    {"industry": "AI infrastructure and chips", "concept": "Open model ecosystems", "summary": "Open-weight models now carry most of the text on one major AI service at a fraction of the spending.", "audience": ["builder", "decision"], "entities": ["Vercel", "Airbnb"]},
+    {"industry": "Agents and automation", "concept": "Agent adoption gap", "summary": "A small share of businesses drive most AI spending while the typical firm spends very little.", "audience": ["decision"], "entities": ["Ramp"]}
+  ]
+}
