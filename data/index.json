@@ -1,5 +1,21 @@
 [
  {
+  "date": "2026-12-17",
+  "question": "If AI agents produce more work than people can read, how do we decide what to trust?",
+  "one_line": "AI agents now work in large teams and act faster, so the scarce skill is becoming human checking and judgement.",
+  "titles": [
+   "Anthropic runs about eight AI agents for each employee",
+   "OpenAI says humans must stay in charge of how its AI improves",
+   "AI-led hacking hits US agencies and a big insurer",
+   "OpenAI's Skydive controls a Mac in real time",
+   "Nvidia pauses approved chip shipments to China"
+  ],
+  "newsletters": [
+   "Forward Future",
+   "The Neuron"
+  ]
+ },
+ {
   "date": "2026-12-15",
   "question": "When people ask for safer AI and cheaper AI at the same time, whose needs should come first?",
   "one_line": "Users ask for safer AI while cheaper open models take over everyday work, and the gap between heavy and light AI users keeps growing.",

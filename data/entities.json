@@ -76,6 +76,17 @@
   ]
  },
  {
+  "id": "allstate",
+  "name": "Allstate",
+  "type": "company",
+  "sector": "Business and markets",
+  "url": "https://www.allstate.com",
+  "note": "US insurer that blamed AI-driven attacks for a major outage.",
+  "days": [
+   "2026-12-17"
+  ]
+ },
+ {
   "id": "alphasignal",
   "name": "AlphaSignal",
   "type": "organisation",
@@ -183,7 +194,7 @@
   "type": "company",
   "sector": "Frontier AI",
   "url": "https://www.anthropic.com",
-  "note": "Interviewed about 490,000 users and raised its estimate of the risk of AI building its successors.",
+  "note": "Reported running about 43,000 agents at once and studied how agents influence analysts.",
   "days": [
    "2026-07-06",
    "2026-07-07",
@@ -271,7 +282,8 @@
    "2026-12-06",
    "2026-12-08",
    "2026-12-10",
-   "2026-12-15"
+   "2026-12-15",
+   "2026-12-17"
   ]
  },
  {
@@ -899,9 +911,10 @@
   "type": "company",
   "sector": "Safety, security and governance",
   "url": "https://www.goodfire.ai",
-  "note": "Builds tools that monitor model internals.",
+  "note": "Interpretability startup that raised a large new funding round.",
   "days": [
-   "2026-10-09"
+   "2026-10-09",
+   "2026-12-17"
   ]
  },
  {
@@ -1192,6 +1205,17 @@
    "2026-07-20",
    "2026-07-28",
    "2026-08-02"
+  ]
+ },
+ {
+  "id": "kpmg",
+  "name": "KPMG",
+  "type": "company",
+  "sector": "Business and markets",
+  "url": "https://kpmg.com",
+  "note": "Surveyed large firms on whether they test shutting down their agents.",
+  "days": [
+   "2026-12-17"
   ]
  },
  {
@@ -1638,7 +1662,7 @@
   "type": "company",
   "sector": "AI infrastructure and chips",
   "url": "https://www.nvidia.com",
-  "note": "Considering leasing supercomputers abroad to curb chip smuggling.",
+  "note": "Reportedly paused shipments of export-approved AI chips to China.",
   "days": [
    "2026-07-07",
    "2026-07-15",
@@ -1678,7 +1702,8 @@
    "2026-12-03",
    "2026-12-06",
    "2026-12-10",
-   "2026-12-13"
+   "2026-12-13",
+   "2026-12-17"
   ]
  },
  {
@@ -1698,7 +1723,7 @@
   "type": "company",
   "sector": "Frontier models",
   "url": "https://openai.com",
-  "note": "Released GPT-6.3 Astra, which reads sound and motion directly.",
+  "note": "Launched Skydive and pledged to keep humans in charge of model improvement.",
   "days": [
    "2026-07-09",
    "2026-07-10",
@@ -1777,7 +1802,8 @@
    "2026-12-08",
    "2026-12-10",
    "2026-12-13",
-   "2026-12-15"
+   "2026-12-15",
+   "2026-12-17"
   ]
  },
  {

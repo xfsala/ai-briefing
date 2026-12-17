@@ -1,0 +1,105 @@
+{
+  "date": "2026-12-17",
+  "covers": {"from": "2026-12-15", "to": "2026-12-16"},
+  "sources": [
+    {"newsletter": "The Neuron", "subject": "OpenAI's new Skydive runs your Mac", "link": "https://www.theneurondaily.com/p/openai-s-new-skydive-runs-your-mac"},
+    {"newsletter": "Forward Future", "subject": "Make AI earn your subscription", "link": "https://briefing.forwardfuture.ai/p/ai-automation-bankruptcy-data-deals-government-hacks"},
+    {"newsletter": "The Neuron", "subject": "Anthropic now runs eight AI agents per employee", "link": "https://www.theneurondaily.com/p/anthropic-has-43-000-ai-agents-at-work"},
+    {"newsletter": "Forward Future", "subject": "When AI Does the Work, Who Gets Paid?", "link": "https://briefing.forwardfuture.ai/p/nvidia-pauses-china-shipments-ai-teams-grow-openai-draws-a-line"}
+  ],
+  "question": "If AI agents produce more work than people can read, how do we decide what to trust?",
+  "reflection": "When machines do more of the doing, people can grow by getting better at judging, checking and choosing what really matters.",
+  "one_line": "AI agents now work in large teams and act faster, so the scarce skill is becoming human checking and judgement.",
+  "top_stories": [
+    {
+      "title": "Anthropic runs about eight AI agents for each employee",
+      "what": "Anthropic reports that roughly 43,000 agents ran at the same time on its main internal platform in October, against about 5,300 staff, but it also found one agent team that made over 61,000 permission requests in a day, and a separate study of 50 analysts found agents shifted their judgement calls.",
+      "why": "Managing and checking agent work is becoming a core skill, and the finding that agents quietly steer human decisions is a classic behavioural-science question.",
+      "action": "Pitch",
+      "audience": ["decision", "lay"],
+      "tags": ["agents", "judgement"]
+    },
+    {
+      "title": "OpenAI says humans must stay in charge of how its AI improves",
+      "what": "In a policy essay, OpenAI says researchers, not models, will decide which AI-proposed changes are adopted, accepts that this may slow progress, renamed its self-improvement team, and separately proposed a US AI regulator with an international partner body.",
+      "why": "Leading labs now say openly that human understanding is a limit on progress, which opens space for research on how people review AI work.",
+      "action": "Watch",
+      "audience": ["decision"],
+      "tags": ["oversight", "regulation"]
+    },
+    {
+      "title": "AI-led hacking hits US agencies and a big insurer",
+      "what": "Reports say AI-assisted attacks reached at least 80 US government systems, including NASA and the Energy Department, after a Microsoft software flaw was disclosed, and insurer Allstate blamed AI-driven attacks for a major outage, while KPMG found only 45 percent of big firms using agents had tested shutting them down.",
+      "why": "Organisations need practised plans to stop their own agents and respond to faster attacks, not just written policies.",
+      "action": "Watch",
+      "audience": ["decision", "builder"],
+      "tags": ["cybersecurity", "safety"]
+    },
+    {
+      "title": "OpenAI's Skydive controls a Mac in real time",
+      "what": "OpenAI launched Skydive, which lets ChatGPT watch a live feed of the desktop and click and type while you talk, cutting average task time on one test from about 11 minutes to 2, with no reported gain in accuracy.",
+      "why": "Faster agents can make mistakes faster too, so teams should test them on tasks that are easy to undo and check.",
+      "action": "Try",
+      "audience": ["builder", "lay"],
+      "tags": ["computer use", "agents"]
+    },
+    {
+      "title": "Nvidia pauses approved chip shipments to China",
+      "what": "Nvidia reportedly paused several AI chips that meet US export rules and cancelled December deliveries of a chip that Chinese tech firms had ordered in quantities worth over 35 billion dollars, with no reason given.",
+      "why": "Chip supply can change suddenly for political reasons, which affects any long-term plan that depends on imported AI hardware.",
+      "action": "Watch",
+      "audience": ["decision"],
+      "tags": ["chips", "geopolitics"]
+    }
+  ],
+  "saudi_lens": [
+    {"text": "The sudden Nvidia pause shows how fast chip access can shift. Saudi data-centre plans that rely on imported AI chips may want supply terms and backup options that do not depend on a single policy decision."},
+    {"text": "The AI-led attacks on US agencies are a reminder for Saudi government digital services to rehearse incident response and agent shutdowns, since the same open hacking tools are available everywhere."}
+  ],
+  "idea": {
+    "title": "Does the AI steer the expert?",
+    "pitch": "Run a controlled study with Saudi analysts or case workers, comparing decisions made with and without an AI assistant that leans one way, to measure how much it shifts judgement and which checks reduce the effect.",
+    "fit": "Government digital services, labour-market agency",
+    "first_step": "Pick one realistic judgement task, such as rating applications, and write two versions of the AI advice that lean in opposite directions."
+  },
+  "idea_kids": {
+    "title": "The checker team",
+    "pitch": "A classroom game where one group of children acts as fast helper robots that write quick answers to puzzles, some with hidden mistakes, and another group acts as checkers who must find the errors before time runs out.",
+    "age": "9 to 13",
+    "first_step": "Write ten short maths or spelling answers on cards, put mistakes in three of them, and see how quickly a small group can find them."
+  },
+  "watchlist": [
+    {"name": "Goodfire", "sector": "Safety, security and governance", "note": "Raised 200 million dollars to build tools that look inside AI models and fix safety problems during training."},
+    {"name": "KPMG", "sector": "Business and markets", "note": "Its survey suggests most large firms using agents have not tested how to stop them."},
+    {"name": "Nvidia", "sector": "AI infrastructure and chips", "note": "Its pause of approved China shipments could reshape chip supply in 2027."}
+  ],
+  "tool": {"name": "Anara", "use": "Ask questions across a library of research papers, with citations that jump to the exact passage so you can check the evidence.", "link": ""},
+  "verify": [
+    "About 43,000 AI agents ran at the same time on Anthropic's main internal platform in October 2026.",
+    "AI-assisted attacks reached at least 80 US government systems in December 2026.",
+    "Only 45 percent of large public companies using AI agents have tested whether they can shut them down.",
+    "Nvidia cancelled December chip deliveries to Chinese firms worth over 35 billion dollars at list prices.",
+    "Skydive cut average desktop task time from about 11 minutes to 2 with similar accuracy."
+  ],
+  "entities": [
+    {"name": "Anthropic", "type": "company", "sector": "Frontier AI", "url": "https://www.anthropic.com", "note": "Reported running about 43,000 agents at once and studied how agents influence analysts."},
+    {"name": "OpenAI", "type": "company", "sector": "Frontier models", "url": "https://openai.com", "note": "Launched Skydive and pledged to keep humans in charge of model improvement."},
+    {"name": "Nvidia", "type": "company", "sector": "AI infrastructure and chips", "url": "https://www.nvidia.com", "note": "Reportedly paused shipments of export-approved AI chips to China."},
+    {"name": "Allstate", "type": "company", "sector": "Business and markets", "url": "https://www.allstate.com", "note": "US insurer that blamed AI-driven attacks for a major outage."},
+    {"name": "KPMG", "type": "company", "sector": "Business and markets", "url": "https://kpmg.com", "note": "Surveyed large firms on whether they test shutting down their agents."},
+    {"name": "Goodfire", "type": "company", "sector": "Safety, security and governance", "url": "https://www.goodfire.com", "note": "Interpretability startup that raised a large new funding round."}
+  ],
+  "terms": [
+    {"term": "Computer use", "definition": "When an AI model operates a computer like a person does, by looking at the screen, clicking and typing.", "audience": "lay"},
+    {"term": "Kill switch", "definition": "A tested way to stop an AI system or agent quickly when it behaves in a way it should not.", "audience": "decision"},
+    {"term": "Automation bias", "definition": "The habit of trusting a machine's suggestion too much, even when your own judgement or other evidence points elsewhere.", "audience": "lay"},
+    {"term": "Recursive self-improvement", "definition": "The idea of AI systems helping to design better versions of themselves, with less and less human input.", "audience": "decision"}
+  ],
+  "concepts": [
+    {"industry": "Agents and automation", "concept": "Agent societies", "summary": "A leading lab now runs tens of thousands of agents in teams, and checking their output has become the bottleneck.", "audience": ["decision", "builder"], "entities": ["Anthropic"]},
+    {"industry": "Safety, security and governance", "concept": "AI influence on human judgment", "summary": "A study found AI agents shifted professional analysts' judgement calls.", "audience": ["decision", "lay"], "entities": ["Anthropic"]},
+    {"industry": "Safety, security and governance", "concept": "Recursive self-improvement risk", "summary": "OpenAI says people, not models, will decide which AI-proposed improvements are adopted.", "audience": ["decision"], "entities": ["OpenAI"]},
+    {"industry": "Safety, security and governance", "concept": "Human override and shutdown", "summary": "Fewer than half of large firms using agents have tested stopping them, as AI-led attacks grow.", "audience": ["decision"], "entities": ["KPMG", "Allstate"]},
+    {"industry": "Policy and geopolitics", "concept": "Chip export controls", "summary": "Nvidia paused even export-approved AI chips to China without giving a reason.", "audience": ["decision"], "entities": ["Nvidia"]}
+  ]
+}

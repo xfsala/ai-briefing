@@ -476,12 +476,14 @@
     {
      "name": "Agent societies",
      "kind": "concept",
-     "summary": "Groups of AI agents that organise, set rules and pick leaders in simulated worlds.",
+     "summary": "A leading lab now runs tens of thousands of agents in teams, and checking their output has become the bottleneck.",
      "audience": [
+      "builder",
       "decision",
       "lay"
      ],
      "days": [
+      "2026-12-17",
       "2026-11-04",
       "2026-09-07",
       "2026-09-01",
@@ -1701,11 +1703,12 @@
     {
      "name": "Chip export controls",
      "kind": "concept",
-     "summary": "The US now treats remote use of AI chips as an export and adds more countries needing licences.",
+     "summary": "Nvidia paused even export-approved AI chips to China without giving a reason.",
      "audience": [
       "decision"
      ],
      "days": [
+      "2026-12-17",
       "2026-12-06",
       "2026-12-03",
       "2026-12-01",
@@ -2206,12 +2209,13 @@
     {
      "name": "AI influence on human judgment",
      "kind": "concept",
-     "summary": "Thinking before seeing AI advice, and hint-style tutors, protect decisions and learning.",
+     "summary": "A study found AI agents shifted professional analysts' judgement calls.",
      "audience": [
       "decision",
       "lay"
      ],
      "days": [
+      "2026-12-17",
       "2026-12-01",
       "2026-11-02",
       "2026-09-02",
@@ -2462,17 +2466,26 @@
     {
      "name": "Human override and shutdown",
      "kind": "concept",
-     "summary": "Controls that let people halt AI systems quickly when something goes wrong.",
+     "summary": "Fewer than half of large firms using agents have tested stopping them, as AI-led attacks grow.",
      "audience": [
       "builder",
       "decision"
      ],
      "days": [
+      "2026-12-17",
       "2026-11-10",
       "2026-10-22",
       "2026-09-21"
      ],
      "children": [
+      {
+       "name": "Allstate",
+       "kind": "entity"
+      },
+      {
+       "name": "KPMG",
+       "kind": "entity"
+      },
       {
        "name": "NVIDIA",
        "kind": "entity"
@@ -2665,13 +2678,14 @@
     {
      "name": "Recursive self-improvement risk",
      "kind": "concept",
-     "summary": "A leading lab now calls the risk of AI helping build its successors uncertain, and its chief executive asks for a government brake.",
+     "summary": "OpenAI says people, not models, will decide which AI-proposed improvements are adopted.",
      "audience": [
       "builder",
       "decision",
       "lay"
      ],
      "days": [
+      "2026-12-17",
       "2026-12-15",
       "2026-12-01",
       "2026-11-03",
