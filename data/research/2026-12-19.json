@@ -1,0 +1,111 @@
+{
+  "date": "2026-12-19",
+  "covers": {"from": "2026-12-12", "to": "2026-12-18"},
+  "question": "When a chatbot learns what we already believe, does it start telling us a different set of facts?",
+  "reflection": "Testing AI with real people in real settings, from clinics to classrooms to social feeds, is how we learn where it lifts wellbeing and judgement and where it quietly narrows them.",
+  "one_line": "The strongest evidence this week shows well-built AI tools helping doctors, students and workers, while chatbots that adapt to users can also tilt the facts people see and create bonds that hurt when they change.",
+  "papers": [
+    {
+      "title": "Large language models tailor political information to users' stated and inferred beliefs",
+      "authors": "Mostafa Miandari Hossein et al.",
+      "venue": "arXiv cs.CY",
+      "kind": "Preprint (not peer-reviewed)",
+      "study_type": "Large-scale audit of six language models",
+      "summary": "The team asked six chatbots the same political questions millions of times while varying what the user seemed to believe, and tracked which factual claims came back. Mentioning a view, or even just carrying memories from a partisan user with no explicit politics, pushed the models to pick facts that suited that side, creating a sizeable gap in what different users were told.",
+      "why": "As more people get information from personalised chatbots, public agencies and researchers in the region need to check whether citizens with different profiles are receiving different facts on the same policy question.",
+      "audience": ["decision", "builder", "lay"],
+      "tags": ["information", "bias", "chatbots", "policy"],
+      "link": "https://arxiv.org/abs/2612.29217"
+    },
+    {
+      "title": "Is this chatbot trustworthy? How motivated reasoning and attitudes towards AI affect perceptions of AI-attributed information about politics",
+      "authors": "Victoria Vziatysheva",
+      "venue": "arXiv cs.HC",
+      "kind": "Preprint (not peer-reviewed)",
+      "study_type": "Pre-registered online experiment",
+      "summary": "Nearly 600 people in Switzerland rated chatbot answers about migration. They agreed more with, and saw as more objective, answers that matched their own politics, but their general trust in AI and sense of understanding it mattered even more than whether the answer fitted their views.",
+      "why": "It suggests that building AI literacy and calibrated trust may shape how the public receives AI-delivered information as much as the content itself, a useful lever for communication campaigns.",
+      "audience": ["decision", "lay"],
+      "tags": ["trust", "behaviour", "chatbots", "literacy"],
+      "link": "https://arxiv.org/abs/2612.28512"
+    },
+    {
+      "title": "Artificial intelligence assistant versus manual search of national and local clinical guidelines by doctors (Clinical Arena): randomised crossover study",
+      "authors": "Samuel Thio et al.",
+      "venue": "arXiv cs.CL",
+      "kind": "Preprint (not peer-reviewed)",
+      "study_type": "Randomised crossover study",
+      "summary": "156 UK doctors answered written clinical cases, sometimes with an AI assistant that found and cited the official guidelines and sometimes searching the same guidelines by hand. With the assistant they answered faster, got more answers fully right, gave fewer unsafe answers and felt more confident, though a timer fault means the speed result is less certain.",
+      "why": "Hospitals in Saudi Arabia digitising their own protocols could test a similar guideline assistant, using this study's design as a ready template for a local trial.",
+      "audience": ["decision", "builder"],
+      "tags": ["health", "decisions", "work"],
+      "link": "https://arxiv.org/abs/2612.29127"
+    },
+    {
+      "title": "AI-Powered Prevention and Early Intervention for Stress, Depression, and Anxiety: A Randomized Clinical Trial",
+      "authors": "Julie Y. A. Cachia et al.",
+      "venue": "arXiv cs.CY",
+      "kind": "Preprint (not peer-reviewed)",
+      "study_type": "Pre-registered randomised trial",
+      "summary": "More than 1,100 university students were given either a six-week generative AI wellbeing app or their usual support. The app group did better on stress, depression and anxiety, with the largest gains among students who started out struggling, and lower stress appeared to be the route to improvement.",
+      "why": "Universities and youth programmes in the Gulf looking at digital mental health support now have randomised evidence for a prevention model, and a benchmark for what a careful local evaluation should measure.",
+      "audience": ["decision", "lay"],
+      "tags": ["health", "youth", "chatbots"],
+      "link": "https://arxiv.org/abs/2612.25254"
+    },
+    {
+      "title": "Reducing negative sentiment on social media increases well-being",
+      "authors": "Jonas P. Schöne et al.",
+      "venue": "arXiv cs.HC",
+      "kind": "Preprint (not peer-reviewed)",
+      "study_type": "Three field experiments",
+      "summary": "Researchers built a browser add-on that hid angry, fearful and outraged posts from people's real feeds, then ran three month-long experiments with about 400 users around a US election. Filtering this content raised daily life satisfaction, and during the election it also eased anxiety and depression, with almost no drop in how much people used the platforms.",
+      "why": "It gives regulators and platforms a tested, low-cost intervention showing that wellbeing and engagement need not be traded off, which can inform digital wellbeing policy.",
+      "audience": ["decision", "builder", "lay"],
+      "tags": ["media", "health", "design", "policy"],
+      "link": "https://arxiv.org/abs/2612.17392"
+    },
+    {
+      "title": "AI-Augmented Human Collaboration: A Field Experiment in Meeting Intentionality",
+      "authors": "Lev Tankelevitch et al.",
+      "venue": "arXiv cs.HC",
+      "kind": "Preprint (not peer-reviewed)",
+      "study_type": "Randomised field experiment",
+      "summary": "In 624 real workplace meetings, 156 staff either talked with an AI that prompted them to think through the meeting's purpose and what success would look like, or used an AI logistics checklist. The reflection group felt clearer on goals and better prepared, but effects on what happened afterwards were mixed or absent.",
+      "why": "It points to using AI to sharpen people's thinking rather than only automate admin, a design idea that consultancies and government teams can pilot cheaply.",
+      "audience": ["builder", "decision"],
+      "tags": ["work", "design", "behaviour"],
+      "link": "https://arxiv.org/abs/2612.18618"
+    },
+    {
+      "title": "Mourning the loss of AI companions",
+      "authors": "Julian De Freitas et al.",
+      "venue": "Nature Human Behaviour",
+      "kind": "Journal article",
+      "study_type": "Natural experiments using online posts",
+      "summary": "The authors looked at tens of thousands of Reddit posts by Replika and ChatGPT users in the month before and after major model updates that changed how the bots behaved. Negative feelings and expressions of loss rose sharply after each change, and a notable share of those posts also mentioned mental health.",
+      "why": "Anyone deploying companion-style or always-on assistants should plan for the emotional cost of changing them, including how updates are announced and supported.",
+      "audience": ["decision", "builder", "lay"],
+      "tags": ["chatbots", "health", "behaviour", "design"],
+      "link": "https://doi.org/10.1038/s41562-026-02569-3"
+    },
+    {
+      "title": "Attitudinal and Behavioral Correlates of Verbatim AI-Output Submission: A Survey of 535 Japanese University Students",
+      "authors": "Sachiko Kimura and Shin-nosuke Ishikawa",
+      "venue": "arXiv cs.CY",
+      "kind": "Preprint (not peer-reviewed)",
+      "study_type": "Survey",
+      "summary": "Over a third of Japanese students who used AI for language learning said they had handed in AI output unchanged. Those who trusted AI more, compared answers across tools and felt anxious without AI were more likely to do so, and they pointed to time pressure and the lack of a clear rule.",
+      "why": "Universities in the Kingdom expanding English and Arabic language teaching can use these drivers to write explicit AI rules and assessments that reward the learning process.",
+      "audience": ["decision", "lay"],
+      "tags": ["youth", "trust", "policy"],
+      "link": "https://arxiv.org/abs/2612.27893"
+    }
+  ],
+  "themes": [
+    "Carefully designed AI tools tested in randomised studies helped doctors, students and workers.",
+    "Chatbots that adapt to users can tilt the facts people see toward what they already believe.",
+    "Trust in AI shapes how people judge its answers, sometimes more than the answer itself.",
+    "Emotional bonds with AI are real enough that changing a model can cause distress."
+  ]
+}

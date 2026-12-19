@@ -1,5 +1,23 @@
 [
  {
+  "date": "2026-12-19",
+  "covers": {
+   "from": "2026-12-12",
+   "to": "2026-12-18"
+  },
+  "one_line": "The strongest evidence this week shows well-built AI tools helping doctors, students and workers, while chatbots that adapt to users can also tilt the facts people see and create bonds that hurt when they change.",
+  "titles": [
+   "Large language models tailor political information to users' stated and inferred beliefs",
+   "Is this chatbot trustworthy? How motivated reasoning and attitudes towards AI affect perceptions of AI-attributed information about politics",
+   "Artificial intelligence assistant versus manual search of national and local clinical guidelines by doctors (Clinical Arena): randomised crossover study",
+   "AI-Powered Prevention and Early Intervention for Stress, Depression, and Anxiety: A Randomized Clinical Trial",
+   "Reducing negative sentiment on social media increases well-being",
+   "AI-Augmented Human Collaboration: A Field Experiment in Meeting Intentionality",
+   "Mourning the loss of AI companions",
+   "Attitudinal and Behavioral Correlates of Verbatim AI-Output Submission: A Survey of 535 Japanese University Students"
+  ]
+ },
+ {
   "date": "2026-12-12",
   "covers": {
    "from": "2026-12-05",
