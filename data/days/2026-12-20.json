@@ -1,0 +1,105 @@
+{
+  "date": "2026-12-20",
+  "covers": {"from": "2026-12-17", "to": "2026-12-19"},
+  "sources": [
+    {"newsletter": "Forward Future", "subject": "Schools Get an AI Switch", "link": "https://briefing.forwardfuture.ai/p/ai-wartime-scam-disruption-ai-productivity-gains-safety-lawsuits"},
+    {"newsletter": "The Neuron", "subject": "Google's Titanium just handed security teams 100+ bugs", "link": "https://www.theneurondaily.com/p/google-s-cyber-ai-found-100-zero-days-in-48-hours"},
+    {"newsletter": "SemiAnalysis", "subject": "Ingot We Trust: Musk's Moves Towards U.S. Solar Supremacy", "link": "https://newsletter.semianalysis.com/p/ingot-we-trust-musks-moves-towards"},
+    {"newsletter": "Forward Future", "subject": "Lutnick Grilled Over NVIDIA Chip Diversion", "link": "https://briefing.forwardfuture.ai/p/singapore-s-robot-workforce-anthropic-s-biology-bets-nvidia-chip-probe"},
+    {"newsletter": "The Neuron", "subject": "Anthropic wants scientists to test Claude's theories", "link": ""}
+  ],
+  "question": "If AI can suggest new ideas faster than people can test them, who should choose which ideas get tested?",
+  "reflection": "AI can widen the list of things worth trying, and people grow when they keep the patience and care to test what is true.",
+  "one_line": "AI now finds ideas and flaws faster than people can check or fix them, so testing and choosing are the new bottleneck.",
+  "top_stories": [
+    {
+      "title": "Anthropic pays outside scientists to test Claude's biology ideas",
+      "what": "Anthropic says Claude agents produced about 2.3 million research leads, which its scientists cut to roughly 270 public conjectures, and it is offering up to 100 million dollars in grants for independent labs to test them, with early lab work reportedly supporting four.",
+      "why": "AI-made hypotheses still need human experiments, and who funds the testing shapes which questions science pursues, a useful model for research programmes in any field.",
+      "action": "Watch",
+      "audience": ["decision", "lay"],
+      "tags": ["science", "research"]
+    },
+    {
+      "title": "Google's cyber model reportedly finds over 100 unknown flaws in two days",
+      "what": "Google launched Gemini Titanium, a security model for vetted partners only, and says outside researchers used it to report more than 100 zero-day flaws in 48 hours while its Chrome team found 140 new ones.",
+      "why": "When flaws are found faster than they can be fixed, organisations need clear rules for which risks to fix first.",
+      "action": "Watch",
+      "audience": ["decision", "builder"],
+      "tags": ["cybersecurity", "safety"]
+    },
+    {
+      "title": "US states sue AI labs while schools get an AI off switch",
+      "what": "A cross-party group of four US state attorneys general sued the largest AI labs to require safety checks before high-risk models are released, and in a separate 1 billion dollar settlement Google agreed to let schools turn off AI features in Search.",
+      "why": "The right to switch AI off, and to check it before release, is becoming a legal expectation that public bodies can design for now.",
+      "action": "Watch",
+      "audience": ["decision"],
+      "tags": ["regulation", "education"]
+    },
+    {
+      "title": "Anthropic data links AI exposure to faster productivity growth",
+      "what": "Anthropic's latest Economic Index reports that output per hour rose over 20 percent since late 2022 in US industries more exposed to AI, against about 3 percent elsewhere, with little sign yet of wider gaps in pay or unemployment.",
+      "why": "This is a comparison, not proof of cause, and a similar sector study using local data could guide Saudi workforce planning.",
+      "action": "Pitch",
+      "audience": ["decision"],
+      "tags": ["work", "productivity"]
+    },
+    {
+      "title": "Voice assistants learn to listen while they talk",
+      "what": "Thinking Machines Lab previewed Inkling Interaction, Google released Gemini Live Duplex 1, and Anthropic added voice writing and face-to-face translation to Claude, all aiming at natural, interruptible conversation.",
+      "why": "Talking to AI may soon feel like talking to a colleague, which raises fresh questions on trust, turn-taking and Arabic voice quality.",
+      "action": "Try",
+      "audience": ["lay", "builder"],
+      "tags": ["voice", "agents"]
+    }
+  ],
+  "saudi_lens": [
+    {"text": "The US Commerce Department is reportedly drafting rules for location tracking on AI chips, while senators question how chips reached China through a Singapore firm. Saudi data-centre projects should expect closer checks on where imported chips are used."},
+    {"text": "Singapore plans to place more than 50 robots from over 30 makers in one public district from early 2027. Saudi new-city projects could run similar trials to set shared rules before robots spread into public spaces."}
+  ],
+  "idea": {
+    "title": "Testing AI-made hypotheses in behavioural science",
+    "pitch": "Ask an AI model to propose many hypotheses about one local behaviour, such as job-search follow-through, have experts rank them, then run small online experiments on the top few to see how often the AI's ideas hold up.",
+    "fit": "Labour-market agency, government digital services",
+    "first_step": "Choose one behaviour, generate 50 hypotheses, and ask three colleagues to rate each for novelty and testability."
+  },
+  "idea_kids": {
+    "title": "Idea detectives",
+    "pitch": "A card game where children draw guesses about everyday life, such as whether plants grow faster near a window, and design a simple fair test to check each one, learning that a good idea still needs proof.",
+    "age": "8 to 12",
+    "first_step": "Write 15 guess cards and try planning a fair test for three of them with a small group."
+  },
+  "watchlist": [
+    {"name": "Physical Intelligence", "sector": "Robotics and physical AI", "note": "Says its new robot model handles tasks of up to about seven minutes of human work, up from under a minute."},
+    {"name": "Cyera", "sector": "Safety, security and governance", "note": "Raised 1 billion dollars to monitor what company data AI agents can reach."},
+    {"name": "Tesla", "sector": "AI infrastructure and chips", "note": "Customs data points to a large Musk-linked solar wafer build-out in Texas, part of a push for cheap US power."}
+  ],
+  "tool": {"name": "EmbeddingGemma for Biomedicine", "use": "Build private search over medical images and records that can run offline, without sending data to an outside service.", "link": ""},
+  "verify": [
+    "Claude agents generated about 2.3 million research leads, narrowed to around 270 conjectures, and early lab work supports four.",
+    "Outside researchers using Gemini Titanium reported more than 100 zero-day vulnerabilities within 48 hours.",
+    "Output per hour rose more than 20 percent since late 2022 in US industries most exposed to AI, against about 3 percent in others.",
+    "China shipped 2,102 silicon crystal pullers to the US in four months of 2026, mostly for Musk-linked solar plants."
+  ],
+  "entities": [
+    {"name": "Anthropic", "type": "company", "sector": "Frontier AI", "url": "https://www.anthropic.com", "note": "Released biology conjectures with a 100 million dollar grant fund and a new Economic Index."},
+    {"name": "Google", "type": "company", "sector": "Frontier models", "url": "https://www.google.com", "note": "Launched the Titanium security model and a full-duplex voice model, and settled over AI in school Search."},
+    {"name": "Thinking Machines Lab", "type": "company", "sector": "Frontier models", "url": "https://thinkingmachines.ai", "note": "Previewed Inkling Interaction, a model that talks, watches and works in the background at once."},
+    {"name": "Physical Intelligence", "type": "company", "sector": "Robotics and physical AI", "url": "https://www.physicalintelligence.company", "note": "Released a robot model that follows longer, multi-step physical instructions."},
+    {"name": "Cyera", "type": "company", "sector": "Safety, security and governance", "url": "https://www.cyera.com", "note": "Data security firm that raised a large round to watch AI agents' data access."},
+    {"name": "Tesla", "type": "company", "sector": "AI infrastructure and chips", "url": "https://www.tesla.com", "note": "Reportedly buying Chinese equipment for a large US solar wafer line."}
+  ],
+  "terms": [
+    {"term": "Zero-day", "definition": "A software flaw that the makers do not yet know about, so no fix exists when it is found.", "audience": "lay"},
+    {"term": "Conjecture", "definition": "An idea that seems likely from existing evidence but has not yet been tested or proven.", "audience": "lay"},
+    {"term": "Full-duplex voice", "definition": "A voice AI that can listen and speak at the same time, so people can interrupt it like in a normal conversation.", "audience": "lay"},
+    {"term": "Labour productivity", "definition": "How much value workers produce in an hour of work, a common way to measure economic progress.", "audience": "decision"}
+  ],
+  "concepts": [
+    {"industry": "Science and research", "concept": "AI-generated science", "summary": "Anthropic released hundreds of AI-found biology conjectures and is funding independent labs to test them.", "audience": ["decision", "lay"], "entities": ["Anthropic"]},
+    {"industry": "Safety, security and governance", "concept": "AI for cybersecurity", "summary": "Google's restricted security model reportedly found flaws faster than teams can fix them.", "audience": ["decision", "builder"], "entities": ["Google"]},
+    {"industry": "Policy and geopolitics", "concept": "Precautionary AI regulation", "summary": "Four US states sued AI labs to force safety checks before high-risk models are released.", "audience": ["decision"], "entities": []},
+    {"industry": "Work and workforce", "concept": "AI labour disruption", "summary": "AI-exposed US industries show faster productivity growth but no clear pay or jobs gap yet.", "audience": ["decision"], "entities": ["Anthropic"]},
+    {"industry": "Agents and automation", "concept": "Voice agents", "summary": "Several labs released voice models that listen while they speak and hand tasks to background agents.", "audience": ["lay", "builder"], "entities": ["Thinking Machines Lab", "Google"]}
+  ]
+}

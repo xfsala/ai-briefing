@@ -1,5 +1,22 @@
 [
  {
+  "date": "2026-12-20",
+  "question": "If AI can suggest new ideas faster than people can test them, who should choose which ideas get tested?",
+  "one_line": "AI now finds ideas and flaws faster than people can check or fix them, so testing and choosing are the new bottleneck.",
+  "titles": [
+   "Anthropic pays outside scientists to test Claude's biology ideas",
+   "Google's cyber model reportedly finds over 100 unknown flaws in two days",
+   "US states sue AI labs while schools get an AI off switch",
+   "Anthropic data links AI exposure to faster productivity growth",
+   "Voice assistants learn to listen while they talk"
+  ],
+  "newsletters": [
+   "Forward Future",
+   "SemiAnalysis",
+   "The Neuron"
+  ]
+ },
+ {
   "date": "2026-12-17",
   "question": "If AI agents produce more work than people can read, how do we decide what to trust?",
   "one_line": "AI agents now work in large teams and act faster, so the scarce skill is becoming human checking and judgement.",

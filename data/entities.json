@@ -194,7 +194,7 @@
   "type": "company",
   "sector": "Frontier AI",
   "url": "https://www.anthropic.com",
-  "note": "Reported running about 43,000 agents at once and studied how agents influence analysts.",
+  "note": "Released biology conjectures with a 100 million dollar grant fund and a new Economic Index.",
   "days": [
    "2026-07-06",
    "2026-07-07",
@@ -283,7 +283,8 @@
    "2026-12-08",
    "2026-12-10",
    "2026-12-15",
-   "2026-12-17"
+   "2026-12-17",
+   "2026-12-20"
   ]
  },
  {
@@ -606,6 +607,17 @@
   ]
  },
  {
+  "id": "cyera",
+  "name": "Cyera",
+  "type": "company",
+  "sector": "Safety, security and governance",
+  "url": "https://www.cyera.com",
+  "note": "Data security firm that raised a large round to watch AI agents' data access.",
+  "days": [
+   "2026-12-20"
+  ]
+ },
+ {
   "id": "dana-farber-cancer-institute",
   "name": "Dana-Farber Cancer Institute",
   "type": "organisation",
@@ -921,9 +933,9 @@
   "id": "google",
   "name": "Google",
   "type": "company",
-  "sector": "Healthcare and life sciences",
+  "sector": "Frontier models",
   "url": "https://about.google",
-  "note": "Released CellGemma for virtual drug and gene screening.",
+  "note": "Launched the Titanium security model and a full-duplex voice model, and settled over AI in school Search.",
   "days": [
    "2026-07-08",
    "2026-07-13",
@@ -950,7 +962,8 @@
    "2026-11-02",
    "2026-11-10",
    "2026-12-06",
-   "2026-12-08"
+   "2026-12-08",
+   "2026-12-20"
   ]
  },
  {
@@ -1931,6 +1944,17 @@
   ]
  },
  {
+  "id": "physical-intelligence",
+  "name": "Physical Intelligence",
+  "type": "company",
+  "sector": "Robotics and physical AI",
+  "url": "https://www.physicalintelligence.company",
+  "note": "Released a robot model that follows longer, multi-step physical instructions.",
+  "days": [
+   "2026-12-20"
+  ]
+ },
+ {
   "id": "pollen-robotics",
   "name": "Pollen Robotics",
   "type": "company",
@@ -2286,6 +2310,17 @@
   ]
  },
  {
+  "id": "tesla",
+  "name": "Tesla",
+  "type": "company",
+  "sector": "AI infrastructure and chips",
+  "url": "https://www.tesla.com",
+  "note": "Reportedly buying Chinese equipment for a large US solar wafer line.",
+  "days": [
+   "2026-12-20"
+  ]
+ },
+ {
   "id": "the-economist",
   "name": "The Economist",
   "type": "organisation",
@@ -2302,12 +2337,13 @@
   "type": "company",
   "sector": "Frontier models",
   "url": "https://thinkingmachines.ai",
-  "note": "AI startup reportedly in funding talks.",
+  "note": "Previewed Inkling Interaction, a model that talks, watches and works in the background at once.",
   "days": [
    "2026-07-16",
    "2026-07-19",
    "2026-08-25",
-   "2026-09-04"
+   "2026-09-04",
+   "2026-12-20"
   ]
  },
  {

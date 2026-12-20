@@ -836,13 +836,14 @@
     {
      "name": "Voice agents",
      "kind": "concept",
-     "summary": "AI that holds spoken conversations on calls, now cheap enough for surveys and service lines.",
+     "summary": "Several labs released voice models that listen while they speak and hand tasks to background agents.",
      "audience": [
       "builder",
       "decision",
       "lay"
      ],
      "days": [
+      "2026-12-20",
       "2026-11-20",
       "2026-09-25",
       "2026-08-04",
@@ -860,6 +861,10 @@
       },
       {
        "name": "OpenAI",
+       "kind": "entity"
+      },
+      {
+       "name": "Thinking Machines Lab",
        "kind": "entity"
       }
      ]
@@ -1959,12 +1964,13 @@
     {
      "name": "Precautionary AI regulation",
      "kind": "concept",
-     "summary": "Proposals for pauses, pre-release testing and a right to a human decision gain ground in the US.",
+     "summary": "Four US states sued AI labs to force safety checks before high-risk models are released.",
      "audience": [
       "decision",
       "lay"
      ],
      "days": [
+      "2026-12-20",
       "2026-12-10",
       "2026-09-22"
      ],
@@ -2127,13 +2133,14 @@
     {
      "name": "AI for cybersecurity",
      "kind": "concept",
-     "summary": "A free downloadable model reportedly matched a top closed model in simulated hacking tests.",
+     "summary": "Google's restricted security model reportedly found flaws faster than teams can fix them.",
      "audience": [
       "builder",
       "decision",
       "lay"
      ],
      "days": [
+      "2026-12-20",
       "2026-12-15",
       "2026-12-10",
       "2026-12-06",
@@ -2170,6 +2177,10 @@
       },
       {
        "name": "Dragos",
+       "kind": "entity"
+      },
+      {
+       "name": "Google",
        "kind": "entity"
       },
       {
@@ -2819,13 +2830,14 @@
     {
      "name": "AI-generated science",
      "kind": "concept",
-     "summary": "AI now checks thousands of papers and claims new maths results, but humans must confirm the AI understood the work.",
+     "summary": "Anthropic released hundreds of AI-found biology conjectures and is funding independent labs to test them.",
      "audience": [
       "builder",
       "decision",
       "lay"
      ],
      "days": [
+      "2026-12-20",
       "2026-12-08",
       "2026-12-01",
       "2026-11-24",
@@ -2934,12 +2946,13 @@
     {
      "name": "AI labour disruption",
      "kind": "concept",
-     "summary": "AI on both sides of hiring floods recruiters and pushes employers to live tests and referrals.",
+     "summary": "AI-exposed US industries show faster productivity growth but no clear pay or jobs gap yet.",
      "audience": [
       "decision",
       "lay"
      ],
      "days": [
+      "2026-12-20",
       "2026-12-08",
       "2026-11-13",
       "2026-10-27",
