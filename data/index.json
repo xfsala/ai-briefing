@@ -1,5 +1,24 @@
 [
  {
+  "date": "2026-12-22",
+  "question": "As AI makes more choices on its own, which decisions should always stay with a person?",
+  "one_line": "AI now finishes large tasks with little direction, so the key questions are who checks the work and who keeps the final decision.",
+  "titles": [
+   "Anthropic limits outside use of its next model for building AI",
+   "AI attempts thousands of desk tasks, and half are ready to use",
+   "Whistleblower says US air traffic AI was rushed",
+   "ChatGPT can now watch a camera feed while it talks",
+   "Inner Mongolia becomes China's giant data-centre hub"
+  ],
+  "newsletters": [
+   "AI Made Simple",
+   "Forward Future",
+   "One Useful Thing",
+   "SemiAnalysis",
+   "The Neuron"
+  ]
+ },
+ {
   "date": "2026-12-20",
   "question": "If AI can suggest new ideas faster than people can test them, who should choose which ideas get tested?",
   "one_line": "AI now finds ideas and flaws faster than people can check or fix them, so testing and choosing are the new bottleneck.",

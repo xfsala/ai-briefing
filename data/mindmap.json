@@ -122,11 +122,12 @@
     {
      "name": "Data-centre power and cost",
      "kind": "concept",
-     "summary": "Electricity supply and building cost as the deciding factors in the AI build-out.",
+     "summary": "Inner Mongolia's data-centre boom shows grid connections, not power supply, as the main limit.",
      "audience": [
       "decision"
      ],
      "days": [
+      "2026-12-22",
       "2026-11-11",
       "2026-10-29",
       "2026-10-22",
@@ -836,13 +837,14 @@
     {
      "name": "Voice agents",
      "kind": "concept",
-     "summary": "Several labs released voice models that listen while they speak and hand tasks to background agents.",
+     "summary": "ChatGPT can now watch a live camera or screen while it talks and guides the user.",
      "audience": [
       "builder",
       "decision",
       "lay"
      ],
      "days": [
+      "2026-12-22",
       "2026-12-20",
       "2026-11-20",
       "2026-09-25",
@@ -2220,12 +2222,13 @@
     {
      "name": "AI influence on human judgment",
      "kind": "concept",
-     "summary": "A study found AI agents shifted professional analysts' judgement calls.",
+     "summary": "Air traffic controllers reportedly struggled to interpret an AI routing tool's suggestions.",
      "audience": [
       "decision",
       "lay"
      ],
      "days": [
+      "2026-12-22",
       "2026-12-17",
       "2026-12-01",
       "2026-11-02",
@@ -2235,6 +2238,10 @@
      "children": [
       {
        "name": "Anthropic",
+       "kind": "entity"
+      },
+      {
+       "name": "Federal Aviation Administration",
        "kind": "entity"
       },
       {
@@ -2771,13 +2778,14 @@
     {
      "name": "AI-accelerated AI research",
      "kind": "concept",
-     "summary": "AI tools doing a growing share of the work of building the next AI models.",
+     "summary": "Anthropic will keep its fastest tools for building AI in-house, arguing that safety testing must keep pace.",
      "audience": [
       "builder",
       "decision",
       "lay"
      ],
      "days": [
+      "2026-12-22",
       "2026-11-06",
       "2026-10-04",
       "2026-09-08",
@@ -2946,12 +2954,13 @@
     {
      "name": "AI labour disruption",
      "kind": "concept",
-     "summary": "AI-exposed US industries show faster productivity growth but no clear pay or jobs gap yet.",
+     "summary": "An AI-run study found about half of ordinary desk-task outputs ready to use, raising questions about how juniors learn.",
      "audience": [
       "decision",
       "lay"
      ],
      "days": [
+      "2026-12-22",
       "2026-12-20",
       "2026-12-08",
       "2026-11-13",
@@ -2967,6 +2976,10 @@
      "children": [
       {
        "name": "Anthropic",
+       "kind": "entity"
+      },
+      {
+       "name": "Ethan Mollick",
        "kind": "entity"
       },
       {

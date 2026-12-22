@@ -768,6 +768,15 @@
   ]
  },
  {
+  "id": "jagged-frontier",
+  "term": "Jagged frontier",
+  "definition": "The uneven line between tasks AI does well and tasks it does badly, even when the tasks look equally hard to people.",
+  "audience": "lay",
+  "days": [
+   "2026-12-22"
+  ]
+ },
+ {
   "id": "kill-switch",
   "term": "Kill switch",
   "definition": "A way to stop an AI system quickly if it behaves dangerously.",
@@ -1105,7 +1114,8 @@
   "days": [
    "2026-07-29",
    "2026-12-03",
-   "2026-12-06"
+   "2026-12-06",
+   "2026-12-22"
   ]
  },
  {
@@ -1152,7 +1162,8 @@
   "definition": "The first and largest stage of building an AI model, when it learns patterns from huge amounts of text or other data.",
   "audience": "lay",
   "days": [
-   "2026-12-03"
+   "2026-12-03",
+   "2026-12-22"
   ]
  },
  {
@@ -1487,6 +1498,15 @@
    "2026-08-06",
    "2026-08-21",
    "2026-10-08"
+  ]
+ },
+ {
+  "id": "substation",
+  "term": "Substation",
+  "definition": "A facility that changes the voltage of electricity so it can travel from the main grid into a local area or building.",
+  "audience": "decision",
+  "days": [
+   "2026-12-22"
   ]
  },
  {

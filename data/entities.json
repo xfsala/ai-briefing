@@ -194,7 +194,7 @@
   "type": "company",
   "sector": "Frontier AI",
   "url": "https://www.anthropic.com",
-  "note": "Released biology conjectures with a 100 million dollar grant fund and a new Economic Index.",
+  "note": "Will block outside pretraining research on its next Claude Opus model.",
   "days": [
    "2026-07-06",
    "2026-07-07",
@@ -284,7 +284,8 @@
    "2026-12-10",
    "2026-12-15",
    "2026-12-17",
-   "2026-12-20"
+   "2026-12-20",
+   "2026-12-22"
   ]
  },
  {
@@ -775,14 +776,26 @@
   ]
  },
  {
+  "id": "ethan-mollick",
+  "name": "Ethan Mollick",
+  "type": "person",
+  "sector": "Work and workforce",
+  "url": "",
+  "note": "Researcher who used AI agents to test thousands of job tasks overnight.",
+  "days": [
+   "2026-12-22"
+  ]
+ },
+ {
   "id": "federal-aviation-administration",
   "name": "Federal Aviation Administration",
   "type": "organisation",
-  "sector": "Policy and geopolitics",
+  "sector": "Government",
   "url": "https://www.faa.gov",
-  "note": "Preparing to use AI support for air traffic control.",
+  "note": "Facing a whistleblower complaint about its AI flight-routing tool.",
   "days": [
-   "2026-09-21"
+   "2026-09-21",
+   "2026-12-22"
   ]
  },
  {
@@ -1067,9 +1080,10 @@
   "type": "company",
   "sector": "AI infrastructure and chips",
   "url": "https://www.huawei.com",
-  "note": "Brought forward its next AI chip.",
+  "note": "Targets more than two million AI chips in 2027.",
   "days": [
-   "2026-09-18"
+   "2026-09-18",
+   "2026-12-22"
   ]
  },
  {
@@ -1439,14 +1453,15 @@
   "type": "organisation",
   "sector": "Safety, security and governance",
   "url": "https://metr.org",
-  "note": "Independent group that evaluates AI capabilities and risks.",
+  "note": "Independent evaluator that compared lab internal models with public ones.",
   "days": [
    "2026-08-27",
    "2026-10-01",
    "2026-10-19",
    "2026-11-06",
    "2026-11-18",
-   "2026-12-01"
+   "2026-12-01",
+   "2026-12-22"
   ]
  },
  {
@@ -1736,7 +1751,7 @@
   "type": "company",
   "sector": "Frontier models",
   "url": "https://openai.com",
-  "note": "Launched Skydive and pledged to keep humans in charge of model improvement.",
+  "note": "Released GPT-Live-1.2, which can follow live video during voice chats.",
   "days": [
    "2026-07-09",
    "2026-07-10",
@@ -1816,7 +1831,8 @@
    "2026-12-10",
    "2026-12-13",
    "2026-12-15",
-   "2026-12-17"
+   "2026-12-17",
+   "2026-12-22"
   ]
  },
  {
@@ -2043,9 +2059,10 @@
   "type": "company",
   "sector": "Agents and automation",
   "url": "https://replit.com",
-  "note": "Coding platform whose CEO champions agent-run companies.",
+  "note": "Acquired the maker of the Cline coding agent.",
   "days": [
-   "2026-10-19"
+   "2026-10-19",
+   "2026-12-22"
   ]
  },
  {
@@ -2263,6 +2280,17 @@
   "note": "Its attorney general sued OpenAI and seeks an injunction.",
   "days": [
    "2026-09-29"
+  ]
+ },
+ {
+  "id": "stripe",
+  "name": "Stripe",
+  "type": "company",
+  "sector": "Agents and automation",
+  "url": "https://stripe.com",
+  "note": "Testing commissions for AI shopping agents.",
+  "days": [
+   "2026-12-22"
   ]
  },
  {

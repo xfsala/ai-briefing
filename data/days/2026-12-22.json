@@ -1,0 +1,109 @@
+{
+  "date": "2026-12-22",
+  "covers": {"from": "2026-12-20", "to": "2026-12-21"},
+  "sources": [
+    {"newsletter": "AI Made Simple", "subject": "Reviewing our AI Predictions for 2026", "link": "https://www.artificialintelligencemadesimple.com/p/reviewing-our-ai-predictions-for"},
+    {"newsletter": "SemiAnalysis", "subject": "China's West Texas: Inside Inner Mongolia's 34GW Datacenter Market", "link": "https://newsletter.semianalysis.com/p/chinas-west-texas-inside-inner-mongolias"},
+    {"newsletter": "The Neuron", "subject": "ChatGPT Live can see while it talks", "link": "https://www.theneurondaily.com/p/your-ai-coworker-is-getting-faster"},
+    {"newsletter": "The Neuron", "subject": "Claude Opus will block AI pretraining research", "link": "https://www.theneurondaily.com/p/anthropic-limits-claudes-help-building-ai-for-others"},
+    {"newsletter": "Forward Future", "subject": "When Tokens Start Looking Like Salaries", "link": "https://briefing.forwardfuture.ai/p/faa-ai-safety-concerns-google-s-chip-battle-meta-s-power-push"},
+    {"newsletter": "One Useful Thing", "subject": "Machines I Built in My Sleep", "link": "https://www.oneusefulthing.org/p/machines-i-built-in-my-sleep"}
+  ],
+  "question": "As AI makes more choices on its own, which decisions should always stay with a person?",
+  "reflection": "When machines take on routine work, people can spend more time judging, teaching and caring, if we keep training the next experts.",
+  "one_line": "AI now finishes large tasks with little direction, so the key questions are who checks the work and who keeps the final decision.",
+  "top_stories": [
+    {
+      "title": "Anthropic limits outside use of its next model for building AI",
+      "what": "Anthropic says outside researchers will not be allowed to use the next Claude Opus to study pretraining, while its own teams can, and the move drew strong criticism from Nvidia, Hugging Face and others.",
+      "why": "Who gets the tools that speed up AI research shapes which countries and labs can keep up, a live question for sovereign AI plans.",
+      "action": "Watch",
+      "audience": ["decision"],
+      "tags": ["safety", "governance"]
+    },
+    {
+      "title": "AI attempts thousands of desk tasks, and half are ready to use",
+      "what": "Ethan Mollick had Claude Opus 5.6 attempt about 5,300 computer-based tasks from 806 US occupations, and AI judges rated 52 percent of ordinary results ready to use but only 11 percent of the hardest versions.",
+      "why": "If junior work moves to AI, organisations need a plan for how new staff still build expertise.",
+      "action": "Pitch",
+      "audience": ["decision", "lay"],
+      "tags": ["work", "skills"]
+    },
+    {
+      "title": "Whistleblower says US air traffic AI was rushed",
+      "what": "A US aviation traffic specialist told Congress that an AI flight-routing tool was rolled out too fast and confused controllers, while the FAA says people review every suggestion and can reject it.",
+      "why": "A human who can say no only helps if they understand the advice, so public bodies should test how staff read AI suggestions before launch.",
+      "action": "Watch",
+      "audience": ["decision", "lay"],
+      "tags": ["public sector", "oversight"]
+    },
+    {
+      "title": "ChatGPT can now watch a camera feed while it talks",
+      "what": "OpenAI's GPT-Live-1.2 follows a phone camera or shared screen during a voice chat and is reportedly much better at ignoring background talk.",
+      "why": "Step-by-step help that sees what you see could support training, accessibility and field work, but it also raises privacy questions in homes and offices.",
+      "action": "Try",
+      "audience": ["lay", "builder"],
+      "tags": ["voice", "accessibility"]
+    },
+    {
+      "title": "Inner Mongolia becomes China's giant data-centre hub",
+      "what": "SemiAnalysis estimates about 34 gigawatts of committed data-centre capacity in Inner Mongolia, drawn by cheap power, open land and a cold climate, with grid links to campuses now the main limit.",
+      "why": "It shows that having cheap energy is not enough: the local lines that carry power to each site decide how fast a hub can grow.",
+      "action": "Watch",
+      "audience": ["decision"],
+      "tags": ["infrastructure", "energy"]
+    }
+  ],
+  "saudi_lens": [
+    {"text": "Inner Mongolia's mix of cheap power, wide land and national policy is close to the Saudi data-centre pitch. Its delays come from substations and local connections, so Saudi hubs should plan grid links as early as land and chips."},
+    {"text": "Microsoft now aims to move its critical products to post-quantum encryption by the end of 2027. Saudi government digital services that depend on these products may need to check their own timelines."}
+  ],
+  "idea": {
+    "title": "Task readiness audit for one job family",
+    "pitch": "Take 30 common desk tasks from one local job family, let an AI model attempt each, and have practitioners grade which results are ready to use, which need short fixes, and which still need full human judgement.",
+    "fit": "Labour-market agency, government digital services",
+    "first_step": "Pick one job family and list 30 real tasks with a practitioner this week."
+  },
+  "idea_kids": {
+    "title": "Who decides?",
+    "pitch": "A card game where a pretend robot helper offers ideas for everyday situations, and children sort each card into robot can do it, ask an adult, or I decide, then explain their choice.",
+    "age": "7 to 11",
+    "first_step": "Write 20 situation cards, such as choosing a gift for a grandparent, and play one round with a small group."
+  },
+  "watchlist": [
+    {"name": "Stripe", "sector": "Agents and automation", "note": "Tested a way for AI shopping agents to earn a commission on purchases from merchants who opt in."},
+    {"name": "Huawei", "sector": "AI infrastructure and chips", "note": "Aims to ship more than two million AI chips in 2027, though a memory shortage could get in the way."},
+    {"name": "Replit", "sector": "Agents and automation", "note": "Bought the company behind Cline, an open-source coding agent that firms can run on their own servers."}
+  ],
+  "tool": {"name": "Lovable Mobile Apps", "use": "Build a simple iPhone or Android app prototype from a chat and test it on your own phone.", "link": ""},
+  "verify": [
+    "AI judges rated 52 percent of Claude Opus 5.6's work on ordinary desk tasks as ready to use, with no human fixes needed.",
+    "METR estimated that the best internal lab models were about two months ahead of public models on software tasks.",
+    "In an OpenAI study, researchers could correctly say what their own coding agents had done only 51 percent of the time on key decisions.",
+    "Inner Mongolia has about 34 gigawatts of committed data-centre capacity, of which about 4 gigawatts is delivered.",
+    "Top-spending companies are paying close to 10,000 dollars a month per employee on AI."
+  ],
+  "entities": [
+    {"name": "Anthropic", "type": "company", "sector": "Frontier AI", "url": "https://www.anthropic.com", "note": "Will block outside pretraining research on its next Claude Opus model."},
+    {"name": "OpenAI", "type": "company", "sector": "Frontier models", "url": "https://openai.com", "note": "Released GPT-Live-1.2, which can follow live video during voice chats."},
+    {"name": "METR", "type": "organisation", "sector": "Safety, security and governance", "url": "https://metr.org", "note": "Independent evaluator that compared lab internal models with public ones."},
+    {"name": "Federal Aviation Administration", "type": "organisation", "sector": "Government", "url": "https://www.faa.gov", "note": "Facing a whistleblower complaint about its AI flight-routing tool."},
+    {"name": "Ethan Mollick", "type": "person", "sector": "Work and workforce", "url": "", "note": "Researcher who used AI agents to test thousands of job tasks overnight."},
+    {"name": "Stripe", "type": "company", "sector": "Agents and automation", "url": "https://stripe.com", "note": "Testing commissions for AI shopping agents."},
+    {"name": "Huawei", "type": "company", "sector": "AI infrastructure and chips", "url": "https://www.huawei.com", "note": "Targets more than two million AI chips in 2027."},
+    {"name": "Replit", "type": "company", "sector": "Agents and automation", "url": "https://replit.com", "note": "Acquired the maker of the Cline coding agent."}
+  ],
+  "terms": [
+    {"term": "Pretraining", "definition": "The first and most expensive stage of building a language model, where it learns patterns from a huge amount of text.", "audience": "lay"},
+    {"term": "Jagged frontier", "definition": "The uneven line between tasks AI does well and tasks it does badly, even when the tasks look equally hard to people.", "audience": "lay"},
+    {"term": "Substation", "definition": "A facility that changes the voltage of electricity so it can travel from the main grid into a local area or building.", "audience": "decision"},
+    {"term": "Post-quantum cryptography", "definition": "New ways of protecting data that are designed to stay secure even against future quantum computers.", "audience": "decision"}
+  ],
+  "concepts": [
+    {"industry": "Science and research", "concept": "AI-accelerated AI research", "summary": "Anthropic will keep its fastest tools for building AI in-house, arguing that safety testing must keep pace.", "audience": ["decision"], "entities": ["Anthropic", "METR"]},
+    {"industry": "Work and workforce", "concept": "AI labour disruption", "summary": "An AI-run study found about half of ordinary desk-task outputs ready to use, raising questions about how juniors learn.", "audience": ["decision", "lay"], "entities": ["Ethan Mollick", "Anthropic"]},
+    {"industry": "Safety, security and governance", "concept": "AI influence on human judgment", "summary": "Air traffic controllers reportedly struggled to interpret an AI routing tool's suggestions.", "audience": ["decision"], "entities": ["Federal Aviation Administration"]},
+    {"industry": "Agents and automation", "concept": "Voice agents", "summary": "ChatGPT can now watch a live camera or screen while it talks and guides the user.", "audience": ["lay", "builder"], "entities": ["OpenAI"]},
+    {"industry": "AI infrastructure and chips", "concept": "Data-centre power and cost", "summary": "Inner Mongolia's data-centre boom shows grid connections, not power supply, as the main limit.", "audience": ["decision"], "entities": []}
+  ]
+}
