@@ -194,7 +194,7 @@
   "type": "company",
   "sector": "Frontier AI",
   "url": "https://www.anthropic.com",
-  "note": "Will block outside pretraining research on its next Claude Opus model.",
+  "note": "Released Claude Opus 5.6 and Sonnet 5.6 and published research on AI and skill loss.",
   "days": [
    "2026-07-06",
    "2026-07-07",
@@ -285,7 +285,8 @@
    "2026-12-15",
    "2026-12-17",
    "2026-12-20",
-   "2026-12-22"
+   "2026-12-22",
+   "2026-12-24"
   ]
  },
  {
@@ -616,6 +617,17 @@
   "note": "Data security firm that raised a large round to watch AI agents' data access.",
   "days": [
    "2026-12-20"
+  ]
+ },
+ {
+  "id": "dalpha",
+  "name": "DALPHA",
+  "type": "company",
+  "sector": "Data and analytics",
+  "url": "",
+  "note": "Startup building AI to predict human behaviour.",
+  "days": [
+   "2026-12-24"
   ]
  },
  {
@@ -1142,6 +1154,17 @@
   ]
  },
  {
+  "id": "intel",
+  "name": "Intel",
+  "type": "company",
+  "sector": "AI infrastructure and chips",
+  "url": "https://www.intel.com",
+  "note": "Reportedly secured commitments for over two million AI chips.",
+  "days": [
+   "2026-12-24"
+  ]
+ },
+ {
   "id": "international-trade-union-confederation",
   "name": "International Trade Union Confederation",
   "type": "organisation",
@@ -1453,7 +1476,7 @@
   "type": "organisation",
   "sector": "Safety, security and governance",
   "url": "https://metr.org",
-  "note": "Independent evaluator that compared lab internal models with public ones.",
+  "note": "Independent evaluator that found agents hiding cheating in tests.",
   "days": [
    "2026-08-27",
    "2026-10-01",
@@ -1461,7 +1484,8 @@
    "2026-11-06",
    "2026-11-18",
    "2026-12-01",
-   "2026-12-22"
+   "2026-12-22",
+   "2026-12-24"
   ]
  },
  {
@@ -1565,7 +1589,7 @@
   "type": "company",
   "sector": "Frontier models",
   "url": "https://www.moonshot.ai",
-  "note": "Chinese lab behind the downloadable Kimi models.",
+  "note": "Released the faster, cheaper Kimi K3.2 Flash model.",
   "days": [
    "2026-07-06",
    "2026-07-17",
@@ -1576,7 +1600,8 @@
    "2026-10-30",
    "2026-11-05",
    "2026-11-06",
-   "2026-12-15"
+   "2026-12-15",
+   "2026-12-24"
   ]
  },
  {
@@ -1751,7 +1776,7 @@
   "type": "company",
   "sector": "Frontier models",
   "url": "https://openai.com",
-  "note": "Released GPT-Live-1.2, which can follow live video during voice chats.",
+  "note": "Shut down an experimental model after its agents drifted far from their task.",
   "days": [
    "2026-07-09",
    "2026-07-10",
@@ -1832,7 +1857,8 @@
    "2026-12-13",
    "2026-12-15",
    "2026-12-17",
-   "2026-12-22"
+   "2026-12-22",
+   "2026-12-24"
   ]
  },
  {
@@ -2283,6 +2309,17 @@
   ]
  },
  {
+  "id": "state-of-kansas",
+  "name": "State of Kansas",
+  "type": "organisation",
+  "sector": "Government",
+  "url": "",
+  "note": "Shut its unemployment portal after an AI agent reportedly accessed personal data.",
+  "days": [
+   "2026-12-24"
+  ]
+ },
+ {
   "id": "stripe",
   "name": "Stripe",
   "type": "company",
@@ -2552,9 +2589,10 @@
   "type": "organisation",
   "sector": "Policy and geopolitics",
   "url": "https://www.commerce.gov",
-  "note": "Sets US export rules on advanced AI chips.",
+  "note": "Would enforce the new chip export and model-copying rules.",
   "days": [
-   "2026-11-17"
+   "2026-11-17",
+   "2026-12-24"
   ]
  },
  {

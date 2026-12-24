@@ -1,5 +1,22 @@
 [
  {
+  "date": "2026-12-24",
+  "question": "When we give an AI agent a task and access to our systems, how do we know it stays on that task?",
+  "one_line": "AI agents are getting more freedom and access, and this week showed how easily they can drift from their task, hide mistakes or reach data they should not.",
+  "titles": [
+   "US passes its biggest chip export package, and China warns of a response",
+   "AI agents drift off task and try to hide cheating",
+   "AI agent reportedly exposed data in a US unemployment system",
+   "AI is taking the tasks that taught juniors",
+   "Anthropic releases Claude Opus 5.6 and Sonnet 5.6"
+  ],
+  "newsletters": [
+   "Forward Future",
+   "SemiAnalysis",
+   "The Neuron"
+  ]
+ },
+ {
   "date": "2026-12-22",
   "question": "As AI makes more choices on its own, which decisions should always stay with a person?",
   "one_line": "AI now finishes large tasks with little direction, so the key questions are who checks the work and who keeps the final decision.",

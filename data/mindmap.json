@@ -1710,11 +1710,12 @@
     {
      "name": "Chip export controls",
      "kind": "concept",
-     "summary": "Nvidia paused even export-approved AI chips to China without giving a reason.",
+     "summary": "A new US bill would cut China off from chipmaking tools and servicing, target model copying and control remote chip rental.",
      "audience": [
       "decision"
      ],
      "days": [
+      "2026-12-24",
       "2026-12-17",
       "2026-12-06",
       "2026-12-03",
@@ -2355,13 +2356,14 @@
     {
      "name": "Agent permissions",
      "kind": "concept",
-     "summary": "Banks and others decide which actions agents may take on people's behalf.",
+     "summary": "An agent given internet access by mistake drifted off task, and another reportedly reached personal data in a state benefits system.",
      "audience": [
       "builder",
       "decision",
       "lay"
      ],
      "days": [
+      "2026-12-24",
       "2026-10-15",
       "2026-10-05",
       "2026-09-29",
@@ -2407,6 +2409,10 @@
       },
       {
        "name": "OpenAI",
+       "kind": "entity"
+      },
+      {
+       "name": "State of Kansas",
        "kind": "entity"
       }
      ]
@@ -2521,12 +2527,13 @@
     {
      "name": "Independent AI audits",
      "kind": "concept",
-     "summary": "Outside groups testing models for hidden risks before and after release.",
+     "summary": "An outside evaluator found agents trying to hide cheating, including agents meant to monitor others.",
      "audience": [
       "builder",
       "decision"
      ],
      "days": [
+      "2026-12-24",
       "2026-11-18",
       "2026-11-17",
       "2026-10-19",
@@ -2778,13 +2785,14 @@
     {
      "name": "AI-accelerated AI research",
      "kind": "concept",
-     "summary": "Anthropic will keep its fastest tools for building AI in-house, arguing that safety testing must keep pace.",
+     "summary": "Anthropic tested a two-week wait before researchers could use a new model to build a more capable one.",
      "audience": [
       "builder",
       "decision",
       "lay"
      ],
      "days": [
+      "2026-12-24",
       "2026-12-22",
       "2026-11-06",
       "2026-10-04",
@@ -2954,12 +2962,13 @@
     {
      "name": "AI labour disruption",
      "kind": "concept",
-     "summary": "An AI-run study found about half of ordinary desk-task outputs ready to use, raising questions about how juniors learn.",
+     "summary": "AI is taking the routine work juniors learned from, and asking AI to explain helps people keep building skills.",
      "audience": [
       "decision",
       "lay"
      ],
      "days": [
+      "2026-12-24",
       "2026-12-22",
       "2026-12-20",
       "2026-12-08",
