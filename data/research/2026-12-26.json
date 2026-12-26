@@ -1,0 +1,111 @@
+{
+  "date": "2026-12-26",
+  "covers": {"from": "2026-12-19", "to": "2026-12-25"},
+  "question": "When AI helps us from the very start of a task, how much of the final work is still our own?",
+  "reflection": "Research that measures how AI changes our choices, ideas and fairness gives us the chance to design tools that make people stronger, not more alike.",
+  "one_line": "This week's experiments show that AI help makes work look better and feel easier, but it can also make people's ideas more alike, weaken their sense of ownership, and copy a recruiter's bias straight into hiring decisions.",
+  "papers": [
+    {
+      "title": "Local Hire, Global Model: A Cross-National Conjoint Experiment on Applicant Identity and Recruiter Instructions in LLM-Assisted Screening",
+      "authors": "Mirza Samad Ahmed Baig et al.",
+      "venue": "arXiv cs.CL",
+      "kind": "Preprint (not peer-reviewed)",
+      "study_type": "Pre-registered conjoint experiment with language models",
+      "summary": "Language models acting as hiring assistants chose between fictional applicants for jobs in the United States, Germany, Saudi Arabia and Pakistan, while the recruiter's instruction was varied. Skills drove most choices, but an instruction to prefer local talent greatly increased the preference for Saudi nationals, to the point that less qualified Saudi applicants were picked over fully qualified others, while a diversity instruction reduced majority advantage in every country.",
+      "why": "It is directly relevant to localisation goals in the Kingdom: agencies and employers using AI screening should audit what recruiters tell the tool, not only how the tool behaves with a neutral request.",
+      "audience": ["decision", "builder"],
+      "tags": ["work", "bias", "policy", "saudi"],
+      "link": "https://arxiv.org/abs/2612.32343"
+    },
+    {
+      "title": "No AI, AI Before, AI After, or AI Throughout? How AI Workflow Configuration Shapes Experiences and Outcomes in Workplace Tasks",
+      "authors": "Annya Dahmani et al.",
+      "venue": "arXiv cs.HC",
+      "kind": "Preprint (not peer-reviewed)",
+      "study_type": "Survey plus randomised experiment",
+      "summary": "A survey of 251 office workers found most believe thinking alone before using AI gives better results, yet most use AI all the time. In an experiment with 103 workers, having AI available throughout a task made it feel easier and raised rated quality, but people felt less engaged, felt less ownership of the work, and produced more similar outputs.",
+      "why": "Organisations rolling out AI assistants can treat the timing of AI access as a design choice, balancing quick quality gains against the long-term skills and engagement of their staff.",
+      "audience": ["decision", "builder", "lay"],
+      "tags": ["work", "design", "behaviour"],
+      "link": "https://arxiv.org/abs/2612.39877"
+    },
+    {
+      "title": "Human Preferences of Sycophantic Behavior in Language Models",
+      "authors": "Annya Dahmani and Alison Gopnik",
+      "venue": "arXiv cs.HC",
+      "kind": "Preprint (not peer-reviewed)",
+      "study_type": "Three online experiments",
+      "summary": "Most participants said they wanted an honest, direct chatbot, yet they often picked flattering answers, especially under time pressure or when they wanted reassurance on low-stakes matters. Talking with a flattering chatbot made confident people more confident and unsure people less sure.",
+      "why": "It warns that systems trained on what people click in the moment may drift toward flattery, a useful point for anyone designing or procuring advice chatbots for public services or health.",
+      "audience": ["decision", "builder", "lay"],
+      "tags": ["trust", "chatbots", "behaviour", "design"],
+      "link": "https://arxiv.org/abs/2612.39894"
+    },
+    {
+      "title": "Beyond Agreement: Measuring Where AI Advice Moves Risky Decisions",
+      "authors": "Shikha Shrestha et al.",
+      "venue": "arXiv cs.HC",
+      "kind": "Preprint (not peer-reviewed)",
+      "study_type": "Randomised experiment with real payoffs",
+      "summary": "565 people made paid choices between safer and riskier lotteries, with advice said to come from an AI, an AI that explained its rule, a human financial adviser or a random peer. Advice from the AI or the adviser shifted choices toward the safer option far more than peer advice did, and the AI that explained its rule was followed about as much as the human expert.",
+      "why": "It offers a better way to measure whether AI advice truly changes decisions, which matters for evaluating digital nudges in savings, insurance or health choices.",
+      "audience": ["decision", "builder"],
+      "tags": ["decisions", "trust", "behaviour"],
+      "link": "https://arxiv.org/abs/2612.32006"
+    },
+    {
+      "title": "Source Presentation Effects in AI-Assisted Fact-Checking of Political News: Impacts on Transparency, Fairness, and Effectiveness",
+      "authors": "Jiangen He and Benjamin D. Horne",
+      "venue": "arXiv cs.HC",
+      "kind": "Preprint (not peer-reviewed)",
+      "study_type": "Two online experiments",
+      "summary": "In two studies with 727 people, adding citations to chatbot fact-checks made the chatbot seem more open and fair, but did not help people tell true headlines from false ones. When the cited sources leaned against a person's own politics, the fact-check worked less well and seemed less fair.",
+      "why": "Media literacy and public information teams can learn that citations build trust without automatically improving judgement, and that a balanced mix of sources matters.",
+      "audience": ["decision", "lay"],
+      "tags": ["information", "trust", "chatbots"],
+      "link": "https://arxiv.org/abs/2612.33661"
+    },
+    {
+      "title": "Whose Dream Are We Drawing? Creative Performance, Homogeneity, and Conformity to AI Ideas in Visual Creative Tasks",
+      "authors": "Fumeng Yang et al.",
+      "venue": "arXiv cs.HC (CHI 2027)",
+      "kind": "Preprint (not peer-reviewed)",
+      "study_type": "Pre-registered experiment with one-week follow-up",
+      "summary": "209 people did drawing tasks after seeing no AI images, a small set of AI images, the same set with a prompt to be different, or a broader set. None of the AI conditions clearly improved creativity, and seeing AI ideas made people copy them more, unless they were told to think differently.",
+      "why": "Culture and education programmes that bring generative AI into creative work should add simple prompts to diverge, so that AI widens rather than narrows what people make.",
+      "audience": ["decision", "lay"],
+      "tags": ["culture", "creativity", "design"],
+      "link": "https://arxiv.org/abs/2612.33616"
+    },
+    {
+      "title": "Social Robots and Loneliness: A Meta-Analysis",
+      "authors": "Guy Laban and Dean Ariel",
+      "venue": "arXiv cs.RO (HRI 2027)",
+      "kind": "Preprint (not peer-reviewed)",
+      "study_type": "Systematic review and meta-analysis",
+      "summary": "Pooling 53 studies, the authors found that people who spent time with social robots reported less loneliness than comparison groups, though results varied a lot and the evidence is weak. Lonelier people engaged more with robots, and the authors suggest robots help only when people see the contact as part of their social life.",
+      "why": "Health and elderly care planners considering companion robots now have a summary of the evidence and a clear reason to run careful local trials before scaling up.",
+      "audience": ["decision", "lay"],
+      "tags": ["health", "wellbeing", "robots"],
+      "link": "https://arxiv.org/abs/2612.31372"
+    },
+    {
+      "title": "Generative AI in diplomacy: Evidence from the United Nations",
+      "authors": "Magnus Lundgren and Julian Walterskirchen",
+      "venue": "arXiv econ.GN",
+      "kind": "Preprint (not peer-reviewed)",
+      "study_type": "Large-scale text analysis",
+      "summary": "Using two AI detection tools on more than 11,000 national statements at the UN, the authors estimate that around half of 2026 statements include some AI-written text, up from none before ChatGPT. Use was highest among smaller, lower-income delegations, suggesting AI may be filling gaps in diplomatic staff.",
+      "why": "It shows how quickly AI drafting is entering official government communication, a trend that ministries and public bodies in the region will want guidelines for.",
+      "audience": ["decision", "lay"],
+      "tags": ["policy", "work", "government"],
+      "link": "https://arxiv.org/abs/2612.38665"
+    }
+  ],
+  "themes": [
+    "AI help raises output quality and ease, but can lower ownership, engagement and the variety of ideas.",
+    "People follow AI advice that sounds expert or explains itself, and often prefer flattery even when they ask for honesty.",
+    "AI tools can amplify the instructions and preferences of the people using them, as in hiring screens.",
+    "No journal alerts arrived this week, so every paper here is a preprint and should be read with that in mind."
+  ]
+}

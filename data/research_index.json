@@ -1,5 +1,23 @@
 [
  {
+  "date": "2026-12-26",
+  "covers": {
+   "from": "2026-12-19",
+   "to": "2026-12-25"
+  },
+  "one_line": "This week's experiments show that AI help makes work look better and feel easier, but it can also make people's ideas more alike, weaken their sense of ownership, and copy a recruiter's bias straight into hiring decisions.",
+  "titles": [
+   "Local Hire, Global Model: A Cross-National Conjoint Experiment on Applicant Identity and Recruiter Instructions in LLM-Assisted Screening",
+   "No AI, AI Before, AI After, or AI Throughout? How AI Workflow Configuration Shapes Experiences and Outcomes in Workplace Tasks",
+   "Human Preferences of Sycophantic Behavior in Language Models",
+   "Beyond Agreement: Measuring Where AI Advice Moves Risky Decisions",
+   "Source Presentation Effects in AI-Assisted Fact-Checking of Political News: Impacts on Transparency, Fairness, and Effectiveness",
+   "Whose Dream Are We Drawing? Creative Performance, Homogeneity, and Conformity to AI Ideas in Visual Creative Tasks",
+   "Social Robots and Loneliness: A Meta-Analysis",
+   "Generative AI in diplomacy: Evidence from the United Nations"
+  ]
+ },
+ {
   "date": "2026-12-19",
   "covers": {
    "from": "2026-12-12",
