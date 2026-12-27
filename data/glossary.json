@@ -279,6 +279,15 @@
   ]
  },
  {
+  "id": "catastrophic-forgetting",
+  "term": "Catastrophic forgetting",
+  "definition": "When an AI model learns something new and loses much of what it knew before.",
+  "audience": "builder",
+  "days": [
+   "2026-12-27"
+  ]
+ },
+ {
   "id": "cell-line",
   "term": "Cell line",
   "definition": "A group of cells grown in a lab dish and used for experiments; results in cell lines often do not carry over to people.",
@@ -1049,7 +1058,8 @@
    "2026-10-16",
    "2026-11-05",
    "2026-11-09",
-   "2026-12-15"
+   "2026-12-15",
+   "2026-12-27"
   ]
  },
  {
@@ -1267,7 +1277,8 @@
   "days": [
    "2026-07-16",
    "2026-08-02",
-   "2026-12-08"
+   "2026-12-08",
+   "2026-12-27"
   ]
  },
  {
@@ -1389,6 +1400,15 @@
   "audience": "builder",
   "days": [
    "2026-09-28"
+  ]
+ },
+ {
+  "id": "safety-case",
+  "term": "Safety case",
+  "definition": "A written argument, with evidence, explaining why a system is safe enough to use for a specific job.",
+  "audience": "decision",
+  "days": [
+   "2026-12-27"
   ]
  },
  {

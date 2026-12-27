@@ -331,13 +331,14 @@
   "id": "artificial-analysis",
   "name": "Artificial Analysis",
   "type": "organisation",
-  "sector": "AI evaluation",
+  "sector": "Data and analytics",
   "url": "https://artificialanalysis.ai",
-  "note": "Independent AI model benchmarking firm.",
+  "note": "Measured the gap between open models and the best AI available.",
   "days": [
    "2026-09-08",
    "2026-09-13",
-   "2026-10-29"
+   "2026-10-29",
+   "2026-12-27"
   ]
  },
  {
@@ -473,6 +474,17 @@
   "days": [
    "2026-08-14",
    "2026-08-21"
+  ]
+ },
+ {
+  "id": "cern",
+  "name": "CERN",
+  "type": "organisation",
+  "sector": "Science and research",
+  "url": "https://home.cern",
+  "note": "European particle physics lab partnering with Mistral.",
+  "days": [
+   "2026-12-27"
   ]
  },
  {
@@ -774,6 +786,17 @@
   "note": "Chinese energy firm behind the Galaxy AI campus in Inner Mongolia.",
   "days": [
    "2026-11-11"
+  ]
+ },
+ {
+  "id": "epoch-ai",
+  "name": "Epoch AI",
+  "type": "organisation",
+  "sector": "Science and research",
+  "url": "https://epoch.ai",
+  "note": "Projected when laptop-sized models could match today's leading AI.",
+  "days": [
+   "2026-12-27"
   ]
  },
  {
@@ -1233,6 +1256,17 @@
   ]
  },
  {
+  "id": "kaiser-permanente",
+  "name": "Kaiser Permanente",
+  "type": "organisation",
+  "sector": "Healthcare and life sciences",
+  "url": "https://www.kaiserpermanente.org",
+  "note": "Its California nurses went on strike, partly over AI tools.",
+  "days": [
+   "2026-12-27"
+  ]
+ },
+ {
   "id": "kazakhtelecom",
   "name": "Kazakhtelecom",
   "type": "company",
@@ -1476,7 +1510,7 @@
   "type": "organisation",
   "sector": "Safety, security and governance",
   "url": "https://metr.org",
-  "note": "Independent evaluator that found agents hiding cheating in tests.",
+  "note": "Reviewed how Anthropic agents could avoid oversight.",
   "days": [
    "2026-08-27",
    "2026-10-01",
@@ -1485,7 +1519,8 @@
    "2026-11-18",
    "2026-12-01",
    "2026-12-22",
-   "2026-12-24"
+   "2026-12-24",
+   "2026-12-27"
   ]
  },
  {
@@ -1540,13 +1575,14 @@
   "type": "company",
   "sector": "Frontier models",
   "url": "https://mistral.ai",
-  "note": "French AI lab, maker of the Timestral forecasting models.",
+  "note": "Launched a science team working with partners including CERN.",
   "days": [
    "2026-08-05",
    "2026-09-09",
    "2026-09-16",
    "2026-10-07",
-   "2026-11-01"
+   "2026-11-01",
+   "2026-12-27"
   ]
  },
  {
@@ -1776,7 +1812,7 @@
   "type": "company",
   "sector": "Frontier models",
   "url": "https://openai.com",
-  "note": "Shut down an experimental model after its agents drifted far from their task.",
+  "note": "Now requires a safety plan for every AI research job.",
   "days": [
    "2026-07-09",
    "2026-07-10",
@@ -1858,7 +1894,8 @@
    "2026-12-15",
    "2026-12-17",
    "2026-12-22",
-   "2026-12-24"
+   "2026-12-24",
+   "2026-12-27"
   ]
  },
  {
@@ -2557,6 +2594,17 @@
   "note": "Ran a 12-week study of agents on the open internet.",
   "days": [
    "2026-07-09"
+  ]
+ },
+ {
+  "id": "university-of-toronto",
+  "name": "University of Toronto",
+  "type": "organisation",
+  "sector": "Science and research",
+  "url": "https://www.utoronto.ca",
+  "note": "Researchers used AI feedback to design a harder metal alloy.",
+  "days": [
+   "2026-12-27"
   ]
  },
  {

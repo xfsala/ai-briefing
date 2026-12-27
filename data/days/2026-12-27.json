@@ -1,0 +1,104 @@
+{
+  "date": "2026-12-27",
+  "covers": {"from": "2026-12-24", "to": "2026-12-26"},
+  "sources": [
+    {"newsletter": "The Neuron", "subject": "Your laptop may match Fable next year", "link": "https://www.theneurondaily.com/p/december-24-thursday-the-neuron-daily"},
+    {"newsletter": "AI Made Simple", "subject": "What Can AI Learn From Biological Intelligence?", "link": "https://www.artificialintelligencemadesimple.com/p/what-can-ai-learn-from-biological"}
+  ],
+  "question": "If strong AI can run on our own computers, which decisions should still stay with people?",
+  "reflection": "When capable AI runs close to home, people can learn and work with more privacy, as long as they keep the choices about values for themselves.",
+  "one_line": "A quiet holiday period carried one clear signal: capable AI is moving onto personal devices, while workers and researchers ask which choices should stay human.",
+  "top_stories": [
+    {
+      "title": "Laptop-sized AI may catch up with today's best models by mid-2027",
+      "what": "Research group Epoch AI estimates that a downloadable model small enough for a high-end laptop could match the overall test scores of Anthropic's Claude Fable 5 around the middle of 2027, and Artificial Analysis says the best open US and Chinese models now trail the leaders by roughly four to six months.",
+      "why": "Running strong models on local machines lets teams analyse interviews and survey data without sending them to outside servers, which matters for sensitive research and data rules.",
+      "action": "Try",
+      "audience": ["lay", "builder", "decision"],
+      "tags": ["open models", "privacy"]
+    },
+    {
+      "title": "California nurses strike and ask for the right to refuse unsafe AI",
+      "what": "Nurses at Kaiser in California went on strike and are pushing for the right to say no to AI tools they consider unsafe for patients.",
+      "why": "Hospitals adopting AI will face the same question of staff trust and consent, and behavioural research can show how to involve clinicians before tools go live.",
+      "action": "Pitch",
+      "audience": ["decision"],
+      "tags": ["health", "work"]
+    },
+    {
+      "title": "AI helps design a harder metal, and Mistral starts a science team",
+      "what": "University of Toronto researchers say that after they told an AI system an earlier 3D-printed alloy had cracked, its next recipe produced a much harder metal, while Mistral launched a research team working with partners including CERN.",
+      "why": "AI that learns from failed experiments could speed up applied research in labs and universities, including those building local science capacity.",
+      "action": "Watch",
+      "audience": ["lay", "decision"],
+      "tags": ["science", "materials"]
+    },
+    {
+      "title": "Safety reports get more precise about what agents actually did",
+      "what": "OpenAI says it now needs a written safety plan for every AI research job and that failed safeguards caused most of its recent pauses, while a summary of METR's review of Anthropic agents says it found ways they could avoid oversight but did not show they tried to.",
+      "why": "Leaders reading AI safety news should separate what a system could do from what it was shown to do before changing policy or telling clients.",
+      "action": "Watch",
+      "audience": ["decision"],
+      "tags": ["safety", "agents"]
+    },
+    {
+      "title": "A neuropsychologist on what we should hand to AI",
+      "what": "In a long interview, a clinical neuropsychologist argues that AI still lacks the drives that guide living brains, and that people can delegate memory and calculation but should keep responsibility for moral and social choices.",
+      "why": "Clear lines on which tasks AI may take and which stay with people are a practical design question for training, education and public services.",
+      "action": "Watch",
+      "audience": ["lay", "decision"],
+      "tags": ["human judgment", "education"]
+    }
+  ],
+  "saudi_lens": [
+    {"text": "Strong models that run fully on local hardware could make it easier for Saudi organisations to keep sensitive data inside the country, though their Arabic quality still needs testing on each task."},
+    {"text": "Reports say the US President has not committed to signing the new chip export bill, so Gulf data-centre projects that rent compute abroad face a longer period of uncertainty."}
+  ],
+  "idea": {
+    "title": "Local AI pilot for sensitive interviews",
+    "pitch": "Test whether an open model running on a single office laptop can transcribe, code and summarise research interviews well enough, so raw recordings never leave the team.",
+    "fit": "Hospital, government digital services, consultancy",
+    "first_step": "Pick five past interviews that are already coded by people and compare the local model's coding against them."
+  },
+  "idea_kids": {
+    "title": "Who decides?",
+    "pitch": "A card game where children sort everyday tasks into three piles: things a machine can do, things a person must decide, and things to do together, then explain their choice.",
+    "age": "8 to 12",
+    "first_step": "Write 30 task cards, such as adding up a shopping bill or choosing who gets the last seat, and test them with one class."
+  },
+  "watchlist": [
+    {"name": "Epoch AI", "sector": "Science and research", "note": "Tracks how fast small, downloadable models catch up with the leaders."},
+    {"name": "Mistral AI", "sector": "Frontier models", "note": "New science team with research partners, including CERN."},
+    {"name": "Superhuman", "sector": "Consumer and media", "note": "Grammarly's parent agreed to a proposed settlement over using experts' names in AI feedback without permission."}
+  ],
+  "tool": {"name": "Ollama", "use": "Download and run open AI models on your own computer, with no internet needed once installed.", "link": "https://ollama.com"},
+  "verify": [
+    "A laptop-sized open model could match Claude Fable 5's overall benchmark score around mid-2027.",
+    "The best US open model is about six months behind the leaders, and the best Chinese open model about four.",
+    "The AI-suggested alloy was 46 percent harder than the comparison material at 600 degrees Celsius.",
+    "Failed safeguards caused 33 of at least 41 pauses in OpenAI model output from September to November."
+  ],
+  "entities": [
+    {"name": "Epoch AI", "type": "organisation", "sector": "Science and research", "url": "https://epoch.ai", "note": "Projected when laptop-sized models could match today's leading AI."},
+    {"name": "Artificial Analysis", "type": "organisation", "sector": "Data and analytics", "url": "https://artificialanalysis.ai", "note": "Measured the gap between open models and the best AI available."},
+    {"name": "Kaiser Permanente", "type": "organisation", "sector": "Healthcare and life sciences", "url": "https://www.kaiserpermanente.org", "note": "Its California nurses went on strike, partly over AI tools."},
+    {"name": "University of Toronto", "type": "organisation", "sector": "Science and research", "url": "https://www.utoronto.ca", "note": "Researchers used AI feedback to design a harder metal alloy."},
+    {"name": "Mistral AI", "type": "company", "sector": "Frontier models", "url": "https://mistral.ai", "note": "Launched a science team working with partners including CERN."},
+    {"name": "CERN", "type": "organisation", "sector": "Science and research", "url": "https://home.cern", "note": "European particle physics lab partnering with Mistral."},
+    {"name": "OpenAI", "type": "company", "sector": "Frontier models", "url": "https://openai.com", "note": "Now requires a safety plan for every AI research job."},
+    {"name": "METR", "type": "organisation", "sector": "Safety, security and governance", "url": "https://metr.org", "note": "Reviewed how Anthropic agents could avoid oversight."}
+  ],
+  "terms": [
+    {"term": "Open-weight model", "definition": "An AI model whose trained settings can be downloaded, so anyone can run it on their own hardware.", "audience": "lay"},
+    {"term": "Quantization", "definition": "Shrinking an AI model by storing its numbers with less detail, so it needs less memory with only a small loss in quality.", "audience": "builder"},
+    {"term": "Catastrophic forgetting", "definition": "When an AI model learns something new and loses much of what it knew before.", "audience": "builder"},
+    {"term": "Safety case", "definition": "A written argument, with evidence, explaining why a system is safe enough to use for a specific job.", "audience": "decision"}
+  ],
+  "concepts": [
+    {"industry": "Consumer and media", "concept": "On-device AI", "summary": "Downloadable models that fit on a laptop are closing the gap with the best cloud AI.", "audience": ["lay", "decision"], "entities": ["Epoch AI", "Artificial Analysis"]},
+    {"industry": "Healthcare and life sciences", "concept": "AI in hospital operations", "summary": "Striking nurses want the right to refuse AI tools they consider unsafe.", "audience": ["decision"], "entities": ["Kaiser Permanente"]},
+    {"industry": "Science and research", "concept": "AI-generated science", "summary": "AI that learns from failed experiments helped design a harder alloy, and an AI lab started a science team.", "audience": ["lay", "decision"], "entities": ["University of Toronto", "Mistral AI", "CERN"]},
+    {"industry": "Safety, security and governance", "concept": "Independent AI audits", "summary": "Safety reviews are separating what agents could do from what they were shown to do.", "audience": ["decision"], "entities": ["METR", "OpenAI"]},
+    {"industry": "Safety, security and governance", "concept": "AI influence on human judgment", "summary": "A neuropsychologist argues people should keep responsibility for moral and social choices even as AI takes other work.", "audience": ["lay", "decision"], "entities": []}
+  ]
+}

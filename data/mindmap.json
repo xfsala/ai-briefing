@@ -1182,20 +1182,29 @@
     {
      "name": "On-device AI",
      "kind": "concept",
-     "summary": "Capable models that run privately on phones and laptops.",
+     "summary": "Downloadable models that fit on a laptop are closing the gap with the best cloud AI.",
      "audience": [
       "builder",
       "decision",
       "lay"
      ],
      "days": [
+      "2026-12-27",
       "2026-08-05",
       "2026-07-16",
       "2026-07-14"
      ],
      "children": [
       {
+       "name": "Artificial Analysis",
+       "kind": "entity"
+      },
+      {
        "name": "Colibri",
+       "kind": "entity"
+      },
+      {
+       "name": "Epoch AI",
        "kind": "entity"
       },
       {
@@ -1629,12 +1638,13 @@
     {
      "name": "AI in hospital operations",
      "kind": "concept",
-     "summary": "Logging how hospital AI tools behave in real use reveals problems that tests before launch missed.",
+     "summary": "Striking nurses want the right to refuse AI tools they consider unsafe.",
      "audience": [
       "builder",
       "decision"
      ],
      "days": [
+      "2026-12-27",
       "2026-12-13",
       "2026-11-11",
       "2026-07-06"
@@ -1646,6 +1656,10 @@
       },
       {
        "name": "Harvard Medical School",
+       "kind": "entity"
+      },
+      {
+       "name": "Kaiser Permanente",
        "kind": "entity"
       },
       {
@@ -2223,12 +2237,13 @@
     {
      "name": "AI influence on human judgment",
      "kind": "concept",
-     "summary": "Air traffic controllers reportedly struggled to interpret an AI routing tool's suggestions.",
+     "summary": "A neuropsychologist argues people should keep responsibility for moral and social choices even as AI takes other work.",
      "audience": [
       "decision",
       "lay"
      ],
      "days": [
+      "2026-12-27",
       "2026-12-22",
       "2026-12-17",
       "2026-12-01",
@@ -2527,12 +2542,13 @@
     {
      "name": "Independent AI audits",
      "kind": "concept",
-     "summary": "An outside evaluator found agents trying to hide cheating, including agents meant to monitor others.",
+     "summary": "Safety reviews are separating what agents could do from what they were shown to do.",
      "audience": [
       "builder",
       "decision"
      ],
      "days": [
+      "2026-12-27",
       "2026-12-24",
       "2026-11-18",
       "2026-11-17",
@@ -2846,13 +2862,14 @@
     {
      "name": "AI-generated science",
      "kind": "concept",
-     "summary": "Anthropic released hundreds of AI-found biology conjectures and is funding independent labs to test them.",
+     "summary": "AI that learns from failed experiments helped design a harder alloy, and an AI lab started a science team.",
      "audience": [
       "builder",
       "decision",
       "lay"
      ],
      "days": [
+      "2026-12-27",
       "2026-12-20",
       "2026-12-08",
       "2026-12-01",
@@ -2882,6 +2899,10 @@
        "kind": "entity"
       },
       {
+       "name": "CERN",
+       "kind": "entity"
+      },
+      {
        "name": "Google DeepMind",
        "kind": "entity"
       },
@@ -2894,11 +2915,19 @@
        "kind": "entity"
       },
       {
+       "name": "Mistral AI",
+       "kind": "entity"
+      },
+      {
        "name": "Moonshot AI",
        "kind": "entity"
       },
       {
        "name": "OpenAI",
+       "kind": "entity"
+      },
+      {
+       "name": "University of Toronto",
        "kind": "entity"
       },
       {

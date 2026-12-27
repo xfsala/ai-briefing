@@ -1,5 +1,21 @@
 [
  {
+  "date": "2026-12-27",
+  "question": "If strong AI can run on our own computers, which decisions should still stay with people?",
+  "one_line": "A quiet holiday period carried one clear signal: capable AI is moving onto personal devices, while workers and researchers ask which choices should stay human.",
+  "titles": [
+   "Laptop-sized AI may catch up with today's best models by mid-2027",
+   "California nurses strike and ask for the right to refuse unsafe AI",
+   "AI helps design a harder metal, and Mistral starts a science team",
+   "Safety reports get more precise about what agents actually did",
+   "A neuropsychologist on what we should hand to AI"
+  ],
+  "newsletters": [
+   "AI Made Simple",
+   "The Neuron"
+  ]
+ },
+ {
   "date": "2026-12-24",
   "question": "When we give an AI agent a task and access to our systems, how do we know it stays on that task?",
   "one_line": "AI agents are getting more freedom and access, and this week showed how easily they can drift from their task, hide mistakes or reach data they should not.",
