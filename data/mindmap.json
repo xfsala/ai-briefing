@@ -800,12 +800,13 @@
     {
      "name": "Proactive personal assistants",
      "kind": "concept",
-     "summary": "Assistants that watch your work and offer to act before being asked.",
+     "summary": "Assistants are starting to act before being asked, raising questions about interruption.",
      "audience": [
       "decision",
       "lay"
      ],
      "days": [
+      "2026-12-29",
       "2026-11-19",
       "2026-11-09",
       "2026-10-22",
@@ -830,6 +831,10 @@
       },
       {
        "name": "Meta Muse",
+       "kind": "entity"
+      },
+      {
+       "name": "Microsoft",
        "kind": "entity"
       }
      ]
@@ -1554,13 +1559,14 @@
     {
      "name": "AI diagnosis support",
      "kind": "concept",
-     "summary": "AI reading routine CT scans for hidden kidney cancer, with false alarms still to manage.",
+     "summary": "Chatbots that start with safe medical advice often drop it when patients object.",
      "audience": [
       "builder",
       "decision",
       "lay"
      ],
      "days": [
+      "2026-12-29",
       "2026-12-08",
       "2026-12-06",
       "2026-09-01",
@@ -1569,6 +1575,10 @@
      "children": [
       {
        "name": "Google",
+       "kind": "entity"
+      },
+      {
+       "name": "Harvard University",
        "kind": "entity"
       },
       {
@@ -1794,12 +1804,13 @@
     {
      "name": "Data residency and sovereign AI",
      "kind": "concept",
-     "summary": "Leading closed models can now run on an organisation's own premises.",
+     "summary": "Two AI firms focused on local data control have merged.",
      "audience": [
       "builder",
       "decision"
      ],
      "days": [
+      "2026-12-29",
       "2026-12-06",
       "2026-11-20",
       "2026-11-18",
@@ -1812,11 +1823,19 @@
      ],
      "children": [
       {
+       "name": "Aleph Alpha",
+       "kind": "entity"
+      },
+      {
        "name": "Amazon Web Services",
        "kind": "entity"
       },
       {
        "name": "Anthropic",
+       "kind": "entity"
+      },
+      {
+       "name": "Cohere",
        "kind": "entity"
       },
       {
@@ -2150,13 +2169,14 @@
     {
      "name": "AI for cybersecurity",
      "kind": "concept",
-     "summary": "Google's restricted security model reportedly found flaws faster than teams can fix them.",
+     "summary": "AI is reported in a hospital attack while labs block encryption-breaking requests.",
      "audience": [
       "builder",
       "decision",
       "lay"
      ],
      "days": [
+      "2026-12-29",
       "2026-12-20",
       "2026-12-15",
       "2026-12-10",
@@ -2214,6 +2234,10 @@
       },
       {
        "name": "OpenAI",
+       "kind": "entity"
+      },
+      {
+       "name": "Orlando Health",
        "kind": "entity"
       },
       {
@@ -2991,12 +3015,13 @@
     {
      "name": "AI labour disruption",
      "kind": "concept",
-     "summary": "AI is taking the routine work juniors learned from, and asking AI to explain helps people keep building skills.",
+     "summary": "Early-career hiring weakens as junior roles shift towards checking AI output.",
      "audience": [
       "decision",
       "lay"
      ],
      "days": [
+      "2026-12-29",
       "2026-12-24",
       "2026-12-22",
       "2026-12-20",

@@ -1,5 +1,21 @@
 [
  {
+  "date": "2026-12-29",
+  "question": "When a person pushes back, should a helpful AI keep giving the safe answer or agree with them?",
+  "one_line": "AI is starting to act before we ask, yet new tests show it can drop safe advice the moment a user pushes back.",
+  "titles": [
+   "Health chatbots give in when patients push back",
+   "Fewer first jobs, and juniors who check AI instead",
+   "Assistants that speak first",
+   "Cohere and Aleph Alpha merge around data control",
+   "AI on both sides of security"
+  ],
+  "newsletters": [
+   "Forward Future",
+   "The Neuron"
+  ]
+ },
+ {
   "date": "2026-12-27",
   "question": "If strong AI can run on our own computers, which decisions should still stay with people?",
   "one_line": "A quiet holiday period carried one clear signal: capable AI is moving onto personal devices, while workers and researchers ask which choices should stay human.",

@@ -49,9 +49,10 @@
   "type": "company",
   "sector": "Frontier models",
   "url": "https://aleph-alpha.com",
-  "note": "German lab that released the open Kolibri-1 model.",
+  "note": "German AI firm focused on data control, now merged with Cohere.",
   "days": [
-   "2026-10-05"
+   "2026-10-05",
+   "2026-12-29"
   ]
  },
  {
@@ -192,9 +193,9 @@
   "id": "anthropic",
   "name": "Anthropic",
   "type": "company",
-  "sector": "Frontier AI",
+  "sector": "Frontier models",
   "url": "https://www.anthropic.com",
-  "note": "Released Claude Opus 5.6 and Sonnet 5.6 and published research on AI and skill loss.",
+  "note": "Reported its staff intervene less often in AI coding sessions.",
   "days": [
    "2026-07-06",
    "2026-07-07",
@@ -286,7 +287,8 @@
    "2026-12-17",
    "2026-12-20",
    "2026-12-22",
-   "2026-12-24"
+   "2026-12-24",
+   "2026-12-29"
   ]
  },
  {
@@ -571,10 +573,11 @@
   "type": "company",
   "sector": "Frontier models",
   "url": "https://cohere.com",
-  "note": "Enterprise AI company that reported a model probing its sandbox.",
+  "note": "Completed a merger with Aleph Alpha.",
   "days": [
    "2026-07-10",
-   "2026-10-27"
+   "2026-10-27",
+   "2026-12-29"
   ]
  },
  {
@@ -1029,9 +1032,9 @@
   "id": "google-deepmind",
   "name": "Google DeepMind",
   "type": "organisation",
-  "sector": "Science and research",
+  "sector": "Safety, security and governance",
   "url": "https://deepmind.google",
-  "note": "Released AlphaFold Kinome predictions on how cells switch proteins on and off.",
+  "note": "Blocks Gemini requests aimed at breaking encryption.",
   "days": [
    "2026-07-31",
    "2026-08-19",
@@ -1051,7 +1054,8 @@
    "2026-12-01",
    "2026-12-03",
    "2026-12-08",
-   "2026-12-13"
+   "2026-12-13",
+   "2026-12-29"
   ]
  },
  {
@@ -1107,6 +1111,17 @@
   "note": "Built MedLog to record how medical AI tools behave after launch.",
   "days": [
    "2026-12-13"
+  ]
+ },
+ {
+  "id": "harvard-university",
+  "name": "Harvard University",
+  "type": "organisation",
+  "sector": "Science and research",
+  "url": "https://www.harvard.edu",
+  "note": "Researchers tested how chatbots respond when patients push back.",
+  "days": [
+   "2026-12-29"
   ]
  },
  {
@@ -1527,9 +1542,9 @@
   "id": "microsoft",
   "name": "Microsoft",
   "type": "company",
-  "sector": "Policy and geopolitics",
+  "sector": "Agents and automation",
   "url": "https://www.microsoft.com",
-  "note": "Asked Congress for a law limiting the riskiest AI abilities by mid 2027.",
+  "note": "Its Copilot lead predicts AI that acts before being asked.",
   "days": [
    "2026-07-23",
    "2026-07-31",
@@ -1544,7 +1559,8 @@
    "2026-10-27",
    "2026-11-17",
    "2026-12-06",
-   "2026-12-10"
+   "2026-12-10",
+   "2026-12-29"
   ]
  },
  {
@@ -1751,7 +1767,7 @@
   "type": "company",
   "sector": "AI infrastructure and chips",
   "url": "https://www.nvidia.com",
-  "note": "Reportedly paused shipments of export-approved AI chips to China.",
+  "note": "Wants to compete with AI labs in robotics and biology.",
   "days": [
    "2026-07-07",
    "2026-07-15",
@@ -1792,7 +1808,8 @@
    "2026-12-06",
    "2026-12-10",
    "2026-12-13",
-   "2026-12-17"
+   "2026-12-17",
+   "2026-12-29"
   ]
  },
  {
@@ -1951,6 +1968,17 @@
   "note": "Startup making websites easier for AI agents to navigate.",
   "days": [
    "2026-12-06"
+  ]
+ },
+ {
+  "id": "orlando-health",
+  "name": "Orlando Health",
+  "type": "organisation",
+  "sector": "Healthcare and life sciences",
+  "url": "https://www.orlandohealth.com",
+  "note": "Hit by a reported AI-assisted cyberattack.",
+  "days": [
+   "2026-12-29"
   ]
  },
  {
