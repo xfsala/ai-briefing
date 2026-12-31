@@ -517,6 +517,15 @@
   ]
  },
  {
+  "id": "device-fingerprinting",
+  "term": "Device fingerprinting",
+  "definition": "Collecting details about a computer or phone, such as hardware and settings, to recognise it again later.",
+  "audience": "lay",
+  "days": [
+   "2026-12-31"
+  ]
+ },
+ {
   "id": "diffusion-language-model",
   "term": "Diffusion language model",
   "definition": "A text model that refines a whole passage at once over several rounds instead of writing word by word.",
@@ -979,7 +988,8 @@
    "2026-07-28",
    "2026-10-19",
    "2026-11-04",
-   "2026-11-16"
+   "2026-11-16",
+   "2026-12-31"
   ]
  },
  {
@@ -1622,7 +1632,8 @@
    "2026-10-19",
    "2026-11-09",
    "2026-11-17",
-   "2026-11-18"
+   "2026-11-18",
+   "2026-12-31"
   ]
  },
  {

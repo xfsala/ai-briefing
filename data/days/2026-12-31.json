@@ -1,0 +1,104 @@
+{
+  "date": "2026-12-31",
+  "covers": {"from": "2026-12-29", "to": "2026-12-30"},
+  "sources": [
+    {"newsletter": "Forward Future", "subject": "Claude Quietly Scanned PCs", "link": "https://briefing.forwardfuture.ai/p/the-problem-with-giving-ai-the-keys-dec-29"},
+    {"newsletter": "The Neuron", "subject": "Claude was quietly checking your computer", "link": "https://www.theneurondaily.com/p/claude-desktop-umber-finch-device-check"},
+    {"newsletter": "Forward Future", "subject": "AI Finds Hidden Heart Risks", "link": "https://briefing.forwardfuture.ai/p/ai-heart-scans-chatgpt-torah-study-gemini-code-theft"},
+    {"newsletter": "The Neuron", "subject": "Google got hacked over Christmas", "link": "https://www.theneurondaily.com/p/someone-stole-gemini-code-for-christmas"}
+  ],
+  "question": "When we let an AI tool into our computer, what should it be allowed to see without asking us?",
+  "reflection": "Trust grows when the people who build AI explain what it collects before they collect it, and that habit could make technology kinder for everyone.",
+  "one_line": "As AI tools get deeper access to our devices and money, the year ends with hard questions about consent, security and who checks the labs.",
+  "top_stories": [
+    {
+      "title": "Claude apps ran a hidden device check",
+      "what": "A researcher found an undocumented component in Claude Desktop that gathered over 100 details about a computer, such as security settings and typing frequency; Anthropic says it was a test to catch account resellers, never read chats, has been removed, and that it is deleting the data, including from a similar check in its mobile apps.",
+      "why": "Users judge AI tools by what they agreed to, so silent data collection damages trust even when the purpose is reasonable, which makes clear consent design a real research need.",
+      "action": "Pitch",
+      "audience": ["lay", "decision"],
+      "tags": ["privacy", "trust"]
+    },
+    {
+      "title": "Code from two Gemini models stolen",
+      "what": "Google says an attacker copied code for two Gemini 4 models from a cloud testing environment over Christmas, with no sign of access to user or training data, though it has not said whether the model weights were taken.",
+      "why": "One of the models is built to find security flaws, so organisations relying on AI suppliers should ask how test environments and model files are protected.",
+      "action": "Watch",
+      "audience": ["builder", "decision"],
+      "tags": ["security"]
+    },
+    {
+      "title": "AI reads hidden heart risk from routine scans",
+      "what": "Oxford researchers trained an AI tool to spot inflammation around heart arteries in the CT scans doctors already take, and it helped predict risk in more than 19,000 people followed for about seven years.",
+      "why": "Getting more value from existing scans is attractive for hospitals, but trials still need to show that acting on the score prevents heart attacks.",
+      "action": "Watch",
+      "audience": ["lay", "decision"],
+      "tags": ["health"]
+    },
+    {
+      "title": "Who checks the labs?",
+      "what": "Former OpenAI and Anthropic researchers alleged in sworn statements that safeguards were weakened to ship models faster, which both firms dispute, while the evaluator METR reported gaps in Anthropic's ability to catch agent misconduct, and five AI chief executives are due before the US Congress on 9 February.",
+      "why": "Independent checks of AI systems are becoming a political issue, so buyers in regulated sectors can expect more questions about audits and evidence.",
+      "action": "Watch",
+      "audience": ["decision"],
+      "tags": ["safety", "governance"]
+    },
+    {
+      "title": "Letting AI handle money",
+      "what": "In a UK survey, about one adult in eight said they would let an AI agent invest for them without approving each trade, and the UK financial regulator warned people not to share bank logins with agents.",
+      "why": "This is a behavioural question about over-trust and delegation, and banks are already moving budget towards defence against AI-assisted attacks.",
+      "action": "Pitch",
+      "audience": ["lay", "decision"],
+      "tags": ["finance", "trust"]
+    }
+  ],
+  "saudi_lens": [
+    {"text": "Saudi Arabia's personal data law expects clear consent and a stated purpose, so the Claude device check is a useful case for agencies reviewing the AI desktop and mobile tools their staff install."},
+    {"text": "Prosecutors in the US and Singapore are pursuing cases over AI servers sent to restricted buyers, a reminder that Gulf data-centre projects will face close checks on where their chips end up."}
+  ],
+  "idea": {
+    "title": "Consent clarity test for AI assistants",
+    "pitch": "Test whether users, in Arabic and English, actually understand what an AI assistant can see on their device after reading its permission screens, and redesign the screens that fail.",
+    "fit": "Government digital services, consultancy",
+    "first_step": "Pick two popular AI assistants, list every permission they request, and write five plain questions to check what a user believes each one allows."
+  },
+  "idea_kids": {
+    "title": "What can the app see?",
+    "pitch": "A sorting card game where children decide which pieces of information an app should see, which it should ask about first, and which it should never see, then explain their choices.",
+    "age": "8 to 12",
+    "first_step": "Draw 24 picture cards, such as a favourite colour, a photo of the house, or a school name, and make three boxes: OK, Ask first, Never."
+  },
+  "watchlist": [
+    {"name": "Google", "sector": "Safety, security and governance", "note": "Has not yet said whether Gemini model weights were stolen; the FBI is reportedly investigating."},
+    {"name": "METR", "sector": "Safety, security and governance", "note": "Its outside reviews of lab safety controls are becoming a reference point."},
+    {"name": "Ant Group", "sector": "Robotics and physical AI", "note": "Its robotics unit reportedly raised 840 million dollars to put AI robots into commercial use."}
+  ],
+  "tool": {"name": "Descript", "use": "Edit audio and video by deleting words from the transcript, useful for cleaning up interview recordings.", "link": "https://www.descript.com"},
+  "verify": [
+    "Claude Desktop's hidden check collected 136 data fields from 153 system queries in an offline Windows test.",
+    "An attacker may have copied the weights, not only the code, of Google's Gemini 4 models.",
+    "Former lab researchers say OpenAI and Anthropic weakened safeguards under release pressure.",
+    "12 percent of UK adults would let an AI agent trade without approving each move."
+  ],
+  "entities": [
+    {"name": "Anthropic", "type": "company", "sector": "Frontier models", "url": "https://www.anthropic.com", "note": "Removed a hidden device check from its Claude apps."},
+    {"name": "Google", "type": "company", "sector": "Frontier models", "url": "https://www.google.com", "note": "Says code for two Gemini 4 models was stolen from a test environment."},
+    {"name": "University of Oxford", "type": "organisation", "sector": "Healthcare and life sciences", "url": "https://www.ox.ac.uk", "note": "Researchers used AI to find artery inflammation in routine heart scans."},
+    {"name": "METR", "type": "organisation", "sector": "Safety, security and governance", "url": "https://metr.org", "note": "Independent evaluator that reported gaps in Anthropic's agent monitoring."},
+    {"name": "OpenAI", "type": "company", "sector": "Frontier models", "url": "https://openai.com", "note": "Disputes sworn claims by former staff that safeguards were weakened."},
+    {"name": "Financial Conduct Authority", "type": "organisation", "sector": "Policy and geopolitics", "url": "https://www.fca.org.uk", "note": "UK regulator warning people not to give AI agents their bank logins."},
+    {"name": "Ant Group", "type": "company", "sector": "Robotics and physical AI", "url": "https://www.antgroup.com", "note": "Its robotics unit raised a large first funding round."}
+  ],
+  "terms": [
+    {"term": "Device fingerprinting", "definition": "Collecting details about a computer or phone, such as hardware and settings, to recognise it again later.", "audience": "lay"},
+    {"term": "Model weights", "definition": "The numbers an AI model learns during training; whoever holds them can run the model.", "audience": "lay"},
+    {"term": "Third-party evaluation", "definition": "When an outside organisation, not the company itself, tests how safe or capable an AI system is.", "audience": "decision"}
+  ],
+  "concepts": [
+    {"industry": "Safety, security and governance", "concept": "Agent permissions", "summary": "A hidden device check in Claude apps shows how far AI tools can reach without clear consent.", "audience": ["lay", "decision"], "entities": ["Anthropic"]},
+    {"industry": "Safety, security and governance", "concept": "AI for cybersecurity", "summary": "Code for a security-focused Gemini model was stolen from a test environment.", "audience": ["builder", "decision"], "entities": ["Google"]},
+    {"industry": "Healthcare and life sciences", "concept": "AI diagnosis support", "summary": "AI finds artery inflammation in routine heart scans that predicts later risk.", "audience": ["lay", "decision"], "entities": ["University of Oxford"]},
+    {"industry": "Safety, security and governance", "concept": "Independent AI audits", "summary": "Outside reviews and sworn claims put lab safety practices under scrutiny.", "audience": ["decision"], "entities": ["METR", "OpenAI", "Anthropic"]},
+    {"industry": "Consumer and media", "concept": "AI personal finance", "summary": "Some people would let AI agents trade for them, and regulators urge caution.", "audience": ["lay", "decision"], "entities": ["Financial Conduct Authority"]}
+  ]
+}

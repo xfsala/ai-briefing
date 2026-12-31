@@ -182,11 +182,12 @@
   "id": "ant-group",
   "name": "Ant Group",
   "type": "company",
-  "sector": "Frontier models",
+  "sector": "Robotics and physical AI",
   "url": "https://www.antgroup.com",
-  "note": "Its Ling team trained a large reasoner without human labels.",
+  "note": "Its robotics unit raised a large first funding round.",
   "days": [
-   "2026-07-16"
+   "2026-07-16",
+   "2026-12-31"
   ]
  },
  {
@@ -195,7 +196,7 @@
   "type": "company",
   "sector": "Frontier models",
   "url": "https://www.anthropic.com",
-  "note": "Reported its staff intervene less often in AI coding sessions.",
+  "note": "Removed a hidden device check from its Claude apps.",
   "days": [
    "2026-07-06",
    "2026-07-07",
@@ -288,7 +289,8 @@
    "2026-12-20",
    "2026-12-22",
    "2026-12-24",
-   "2026-12-29"
+   "2026-12-29",
+   "2026-12-31"
   ]
  },
  {
@@ -870,6 +872,17 @@
   ]
  },
  {
+  "id": "financial-conduct-authority",
+  "name": "Financial Conduct Authority",
+  "type": "organisation",
+  "sector": "Policy and geopolitics",
+  "url": "https://www.fca.org.uk",
+  "note": "UK regulator warning people not to give AI agents their bank logins.",
+  "days": [
+   "2026-12-31"
+  ]
+ },
+ {
   "id": "firecrawl",
   "name": "Firecrawl",
   "type": "company",
@@ -986,7 +999,7 @@
   "type": "company",
   "sector": "Frontier models",
   "url": "https://about.google",
-  "note": "Launched the Titanium security model and a full-duplex voice model, and settled over AI in school Search.",
+  "note": "Says code for two Gemini 4 models was stolen from a test environment.",
   "days": [
    "2026-07-08",
    "2026-07-13",
@@ -1014,7 +1027,8 @@
    "2026-11-10",
    "2026-12-06",
    "2026-12-08",
-   "2026-12-20"
+   "2026-12-20",
+   "2026-12-31"
   ]
  },
  {
@@ -1525,7 +1539,7 @@
   "type": "organisation",
   "sector": "Safety, security and governance",
   "url": "https://metr.org",
-  "note": "Reviewed how Anthropic agents could avoid oversight.",
+  "note": "Independent evaluator that reported gaps in Anthropic's agent monitoring.",
   "days": [
    "2026-08-27",
    "2026-10-01",
@@ -1535,7 +1549,8 @@
    "2026-12-01",
    "2026-12-22",
    "2026-12-24",
-   "2026-12-27"
+   "2026-12-27",
+   "2026-12-31"
   ]
  },
  {
@@ -1829,7 +1844,7 @@
   "type": "company",
   "sector": "Frontier models",
   "url": "https://openai.com",
-  "note": "Now requires a safety plan for every AI research job.",
+  "note": "Disputes sworn claims by former staff that safeguards were weakened.",
   "days": [
    "2026-07-09",
    "2026-07-10",
@@ -1912,7 +1927,8 @@
    "2026-12-17",
    "2026-12-22",
    "2026-12-24",
-   "2026-12-27"
+   "2026-12-27",
+   "2026-12-31"
   ]
  },
  {
@@ -2611,6 +2627,17 @@
   "note": "Researchers built RADAR, an AI that looks for kidney cancer on routine CT scans.",
   "days": [
    "2026-12-08"
+  ]
+ },
+ {
+  "id": "university-of-oxford",
+  "name": "University of Oxford",
+  "type": "organisation",
+  "sector": "Healthcare and life sciences",
+  "url": "https://www.ox.ac.uk",
+  "note": "Researchers used AI to find artery inflammation in routine heart scans.",
+  "days": [
+   "2026-12-31"
   ]
  },
  {

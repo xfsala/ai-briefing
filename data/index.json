@@ -1,5 +1,21 @@
 [
  {
+  "date": "2026-12-31",
+  "question": "When we let an AI tool into our computer, what should it be allowed to see without asking us?",
+  "one_line": "As AI tools get deeper access to our devices and money, the year ends with hard questions about consent, security and who checks the labs.",
+  "titles": [
+   "Claude apps ran a hidden device check",
+   "Code from two Gemini models stolen",
+   "AI reads hidden heart risk from routine scans",
+   "Who checks the labs?",
+   "Letting AI handle money"
+  ],
+  "newsletters": [
+   "Forward Future",
+   "The Neuron"
+  ]
+ },
+ {
   "date": "2026-12-29",
   "question": "When a person pushes back, should a helpful AI keep giving the safe answer or agree with them?",
   "one_line": "AI is starting to act before we ask, yet new tests show it can drop safe advice the moment a user pushes back.",
