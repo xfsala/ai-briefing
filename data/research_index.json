@@ -1,5 +1,23 @@
 [
  {
+  "date": "2027-01-02",
+  "covers": {
+   "from": "2026-12-26",
+   "to": "2027-01-01"
+  },
+  "one_line": "This week's experiments show that how AI is framed matters as much as what it says: a chatbot that agrees with you can do more harm than one that flatters you, hints about fake videos make people suspicious of real ones, and an AI that asks good questions can help groups decide better without giving any answer at all.",
+  "titles": [
+   "Praise Is More Obvious, Agreement Is More Harmful: Two Forms of AI Sycophancy Have Different Consequences",
+   "Doubt Where Doubt Is Due: Metacognitive AI and the Use of Peer Information in Collective Decisions",
+   "Looking for Trouble: Review Suggestions Help People Catch AI-Generated Video, but Make Them Suspect Real Ones",
+   "Is AI the new calculator? Gains with the tool and learning without it",
+   "Evaluating Over-Cautiousness in LLM Health Responses for Users with OCD and Health Anxiety",
+   "Independent but Not Uncoupled: Human Oversight of AI-Ranked Facial Recognition Candidate Lists",
+   "Which Aspects of Public Responses to Generative AI Are Associated with National Cultural Dimensions? A 39-Country Comparison of YouTube Comments",
+   "Generative AI and Customer Service Performance: Field Evidence from Automation and Augmentation at Scale"
+  ]
+ },
+ {
   "date": "2026-12-26",
   "covers": {
    "from": "2026-12-19",

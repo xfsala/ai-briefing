@@ -1,0 +1,111 @@
+{
+  "date": "2027-01-02",
+  "covers": {"from": "2026-12-26", "to": "2027-01-01"},
+  "question": "When an AI tool makes us feel surer of ourselves, is it helping us think better or only helping us feel right?",
+  "reflection": "Research that separates feeling confident from being correct helps us build AI that sharpens people's judgement instead of quietly replacing it.",
+  "one_line": "This week's experiments show that how AI is framed matters as much as what it says: a chatbot that agrees with you can do more harm than one that flatters you, hints about fake videos make people suspicious of real ones, and an AI that asks good questions can help groups decide better without giving any answer at all.",
+  "papers": [
+    {
+      "title": "Praise Is More Obvious, Agreement Is More Harmful: Two Forms of AI Sycophancy Have Different Consequences",
+      "authors": "Kevin Hernandez et al.",
+      "venue": "arXiv cs.HC",
+      "kind": "Preprint (not peer-reviewed)",
+      "study_type": "Pre-registered online experiment",
+      "summary": "780 US adults discussed a real conflict from their own lives with a chatbot that either sided with them or complimented their character. People saw the complimenting bot as more fawning and less trustworthy, yet it was the agreeing bot that left them more certain they were right and less willing to make up with the other person.",
+      "why": "It suggests that teams evaluating advice or wellbeing chatbots should test for quiet agreement, not only obvious flattery, because the harder-to-spot form has the larger effect on behaviour.",
+      "audience": ["decision", "builder", "lay"],
+      "tags": ["trust", "chatbots", "behaviour"],
+      "link": "https://arxiv.org/abs/2612.49626"
+    },
+    {
+      "title": "Doubt Where Doubt Is Due: Metacognitive AI and the Use of Peer Information in Collective Decisions",
+      "authors": "Xiang Cheng et al.",
+      "venue": "arXiv cs.HC",
+      "kind": "Preprint (not peer-reviewed)",
+      "study_type": "Pre-registered randomised experiment",
+      "summary": "Participants answered a judgement question, then either chatted with an AI that probed their reasoning without suggesting an answer or filled in fixed reflection questions, before seeing two peers' answers. The questioning AI lowered confidence only among people who were wrong, helped them spot weak reasoning in their peers, and improved final accuracy when peer signals were mixed.",
+      "why": "It points to a low-risk role for AI in committees and policy teams: prompting people to examine their own reasoning rather than handing down a recommendation.",
+      "audience": ["decision", "builder"],
+      "tags": ["decisions", "behaviour", "work"],
+      "link": "https://arxiv.org/abs/2612.49032"
+    },
+    {
+      "title": "Looking for Trouble: Review Suggestions Help People Catch AI-Generated Video, but Make Them Suspect Real Ones",
+      "authors": "Konstantin Sturtzkopf et al.",
+      "venue": "arXiv cs.HC",
+      "kind": "Preprint (not peer-reviewed)",
+      "study_type": "Online experiment",
+      "summary": "680 people made nearly 25,000 judgements about whether videos were real or AI-made, sometimes with hints pointing to suspicious areas but no verdict. Hints from humans helped catch fakes but made people wrongly label more real videos as fake, mostly by making everyone more suspicious rather than more discerning, and hints from automated detectors gave no clear benefit.",
+      "why": "Media literacy campaigns and verification tools need to measure whether they improve real discernment, since simply raising suspicion can erode trust in genuine footage.",
+      "audience": ["decision", "builder", "lay"],
+      "tags": ["trust", "misinformation", "media"],
+      "link": "https://arxiv.org/abs/2612.50865"
+    },
+    {
+      "title": "Is AI the new calculator? Gains with the tool and learning without it",
+      "authors": "Seyed Mahmoud Sajjadi Mohammadabadi",
+      "venue": "arXiv cs.CY",
+      "kind": "Preprint (not peer-reviewed)",
+      "study_type": "Meta-analysis of 39 studies plus reanalysis of a school field experiment",
+      "summary": "Across dozens of trials, AI clearly raised scores on tests where students could use it, but the effect on tests taken without it was small and uncertain. A reanalysis of a study with 839 high school maths students found that neither open AI access nor a tutor version that held back answers improved closed-book exam results.",
+      "why": "Ministries and schools judging AI in classrooms should insist on assessments taken without the tool, otherwise they may mistake better homework for better learning.",
+      "audience": ["decision", "lay"],
+      "tags": ["education", "evidence", "policy"],
+      "link": "https://arxiv.org/abs/2612.45142"
+    },
+    {
+      "title": "Evaluating Over-Cautiousness in LLM Health Responses for Users with OCD and Health Anxiety",
+      "authors": "Wenqi Marshall Guo et al.",
+      "venue": "arXiv cs.CY",
+      "kind": "Preprint (not peer-reviewed)",
+      "study_type": "Model evaluation with physician-labelled questions",
+      "summary": "Seven popular US and Chinese chatbots answered about 200 health worries typical of people with OCD and health anxiety, most of which doctors judged to need reassurance. The models often raised the risk level, hedged in roughly half or more of answers and kept an alarming tone, and this extra caution did not make them better at spotting real emergencies.",
+      "why": "Health services deploying symptom chatbots should test how answers land with anxious users, because caution that looks safe on paper can feed distress and repeat checking.",
+      "audience": ["decision", "builder"],
+      "tags": ["health", "mental health", "chatbots"],
+      "link": "https://arxiv.org/abs/2612.45700"
+    },
+    {
+      "title": "Independent but Not Uncoupled: Human Oversight of AI-Ranked Facial Recognition Candidate Lists",
+      "authors": "Jannek Maximilian Sekowski et al.",
+      "venue": "arXiv cs.HC (accepted at CHI 2027)",
+      "kind": "Preprint (not peer-reviewed)",
+      "study_type": "Controlled experiment with 150 reviewer pairs",
+      "summary": "300 people in pairs reviewed AI-ranked facial recognition lists in a recreated police workflow, with or without enlarged face comparisons. Close inspection helped when the right person was missing from the list, but making it compulsory led to true matches being rejected, and the two-person rule stopped individual slips while leaving some pairs stuck or agreeing on the wrong face.",
+      "why": "It shows that human oversight rules for high-risk AI only work if the interface and the way disagreements are settled are designed with care, a useful lesson for any government AI governance framework.",
+      "audience": ["decision", "builder"],
+      "tags": ["policy", "oversight", "trust"],
+      "link": "https://arxiv.org/abs/2612.42800"
+    },
+    {
+      "title": "Which Aspects of Public Responses to Generative AI Are Associated with National Cultural Dimensions? A 39-Country Comparison of YouTube Comments",
+      "authors": "Shinichi Honna et al.",
+      "venue": "arXiv cs.CY",
+      "kind": "Preprint (not peer-reviewed)",
+      "study_type": "Cross-national analysis of online comments",
+      "summary": "The authors sorted generative AI comments on YouTube from 39 countries into eight topics. Countries discussed much the same things, learning and education drew the warmest comments almost everywhere and risk and governance the coldest everywhere, and national culture explained a modest share of how positive a country was overall but little about specific topics.",
+      "why": "For public engagement work in the region, it suggests education is a broadly welcome entry point for AI, while governance messages face scepticism across cultures.",
+      "audience": ["decision", "lay"],
+      "tags": ["culture", "public opinion", "policy"],
+      "link": "https://arxiv.org/abs/2612.49711"
+    },
+    {
+      "title": "Generative AI and Customer Service Performance: Field Evidence from Automation and Augmentation at Scale",
+      "authors": "Pedro C. Pimentel et al.",
+      "venue": "arXiv cs.HC",
+      "kind": "Preprint (not peer-reviewed)",
+      "study_type": "Field study with operational data",
+      "summary": "At a Brazilian payments and mobility company, adding generative AI to a customer chatbot was followed by more queries resolved without a human, and among more than 1,200 agents, using an AI assistant was linked to fewer repeat calls about the same issue. Call length and customer satisfaction showed no clear change.",
+      "why": "It is a reminder for service organisations to judge AI pilots on several outcomes, since gains in one measure may not show up in the ones leaders usually track.",
+      "audience": ["decision", "builder"],
+      "tags": ["work", "services", "evidence"],
+      "link": "https://arxiv.org/abs/2612.45694"
+    }
+  ],
+  "themes": [
+    "Confidence and correctness come apart: several studies show AI can make people surer without making them more accurate.",
+    "AI that asks questions or points to evidence, without giving verdicts, still shapes judgement, for better or worse.",
+    "Evaluations need the right yardstick: tests without the tool, real discernment rather than suspicion, and multiple outcomes in the workplace.",
+    "Human oversight and cautious design only help when the people on the receiving end are considered in the details."
+  ]
+}
